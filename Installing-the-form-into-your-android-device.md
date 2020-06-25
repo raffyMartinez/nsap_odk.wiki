@@ -29,8 +29,5 @@ The png file, is the logo of the form which you will see once it is opened in OD
 
 7. Copy the rest of the files (seven csv and one png) into the this media folder. Afterwards, the folder should look similar to the one shown below
 
-<img src="https://user-images.githubusercontent.com/32430299/85680979-64a90100-b6fd-11ea-845c-00ad3f51db32.jpg" width="500">
-
-
-
+<img src="https://user-images.githubusercontent.com/32430299/85680979-64a90100-b6fd-11ea-845c-00ad3f51db32.jpg" width="500"><br><br><br>
 8. We're done! The next step is to [open the electronic form.](https://github.com/raffyMartinez/nsap_odk/wiki/Opening-the-form-in-ODK-collect)
