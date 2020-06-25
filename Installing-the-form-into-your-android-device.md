@@ -25,7 +25,7 @@ The png file, is the logo of the form which you will see once it is opened in OD
 
 5. Copy the xml file to the forms folder. Take note that the filename of this file is **Catch and Effort.xml**
 
-6. Open the forms folder and create  a new folder. The folder should be named after the xml file that you have plus "-media" appended to it. So in our case, name the folder **Catch and Effort-media**. Take note that there is no space between the "Catch and Effort" and "-media".
+6. Open the forms folder and create  a new folder. The folder should be named after the xml file that you have plus "-media" appended to it. So in our case, name the folder **Catch and Effort-media**. Take note that there is no space between "Catch and Effort" and "-media".
 
 7. Copy the rest of the files (seven csv and one png) into the this media folder.
 
