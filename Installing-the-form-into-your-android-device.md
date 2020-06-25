@@ -6,7 +6,9 @@ This electronic form will open in ODK Collect. ODK Collect is an app that will r
 2. Connect your phone to computer using USB cable.
 
 3. You should already have a copy of the the set of files used in creating the electronic form with you. If you have a zipped file, unzip it first in your computer. These are the files that you should have.
+
 ![file list](https://user-images.githubusercontent.com/32430299/85667869-a2535d00-b6f0-11ea-909c-caf30409cbec.jpg)
+
 
 You should have one xml file, seven csv files, and one graphic (png) file.
 
@@ -17,7 +19,9 @@ The seven csv files are data tables. CSV stands for comma separated values and s
 The png file, is the logo of the form which you will see once it is opened in ODK collect.
 
 4. Using file explorer in your computer, navigate to the ODK folder in your Android device.
+
 ![odk folder](https://user-images.githubusercontent.com/32430299/85668752-af248080-b6f1-11ea-85f9-9549a9c0a671.jpg)
+
 
 5. Copy the xml file to the forms folder. Take note that the filename of this file is **Catch and Effort.xml**
 
