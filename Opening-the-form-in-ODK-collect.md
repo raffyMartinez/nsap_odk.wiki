@@ -24,8 +24,16 @@ You can configure how to navigate between pages of the form using these steps.
 <img src= "https://user-images.githubusercontent.com/32430299/85674589-8acba280-b6f7-11ea-95d1-aa0061810ab2.jpg" width="300">
 
 
-3
-![navigation menu option](https://user-images.githubusercontent.com/32430299/85675455-52789400-b6f8-11ea-9ac0-267b19307fc6.jpg)
-![navigation options](https://user-images.githubusercontent.com/32430299/85675461-54425780-b6f8-11ea-8532-baa23f4d87ac.jpg)
+3 Select Navigation option
+
+<img src= "https://user-images.githubusercontent.com/32430299/85675455-52789400-b6f8-11ea-9ac0-267b19307fc6.jpg" width="300">
+
+
+4. Select User interface option
+
 ![user interface menu](https://user-images.githubusercontent.com/32430299/85675465-54daee00-b6f8-11ea-9468-1398c045139f.jpg)
-![menu icon](https://user-images.githubusercontent.com/32430299/85675472-560c1b00-b6f8-11ea-904a-8adfca44b7db.jpg)
+
+
+5. You can choose any of the three choices in navigating between pages in the form. My preference is the middle option because I find it easier and prevents me from accidentally changing pages.
+
+![navigation options](https://user-images.githubusercontent.com/32430299/85675461-54425780-b6f8-11ea-8532-baa23f4d87ac.jpg)
