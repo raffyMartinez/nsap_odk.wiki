@@ -5,7 +5,8 @@ Tap on the **Fill Blank Form** button. You should see our electronic form listed
 <img src= "https://user-images.githubusercontent.com/32430299/85671169-31ae3f80-b6f4-11ea-8ebd-60a05d206896.png" width="300"><br><br>
 
 Tap on the form named **Fisheries landing survey v3s**. You will see the USAID and BFAR logos with the version number of the electronic form.<br><br>
-<img src= "https://user-images.githubusercontent.com/32430299/85671453-776b0800-b6f4-11ea-8359-2a1ca867957a.png" width="300"><br>br>
+<img src= "https://user-images.githubusercontent.com/32430299/85671453-776b0800-b6f4-11ea-8359-2a1ca867957a.png" width="300"><br><br><br>
+
 You can configure how to navigate between pages of the form using these steps.<br><br>
 1. Tap on the menu icon as shown.<br><br>
 <img src= "https://user-images.githubusercontent.com/32430299/85674151-31637380-b6f7-11ea-8b18-ca8e26327ea2.jpg" width="300"><br><br>
