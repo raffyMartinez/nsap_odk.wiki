@@ -20,7 +20,7 @@ The png file, is the logo of the form which you will see once it is opened in OD
 
 4. Using file explorer in your computer, navigate to the ODK folder in your Android device.
 
-![odk folder](https://user-images.githubusercontent.com/32430299/85668752-af248080-b6f1-11ea-85f9-9549a9c0a671.jpg)
+![odk folder](https://user-images.githubusercontent.com/32430299/85670437-7ab1c400-b6f3-11ea-961e-a68a6ff48529.jpg)
 
 
 5. Copy the xml file to the forms folder. Take note that the filename of this file is **Catch and Effort.xml**
