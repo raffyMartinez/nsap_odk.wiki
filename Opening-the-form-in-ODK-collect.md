@@ -1,6 +1,6 @@
 When you open ODK app, this is the main menu that you will see.
 
-<img src= "https://user-images.githubusercontent.com/32430299/85670794-d1b79900-b6f3-11ea-8055-abf89df11471.png" width="100">
+<img src= "https://user-images.githubusercontent.com/32430299/85670794-d1b79900-b6f3-11ea-8055-abf89df11471.png" width="300">
 
 Tap on the **Fill Blank Form** button. You should see our electronic form listed there.
 
