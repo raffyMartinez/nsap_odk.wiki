@@ -7,7 +7,7 @@ This electronic form will open in ODK Collect. ODK Collect is an app that will r
 
 3. You should already have a copy of the the set of files used in creating the electronic form with you. If you have a zipped file, unzip it first in your computer. These are the files that you should have.
 
-<img source="https://user-images.githubusercontent.com/32430299/85667869-a2535d00-b6f0-11ea-909c-caf30409cbec.jpg" width=300>
+<img source="https://user-images.githubusercontent.com/32430299/85667869-a2535d00-b6f0-11ea-909c-caf30409cbec.jpg" width="300">
 
 
 You should have one xml file, seven csv files, and one graphic (png) file.
