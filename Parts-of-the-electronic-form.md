@@ -1,4 +1,4 @@
-Menu items on the toolbar of ODK Collect.
+### Menu items on the toolbar of ODK Collect.
 
 ODK collect has a small toolbar with 3 items.<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/85684327-97082d80-b700-11ea-9276-8782355ab11d.png" width="300">.<br><br><br>
@@ -13,5 +13,7 @@ For example, the jump menu for the first page of our form looks like this:<br><b
 
 3. General settings - we already talked about how to setup page navigation using General settings. In an upcoming wiki page, we will talk about how to use the settings menu to connect to a server where we upload our collected data.
 
-4. Back and Next buttons - use these buttons to go back one page or to move forward one page.<br><br>
+
+### Navigation buttons
+Back and Next buttons - use these buttons to go back one page or to move forward one page.<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/85688701-91144b80-b704-11ea-97bf-bcd0f0508820.png" width="300"><br><br>
