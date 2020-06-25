@@ -1,3 +1,5 @@
+This section has two parts. The first part shows how to open a form in ODK collect. The second part shows how to navigate between pages of the electronic form.
+
 When you open ODK app, this is the main menu that you will see.<br><br>
 <img src= "https://user-images.githubusercontent.com/32430299/85670794-d1b79900-b6f3-11ea-8055-abf89df11471.png" width="300"><br><br>
 
