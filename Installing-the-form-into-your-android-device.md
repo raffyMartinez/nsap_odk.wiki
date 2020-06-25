@@ -2,13 +2,16 @@ This electronic form will open in ODK Collect. ODK Collect is an app that will r
 
 **Getting ODK Collect**
 1. With your Android powered tablet or smartphone, go to Google Play store. Search for ODK Collect. Install it into your device.
+
 2. Connect your phone to computer using USB cable.
+
 3. You should already have a copy of the the set of files used in creating the electronic form with you. If you have a zipped file, unzip it first in your computer. These are the files that you should have.
 ![file list](https://user-images.githubusercontent.com/32430299/85667869-a2535d00-b6f0-11ea-909c-caf30409cbec.jpg)
 
 You should have one xml file, seven csv files, and one graphic (png) file.
 
-The xml file is the actual electronic file. ODK Collect will use the xml file as instructions in building the electronic form the ODK app.
+ODK Collect will use the xml file as instructions in building the electronic form using ODK collect.
+
 The seven csv files are data tables. CSV stands for comma separated values and structurally, they are not different from an Excel spreadsheet or a database table. CSV files are also simple text files. You can use notepad, for example, to view the contents of the file. 
 
 The png file, is the logo of the form which you will see once it is opened in ODK collect.
