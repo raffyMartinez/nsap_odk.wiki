@@ -1,12 +1,14 @@
 Menu items on the toolbar of ODK Collect.
 
 ODK collect has a small toolbar with 3 items.<br><br>
-![toolbar](https://user-images.githubusercontent.com/32430299/85684327-97082d80-b700-11ea-9276-8782355ab11d.png).<br><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/85684327-97082d80-b700-11ea-9276-8782355ab11d.png" width="300">.<br><br><br>
 1. Save - this is a shortcut to save the contents of the form.
+
 2. The jump menu<br>
+
 The jump menu (depicted as an arrow pointing to the southeast) allows you to see a bird's eye view of the form. This is especially handy when you will be filling up a long form, such as the first page of our electronic form.
 
 For example, the jump menu for the first page of our form looks like this:<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/85687663-a76dd780-b703-11ea-8498-78731cb55a5c.png" width="300">
+<img src="https://user-images.githubusercontent.com/32430299/85687663-a76dd780-b703-11ea-8498-78731cb55a5c.png" width="300"><br?<br>
 
 3. General settings - we already talked about how to setup page navigation using General settings. In an upcoming wiki page, we will talk about how to use the settings menu to connect to a server where we upload our collected data.
