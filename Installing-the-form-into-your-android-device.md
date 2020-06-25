@@ -33,4 +33,4 @@ The png file, is the logo of the form which you will see once it is opened in OD
 
 
 
-8. We're done! The next step is to open the electronic form.
+8. We're done! The next step is to [open the electronic form.](https://github.com/raffyMartinez/nsap_odk/wiki/Opening-the-form-in-ODK-collect)
