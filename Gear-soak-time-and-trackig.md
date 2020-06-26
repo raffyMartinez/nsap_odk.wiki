@@ -6,5 +6,5 @@ The user interface for this part of the form is divided into several pages.
 
 |Page|Question|Description|Constraint|Required|
 |---|---|---|---|---|
-|1|Include gear soak time|A selection of 2 choices<br>Yes<No>|none|Yes|
-|2|Include vessel tracking|This question is only displayed if you answerer Yes to the first previous question. You have to select between Yes or No|None|Yes|
+|1|Include gear soak time|A selection of 2 choices<br>Yes<br>No|none|Yes|
+|2|Include vessel tracking|This question is only displayed if you answerer Yes to the first previous question.<br>You have to select between Yes or No|None|Yes|
