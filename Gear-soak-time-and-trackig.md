@@ -8,3 +8,7 @@ The user interface for this part of the form is divided into several pages.
 |---|---|---|---|---|
 |1|Include gear soak time|A selection of 2 choices between Yes or No|none|Yes|
 |2|Include vessel tracking|This question is only displayed if you answerer Yes to the first previous question.<br>You have to select between Yes or No|None|Yes|
+|3|GPS used|This question is only displayed if you answered Yes to include vessel tracking<br>You have to select one GPS unit whose assigned names are shown on the list|None|Yes|
+|4|Date and time departed from landing site|This question is only displayed if you answered Yes to include vessel tracking<br>Provide date and time departed from landing site|Must be a date before sampling date|Yes|
+|5|Date and time arrived back to landing site|This question is only displayed if you answered Yes to include vessel tracking<br>Provide date and time departed from landing site<br>After answering this question, there will be message asking if you want to "Add 'Setting and hauling of gear and waypoints'"|Must be after date and time of departure from landing site but before time of sampling|Yes|
+
