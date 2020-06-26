@@ -8,7 +8,7 @@ ODK collect takes advantage of the virtual keyboard in your Android tablet or sm
 
 Required input are denoted with a red asterisk. You can only move to the next page if all required inputs are satisfied.
 
-|#||Question|Description|Constraints|Required|
+|#|Question|Description|Constraints|Required|
 |---|---|---|---|---|
 |1|Provide date and time of sampling|You will be using a calendar widget to enter the date part and a time spinner to enter the time of day. A long press on the hour or minute part enables you to type in the hour or minute instead of scrolling through the numbers.  This bug is not present in the previous version.|Any date in the future is not allowed|Yes|
 |2|NSAP Region|A dropdown list allows you to select one region|none|Yes|
