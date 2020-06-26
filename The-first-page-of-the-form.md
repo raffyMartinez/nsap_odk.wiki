@@ -25,5 +25,5 @@ Required input are denoted with a red asterisk
 |Type in 2 or more letters of vessel name|If you selected the first option above, this is where you type in at least 2 consecutive letters of the fishing vessel's name|none|Yes|
 |Provide name of fishing vessel|Provide name of fishing vessel by selecting from a list or by typing it|none|Yes|
 |Number of boxes holding the catch||Must be numeric values greater than zero|No|
-|Weight of catch|Weight of the landed catch in kilograms<br>What to do when there is no catch is not yet incorporated in this form|Must be a numeric value greater than zero|Yes|
+|Weight of catch|Weight of the landed catch in kilograms<br>**Note: **What to do when there is no catch is not yet incorporated in this form|Must be a numeric value greater than zero|Yes|
 |Weight of sampled catch||||
