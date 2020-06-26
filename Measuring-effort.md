@@ -1,0 +1,1 @@
+This section discusses on how fishing effort is measured using several indicators. In this section, the form will ask you if you want to answer several sets of questions repeatedly..
