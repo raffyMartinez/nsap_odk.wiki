@@ -8,6 +8,6 @@ For catch composition, these are the species groups that are considered:
 |Invertebrates|All invertebrates like Crustaceans and Mollusks are included in this category|Bivalve shells<br>Crabs<br>Cephalopods<br>Lobsters<br>Sea cucumbers<br>Shrimps|100+|FAO Species Identification Guide for Fishery Purposes, The Living Marine Resources of the Western Central Pacific (see note below)|
 
 Note:
-Primary sources for invertebrates are:
-[Volume 1: Seaweeds, corals, bivalves and gastropods](http://www.fao.org/3/w7191e/w7191e00.htm)<br>
+Primary sources for invertebrates are:<br>
+[Volume 1: Seaweeds, corals, bivalves and gastropods](http://www.fao.org/3/w7191e/w7191e00.htm)<br><br>
 [Volume 2: Cephalopods, crustaceans, holothurians and sharks](http://www.fao.org/3/w7192e/w7192e00.htm)
