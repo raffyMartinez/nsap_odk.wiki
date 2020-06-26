@@ -30,3 +30,5 @@ Required input are denoted with a red asterisk. You can only move to the next pa
 
 
 Bonus: Anyone has a better name for this page?
+
+Next section: [Gear soak time and tracking](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-trackig)
