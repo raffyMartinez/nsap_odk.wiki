@@ -4,16 +4,16 @@ Soak time is an indicator of the length of time of actual fishing activity.  Gen
 
 The user interface for this part of the form is divided into several pages.
 
-|Page|Question|Description|Constraint|Required|
-|---|---|---|---|---|
-|1|Include gear soak time|A selection of 2 choices between Yes or No<br><br>If you answer No to this question, you will proceed to the next section of the form on measuring fishing effort|none|Yes|
-|2|Include vessel tracking|This question is only displayed if you answered Yes to the first previous question.<br>You have to select between Yes or No|None|Yes|
-|3|GPS used|This question is only displayed if you answered Yes to include vessel tracking<br>You have to select one GPS unit whose assigned names are shown on the list|None|Yes|
-|4|Date and time departed from landing site|This question is only displayed if you answered Yes to include vessel tracking<br>Provide date and time departed from landing site|Must be a date before sampling date|Yes|
-|5|Date and time arrived back to landing site|This question is only displayed if you answered Yes to include vessel tracking<br>Provide date and time of arrival at landing site|Must be after date and time of departure from landing site but before time of sampling|Yes|
-|6|Time gear was set|Provide date and time when gear was immersed into the water <br><br>This question and the rest of the remaining questions belong to a repeating group. <br><br>You will get a message asking if you want to "Add 'Setting and hauling of gear and waypoints'". As long as your reply is to Add, then you will be asked to answer the same set of questions.|Must be after time of departure from landing site but before time of arrival back to the landing site|Yes|
-|7|Waypoint at gear set|Provide waypoint name taken during setting of the fishing gear|None|Yes|
-|8|Time gear was hauled|Provide date and time gear was taken out of the water|Must be after time of gear set but before time of arrival back at landing site|Yes|
-|9|Waypoint at gear haul|Waypoint taken when gear was out of the water. Only relevant for active gears such as trawls, drift gill nets and other gears that move horizontally across the water|None|No|
+|Page|Question|Description|Relevance condition|Constraint|Required|
+|---|---|---|---|---|---|
+|1|Include gear soak time|A selection of 2 choices between Yes or No<br><br>If you answer No to this question, you will proceed to the next section of the form on measuring fishing effort|none|none|Yes|
+|2|Include vessel tracking|You have to select between Yes or No|This question is only displayed if you answered Yes to the first previous question.|None|Yes|
+|3|GPS used|You have to select one GPS unit whose assigned names are shown on the list|This question is only displayed if you answered Yes to include vessel tracking|None|Yes|
+|4|Date and time departed from landing site|Provide date and time departed from landing site|This question is only displayed if you answered Yes to include vessel tracking<br>|Must be a date before sampling date|Yes|
+|5|Date and time arrived back to landing site|Provide date and time of arrival at landing site|This question is only displayed if you answered Yes to include vessel tracking<br>|Must be after date and time of departure from landing site but before time of sampling|Yes|
+|6|Time gear was set|Provide date and time when gear was immersed into the water <br><br>This question and the rest of the remaining questions belong to a repeating group. <br><br>You will get a message asking if you want to "Add 'Setting and hauling of gear and waypoints'". As long as your reply is to Add, then you will be asked to answer the same set of questions.||Must be after time of departure from landing site but before time of arrival back to the landing site|Yes|
+|7|Waypoint at gear set|Provide waypoint name taken during setting of the fishing gear||None|Yes|
+|8|Time gear was hauled|Provide date and time gear was taken out of the water||Must be after time of gear set but before time of arrival back at landing site|Yes|
+|9|Waypoint at gear haul|Waypoint taken when gear was out of the water. Only relevant for active gears such as trawls, drift gill nets and other gears that move horizontally across the water||None|No|
 
 Next section: [Measuring fishing effort](https://github.com/raffyMartinez/nsap_odk/wiki/Measuring-effort)
