@@ -6,7 +6,7 @@ The user interface for this part of the form is divided into several pages.
 
 |Page|Question|Description|Constraint|Required|
 |---|---|---|---|---|
-|1|Include gear soak time|A selection of 2 choices between Yes or No<br><br>If you answer No to this question, you will proceed to the next section of the form on Fishing Effort|none|Yes|
+|1|Include gear soak time|A selection of 2 choices between Yes or No<br><br>If you answer No to this question, you will proceed to the next section of the form on measuring fishing effort|none|Yes|
 |2|Include vessel tracking|This question is only displayed if you answered Yes to the first previous question.<br>You have to select between Yes or No|None|Yes|
 |3|GPS used|This question is only displayed if you answered Yes to include vessel tracking<br>You have to select one GPS unit whose assigned names are shown on the list|None|Yes|
 |4|Date and time departed from landing site|This question is only displayed if you answered Yes to include vessel tracking<br>Provide date and time departed from landing site|Must be a date before sampling date|Yes|
@@ -16,3 +16,4 @@ The user interface for this part of the form is divided into several pages.
 |8|Time gear was hauled|Provide date and time gear was taken out of the water|Must be after time of gear set but before time of arrival back at landing site|Yes|
 |9|Waypoint at gear haul|Waypoint taken when gear was out of the water. Only relevant for active gears such as trawls, drift gill nets and other gears that move horizontally across the water|None|No|
 
+Next section: [Measuring fishing effort](https://github.com/raffyMartinez/nsap_odk/wiki/Measuring-effort)
