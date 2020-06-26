@@ -6,7 +6,7 @@ The user interface for this part of the form is divided into several pages.
 
 |Page|Question|Description|Constraint|Required|
 |---|---|---|---|---|
-|1|Include gear soak time|A selection of 2 choices between Yes or No|none|Yes|
+|1|Include gear soak time|A selection of 2 choices between Yes or No<br><br>If you answer No to this question, you will proceed to the next section of the form on Fishing Effort|none|Yes|
 |2|Include vessel tracking|This question is only displayed if you answerer Yes to the first previous question.<br>You have to select between Yes or No|None|Yes|
 |3|GPS used|This question is only displayed if you answered Yes to include vessel tracking<br>You have to select one GPS unit whose assigned names are shown on the list|None|Yes|
 |4|Date and time departed from landing site|This question is only displayed if you answered Yes to include vessel tracking<br>Provide date and time departed from landing site|Must be a date before sampling date|Yes|
