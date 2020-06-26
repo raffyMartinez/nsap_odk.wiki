@@ -18,7 +18,7 @@ ODK Collect will use the xml file as instructions in building the electronic for
 
 The seven csv files are data tables. CSV stands for comma separated values and structurally, they are not different from an Excel spreadsheet or a database table. CSV files are also simple text files. You can use notepad, for example, to view the contents of the file. 
 
-The png file, is the logo of the form which you will see once it is opened in ODK collect.
+The png file is the logo of the form which you will see once it is opened in ODK collect.
 
 4. Using file explorer in your computer, navigate to the ODK folder in your Android device.
 
