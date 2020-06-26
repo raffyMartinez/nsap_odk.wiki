@@ -27,3 +27,6 @@ Required input are denoted with a red asterisk. You can only move to the next pa
 |Number of boxes holding the catch||Must be numeric values greater than zero|No|
 |Weight of catch|Weight of the landed catch in kilograms<br> **Note:** What to do when there is no catch is not yet incorporated in this form|Must be a numeric value greater than zero|Yes|
 |Weight of sampled catch||||
+
+
+Bonus: Anyone has a better name for this page?
