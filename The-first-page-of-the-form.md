@@ -4,7 +4,7 @@ Please refer to the following table for the questions that are being asked on th
 
 ODK collect takes advantage of the virtual keyboard in your Android tablet or smartphone. If an expected value is numeric like weight of catch, you will use a numeric keypad. If the expected value is text, then you will be using a full keyboard. This feature of Android provides an automatic constraint whenever you have to use the keyboard to input data.
 
-Required input are denoted with a red asterisk
+Required input are denoted with a red asterisk. You can only move to the next page if all required inputs are satisfied.
 
 |Question|Description|Constraints|Required|
 |---|---|---|---|
