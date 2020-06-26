@@ -17,3 +17,6 @@ For example, the jump menu for the first page of our form looks like this:<br><b
 ### Navigation buttons
 Back and Next buttons - use these buttons to go back one page or to move forward one page.<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/85688701-91144b80-b704-11ea-97bf-bcd0f0508820.png" width="300"><br><br>
+
+
+The next part of the wiki is about the [first page of the electronic form](https://github.com/raffyMartinez/nsap_odk/wiki/The-first-page-of-the-form)
