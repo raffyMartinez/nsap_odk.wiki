@@ -4,8 +4,8 @@ There are two types of effort indicators.
 
 |Type of effort indicator|Description|Examples|
 |---|---|---|
-|Gear dependent|This is dependent on the type of fishing gear used| - Mesh size<br> - Hook size<br> - Number of hooks|
-|Gear independent|Independent indicators do not depend on the gear used and are always universal indicators because they can be applicable to all kinds of fishing activities|Number of crew <br>Engine horsepower<br>Number of hauls
+|Gear dependent|This is dependent on the type of fishing gear used| a. Mesh size<br> b. Hook size<br> c. Number of hooks|
+|Gear independent|Independent indicators do not depend on the gear used and are always universal indicators because they can be applicable to all kinds of fishing activities| a. Number of crew <br> b. Engine horsepower<br> c. Number of hauls
 
 As you can see from the table above, gear dependent effort indicators are the same as gear specifications or gear properties. So if you want to include gear specs in your collected data, you do so in this section of the form.
 
