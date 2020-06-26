@@ -1,10 +1,20 @@
 The first page of the form is where the following are inputted:
 
+Please refer to the following table for the questions that are being asked on this page, description of the question, and constraints. Constraints are checks to the question so that obviously wrong answers are not accepted. One example of a constraint is a sampling date that is set in the future.
+
 |Question|Description|Constraints|
 |---|---|---|
 |Provide date and time of sampling|You will be using a calendar widget to enter the date part and a time spinner to enter the time of day. A long press on the hour or minute part enables you to type in the hour or minute instead of scrolling through the numbers. A bug in version 1.27.2 of Android Collect prevents this from working. This bug is not present in the previous version.|Any date in the future is not allowed|
 |NSAP Region|A dropdown list allows you to select one region<br>Please be aware of cascading selects. When you select a region, you will be presented with a list of FMAs found in the region. If you change a region, the list of FMAs will change. Likewise, a list of fishing grounds will appear everytime an FMA is selected. Changing the selected FMA will also change the list of fishing grounds. Lastly, a list of landing sites will show up for every FMA selected and this list of landing sites will also change depending on the selected fishing ground.|none|
 |Select enumerator from list|You are presented 2 choices<br>Yes - You will select one name from a list of enumerators in the region<br>No - You have to type the name of the enumerator|none|
-|Name of enumerator|Provide the name of the enumerator by selecting from a list or by typing it|none|
+|Provide name of enumerator|Provide the name of the enumerator by selecting from a list or by typing it|none|
 |FMA|You will select from a list the FMA where the fish catch is from|none|
-|Select fishing ground|You will select the fishing ground where the fish catch is from||
+|Select fishing ground|You will select the fishing ground where the fish catch is from|none|
+|Grid location of fishing ground|You will provide the BINGO coordinates of where the fish catch is from|Constraints not yet developed|
+|Select landing site from list|You are presented 2 choices<br>Yes - You will select one name from a list of landing sites in the fishing grounds<br>No - You have to type the name of the landing site|none|
+|Provide name of landing site|Provide name of landing site by selecting from a list or by typing it|none|
+|Select gear from a list|You are presented 2 choices<br>Yes - You will select one name from a list of fishing gears in the region<br>No - You have to type the name of the fishing gear|none|
+|Provide name of fishing gear|Provide name of fishing gear by selecting it from a list or by typing it in|none|
+|Select vessel from a list|You are presented 2 choices<br>Yes - You will select one name from a list of fishing vessels in the region<br>No - You have to type the name of the fishing vessel|none|
+|Select fisheries sector|You are presented 2 choices<br>Commercial fisheries<br>Municipal fisheries|none|
+|Search for name or show all names|You are presented 2 choices<br>Search name of vessel-If you know the name of the vessel, you can type in at least two letters of the name, then you can select from a list of names<br>Show entire list of vessels-If you do not know the name of the vessel, you can use this option. Be aware that this list can be potentially long|none|
