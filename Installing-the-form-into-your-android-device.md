@@ -1,5 +1,7 @@
 This electronic form will open in ODK Collect. ODK Collect is an app that will run in any android powered device like tablets and smartphones.
 
+For a thorough introduction to the ODK app, how it is used and setup, there is no better source than the official documentation which can be accessed here: [ODK Collect official documentation](https://docs.getodk.org/collect-intro)
+
 **Getting ODK Collect**
 1. With your Android powered tablet or smartphone, go to Google Play store. Search for ODK Collect. Install it into your device.
 
