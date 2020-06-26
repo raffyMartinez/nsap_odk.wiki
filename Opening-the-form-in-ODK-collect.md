@@ -20,3 +20,6 @@ You can configure how to navigate between pages of the form using these steps.<b
 <img src= "https://user-images.githubusercontent.com/32430299/85675465-54daee00-b6f8-11ea-9468-1398c045139f.jpg" width="300"><br><br>
 5. You can choose any of the three choices in navigating between pages in the form. My preference is the middle option because I find it easier and prevents me from accidentally changing pages.<br><br>
 <img src= "https://user-images.githubusercontent.com/32430299/85675461-54425780-b6f8-11ea-8532-baa23f4d87ac.jpg" width="300"><br><br>
+
+
+We will discuss next the (parts of a screen)[https://github.com/raffyMartinez/nsap_odk/wiki/Parts-of-the-electronic-form] that shows an ODK form 
