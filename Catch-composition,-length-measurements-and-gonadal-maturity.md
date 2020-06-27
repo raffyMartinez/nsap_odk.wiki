@@ -2,7 +2,7 @@ This is the last section of the form where data on catch composition, length mea
 
 For catch composition, these are the species groups that are considered:
 
-|Species group|Description|Taxonomic groups|Number of species|Sources|
+|Species group|Description|Taxonomic groups|Number of species|Source of list of species|
 |---|---|---|---|---|
 |Fish|All fishes belong to this group|Fish|3600+|Fishbase, especially this page on [Fishes of Philippines](https://www.fishbase.se/FieldGuide/CountryFieldGuideList.php?requesttimeout=9999&Country=608)|
 |Invertebrates|All invertebrates like Crustaceans and Mollusks are included in this category|-&nbsp;Bivalve shells<br>-&nbsp;Crabs<br>-&nbsp;Cephalopods<br>-&nbsp;Lobsters<br>-&nbsp;Sea cucumbers<br>-&nbsp;Shrimps<br>-&nbsp;Lobsters<br>-&nbsp;Stomatopods|100+|FAO Species Identification Guide for Fishery Purposes, The Living Marine Resources of the Western Central Pacific <br><br>(see note below)|
