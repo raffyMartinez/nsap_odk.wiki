@@ -45,7 +45,7 @@ Since we already know the taxonomic category of the species being measured, the 
 
 
 |What you selected in Question # 2|Questions|Description|Constraint|
-|---|---|---|---|---|
+|---|---|---|---|
 |Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero|
 |Length weight|Length|Lenght of a measured individual|Numeric values greater than zero|
 |Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
