@@ -4,9 +4,9 @@ Soak time is an indicator of the length of time of actual fishing activity.  Gen
 
 The user interface for this part of the form is divided into several pages.
 
-Relevance condition determines if a question is displayed on the form or not. In question # 2 for example, the relevance condition is "Yes to # 1". This means that question # 2 is only shown if you answered Yes to question # 1.
+Visibility condition determines if a question is displayed on the form or not. In question # 2 for example, the condition is "Yes to # 1". This means that question # 2 is only shown if you answered Yes to question # 1.
 
-|Page|Question|Description|Relevance condition|Constraint|Required|
+|Page|Question|Description|Visibility condition|Constraint|Required|
 |---|---|---|---|---|---|
 |1|Include gear soak time|A selection of 2 choices between Yes or No<br><br>If you answer No to this question, you will proceed to the next section of the form on measuring fishing effort|none|none|Yes|
 |2|Include vessel tracking|You have to select between Yes or No|Yes to # 1|None|Yes|
