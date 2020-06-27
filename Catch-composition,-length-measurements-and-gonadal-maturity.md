@@ -30,3 +30,12 @@ The next questions belong to a set that will be asked repeatedly depending on th
 |8|Sample weight of the species|none|Enter the sampled weight of the species|Yes to # 1|Numeric value greater than zero|yes|
 
 You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, the color of the status becomes red indicating an error condition and the status text will say that sum of catch composition weight is overweight.
+
+The next set of questions are all related to length measurements. The number of questions in the set will depend on what you selected in question # 2.
+Since we already know the taxonomic category of the species being measured, the form will prompt you for the appropriate length category. 
+|Taxonomic category|Length types|Notes|
+|---|---|---|---|
+|Fish|Standard length<br>Total length<br>Fork length|The source of length types for all fish species initially is from Fishbase. Please be aware that in Fishbase, length types are not consistent for fish of the same genus. For example, of the 10 species in the _Sardinella_ genus, the data for lenght type is standard length, while 2 species _S. gibbosa_ and _S. tawilis_ have total length for lenght type.|
+|Crabs|Carapace width for most crabs, and Carapace lenght for _Ranina_||
+
+1. Listing of lengths- This is just a simple enumeration of the lengths of the individuals in a species.
