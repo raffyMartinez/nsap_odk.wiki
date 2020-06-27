@@ -13,6 +13,6 @@ Primary sources for invertebrates are:
 2. [Volume 2: Cephalopods, crustaceans, holothurians and sharks](http://www.fao.org/3/w7192e/w7192e00.htm)
 
 The table below contains the questions related to catch composition and length measurements.
-|#|Question|Default answer|Description|Relevance|Constraints|Required|
-|---|---|---|---|---|---|
+|#|Question|Default answer|Description|Visibility condition|Constraints|Required|
+|---|---|---|---|---|---|---|
 |1|Include catch composition|Yes|Select Yes or No<br><br>Answering no takes you to the end of the form|none|none|yes|
