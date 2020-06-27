@@ -35,7 +35,7 @@ The next set of questions are all related to length measurements. The number of 
 Since we already know the taxonomic category of the species being measured, the form will prompt you for the appropriate length category. 
 |Taxonomic category|Length types|Notes|
 |---|---|---|
-|Fish|Standard length<br>Total length<br>Fork length|The source of length types for all fish species initially is from Fishbase. Please be aware that in Fishbase, length types are not consistent for fish of the same genus. For example, of the 10 species in the _Sardinella_ genus, the data for lenght type is standard length, while 2 species _S. gibbosa_ and _S. tawilis_ have total length for lenght type.|
+|Fish|Standard length<br>Total length<br>Fork length|The source of length types for all fish species initially is from Fishbase. Please be aware that in Fishbase, length types are not consistent for fish of the same genus. For example, of the 10 species in the _Sardinella_ genus, 8 species have a length type of standard length, while 2 species _S. gibbosa_ and _S. tawilis_ have length type of total length.|
 |Crabs|Carapace width for most crabs, and Carapace length for _Ranina_ and _Birgus_||
 |Cephalopods|Maximum  length}||
 |Lobsters|Body length||
