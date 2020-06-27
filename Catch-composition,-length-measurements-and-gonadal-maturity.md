@@ -18,3 +18,11 @@ The table below contains the questions related to catch composition and length m
 |1|Include catch composition|Yes|Select Yes or No<br><br>Answering no takes you to the end of the form|none|none|yes|
 |2|How are length measurements recorder|None|You will select among 4 options<br><br>-None<br>-Listing of weights<br>-Length weight<br>-Length frequency|Yes to #1|none|yes|
 |3|Are you including LW and gonadal maturity|No|Select Yes or No|Yes to #1|none|yes|
+
+
+The next questions belong to a set that will be asked repeatedly depending on the number of species in your catch composition.
+|#|Question|Default answer|Description|Visibility condition|Constraints|Required|
+|---|---|---|---|---|---|---|
+|4|Taxa|Fish|You will select one item from a list the taxonomic group of the species that you will be inputting|Yes to #1|none|yes|
+|5|Seach species name|none|You will type in the first 3 letters of the species names of fish|Only if you selected Fish in #4|Must be at least 3 letters long|yes|
+|6|Species|A list of species names where you have to select only one item<br><br>For fish, the list is detemined by what you typed in #5<br>For invertebrates, the list is determined by what you selected in #4|none|yes|
