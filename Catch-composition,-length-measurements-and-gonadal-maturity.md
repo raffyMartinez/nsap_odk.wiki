@@ -5,7 +5,7 @@ For catch composition, these are the species groups that are considered:
 |Species group|Description|Taxonomic groups|Number of species|Sources|
 |---|---|---|---|---|
 |Fish|All fishes belong to this group|Fish|3600+|Fishbase, especially this page on [Fishes of Philippines](https://www.fishbase.se/FieldGuide/CountryFieldGuideList.php?requesttimeout=9999&Country=608)|
-|Invertebrates|All invertebrates like Crustaceans and Mollusks are included in this category|-&nbsp;Bivalve shells<br>-&nbsp;Crabs<br>-&nbsp;Cephalopods<br>-&nbsp;Lobsters<br>-&nbsp;Sea cucumbers<br>-&nbsp;Shrimps|100+|FAO Species Identification Guide for Fishery Purposes, The Living Marine Resources of the Western Central Pacific <br><br>(see note below)|
+|Invertebrates|All invertebrates like Crustaceans and Mollusks are included in this category|-&nbsp;Bivalve shells<br>-&nbsp;Crabs<br>-&nbsp;Cephalopods<br>-&nbsp;Lobsters<br>-&nbsp;Sea cucumbers<br>-&nbsp;Shrimps-&nbsp;Lobsters-&nbsp;Stomatopods|100+|FAO Species Identification Guide for Fishery Purposes, The Living Marine Resources of the Western Central Pacific <br><br>(see note below)|
 
 Note:
 Primary sources for invertebrates are:
@@ -36,6 +36,11 @@ Since we already know the taxonomic category of the species being measured, the 
 |Taxonomic category|Length types|Notes|
 |---|---|---|
 |Fish|Standard length<br>Total length<br>Fork length|The source of length types for all fish species initially is from Fishbase. Please be aware that in Fishbase, length types are not consistent for fish of the same genus. For example, of the 10 species in the _Sardinella_ genus, the data for lenght type is standard length, while 2 species _S. gibbosa_ and _S. tawilis_ have total length for lenght type.|
-|Crabs|Carapace width for most crabs, and Carapace lenght for _Ranina_||
+|Crabs|Carapace width for most crabs, and Carapace length for _Ranina_ and _Birgus_||
+|Cephalopods|Maximum  length}||
+|Lobsters|Body length||
+|Shrimps|Body length||
+|Stomatopods|Body length||
+
 
 1. Listing of lengths- This is just a simple enumeration of the lengths of the individuals in a species.
