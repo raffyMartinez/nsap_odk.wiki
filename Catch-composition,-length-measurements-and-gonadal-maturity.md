@@ -31,6 +31,7 @@ The next questions belong to a set that will be asked repeatedly depending on th
 
 You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, the color of the status becomes red indicating an error condition and the status text will say that sum of catch composition weight is overweight.
 
+
 The next set of questions are all related to length measurements. The number of questions in the set will depend on what you selected in question # 2.
 Since we already know the taxonomic category of the species being measured, the form will prompt you for the appropriate length category. 
 |Taxonomic category|Length types|Notes|
@@ -52,6 +53,7 @@ These are the questions that are asked for length measurements. These questions 
 |11|Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
 |12|Length frequency|Length class|Length class usually in intervals of half a cm|Numeric values greater than zero|
 |13|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
+
 
 Lastly, if you want to include gonadal maturity, sex, length, and weight for individuals belonging to the same species, these repeating set of questions will be asked.
 |#|Question|Description|Constraint|
