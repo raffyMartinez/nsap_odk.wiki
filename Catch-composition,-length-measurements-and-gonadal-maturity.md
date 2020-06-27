@@ -16,7 +16,7 @@ The table below contains the questions related to catch composition and length m
 |#|Question|Default answer|Description|Visibility condition|Constraints|Required|
 |---|---|---|---|---|---|---|
 |1|Include catch composition|Yes|Select Yes or No<br><br>Answering no takes you to the end of the form|none|none|yes|
-|2|How are length measurements recorder|None|You will select among 4 options<br><br>-None<br>-Listing of weights<br>-Length weight<br>-Length frequency|Yes to #1|none|yes|
+|2|How are length measurements recorder|None|You will select among 4 options<br><br>-None<br>-Listing of lengths<br>-Length weight<br>-Length frequency|Yes to #1|none|yes|
 |3|Are you including LW and gonadal maturity|No|Select Yes or No|Yes to #1|none|yes|
 
 
@@ -43,4 +43,11 @@ Since we already know the taxonomic category of the species being measured, the 
 |Stomatopods|Body length||
 
 
-1. Listing of lengths- This is just a simple enumeration of the lengths of the individuals in a species.
+
+|What you selected in Question # 2|Questions|Description|Constraint|
+|---|---|---|---|---|
+|Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero|
+|Length weight|Length|Lenght of a measured individual|Numeric values greater than zero|
+|Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
+|Length frequency|Length class|Length class usually in intervals of half a cm||
+|Length frequency|Frequency|Number of individuals belonging to the length class||
