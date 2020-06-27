@@ -26,3 +26,7 @@ The next questions belong to a set that will be asked repeatedly depending on th
 |4|Taxa|Fish|You will select one item from a list the taxonomic group of the species that you will be inputting|Yes to #1|none|yes|
 |5|Seach species name|none|You will type in the first 3 letters of the species names of fish|Only if you selected Fish in #4|Must be at least 3 letters long|yes|
 |6|Species|none|A list of species names where you have to select only one item<br><br>For fish, the list is detemined by what you typed in #5<br>For invertebrates, the list is determined by what you selected in #4|Yes to # 1|none|yes|
+|7|Weight of species|none|Enter the weight of the species|Yes to # 1|Numeric value greater than zero|yes|
+|8|Sample weight of the species|none|Enter the sampled weight of the species|Yes to # 1|Numeric value greater than zero|yes|
+
+You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, the color of the status becomes red indicating an error condition.
