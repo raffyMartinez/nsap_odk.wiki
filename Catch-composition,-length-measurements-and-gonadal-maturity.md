@@ -50,8 +50,8 @@ These are the questions that are asked for length measurements. These questions 
 |Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero|
 |Length weight|Length|Lenght of a measured individual|Numeric values greater than zero|
 |Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
-|Length frequency|Length class|Length class usually in intervals of half a cm||
-|Length frequency|Frequency|Number of individuals belonging to the length class||
+|Length frequency|Length class|Length class usually in intervals of half a cm|Numeric values greater than zero|
+|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
 
 Lastly, if you want to include gonadal maturity, sex, length, and weight for individuals belonging to the same species, these repeating set of questions will be asked.
 |#|Question|Description|Constraint|
