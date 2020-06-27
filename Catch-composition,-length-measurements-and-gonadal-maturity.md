@@ -45,19 +45,19 @@ Since we already know the taxonomic category of the species being measured, the 
 
 These are the questions that are asked for length measurements. These questions will be repeated.
 
-|What you selected in Question # 2|Questions|Description|Constraint|
-|---|---|---|---|
-|Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero|
-|Length weight|Length|Lenght of a measured individual|Numeric values greater than zero|
-|Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
-|Length frequency|Length class|Length class usually in intervals of half a cm|Numeric values greater than zero|
-|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
+|#|What you selected in Question # 2|Questions|Description|Constraint|
+|---|---|---|---|---|
+|9|Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero|
+|10|Length weight|Length|Lenght of a measured individual|Numeric values greater than zero|
+|11|Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
+|12|Length frequency|Length class|Length class usually in intervals of half a cm|Numeric values greater than zero|
+|13|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
 
 Lastly, if you want to include gonadal maturity, sex, length, and weight for individuals belonging to the same species, these repeating set of questions will be asked.
 |#|Question|Description|Constraint|
 |---|---|---|---|
-|1|Length of individual|Input the length of an individual from the species group|Numbers greater than zero|
-|2|Weight of individual|Input the weight of an individual|Numbers greater than zero|
-|3|Sex|Select one item from the list|none|
-|4|Maturity stage|Select one item from the list|none|
-|5|Weight of stomach content|Input weight|Numbers greater than zero|
+|14|Length of individual|Input the length of an individual from the species group|Numbers greater than zero|
+|15|Weight of individual|Input the weight of an individual|Numbers greater than zero|
+|16|Sex|Select one item from the list|none|
+|17|Maturity stage|Select one item from the list|none|
+|18|Weight of stomach content|Input weight|Numbers greater than zero|
