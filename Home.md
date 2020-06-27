@@ -9,3 +9,7 @@
 ### [FMA, fishing grounds, landing site, gear, vessel and weight of catch](https://github.com/raffyMartinez/nsap_odk/wiki/FMA,-Fishing-ground,-landing-site,-gear,-fishing-vessel-and-weight-of-catch)
 
 ### [Gear soak time and tracking](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-tracking)
+
+### [Measuring effort](https://github.com/raffyMartinez/nsap_odk/wiki/Measuring-effort)
+
+### [Catch composition, length measurements, and gonadal maturity](https://github.com/raffyMartinez/nsap_odk/wiki/Catch-composition,-length-measurements-and-gonadal-maturity)
