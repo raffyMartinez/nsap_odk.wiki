@@ -16,3 +16,5 @@ The table below contains the questions related to catch composition and length m
 |#|Question|Default answer|Description|Visibility condition|Constraints|Required|
 |---|---|---|---|---|---|---|
 |1|Include catch composition|Yes|Select Yes or No<br><br>Answering no takes you to the end of the form|none|none|yes|
+|2|How are length measurements recorder|None|You will select among 4 options<br><br>-None<br>-Listing of weights<br>-Length weight<br>-Length frequency|Yes to #1|none|yes|
+|3|Are you including LW and gonadal maturity|No|Select Yes or No|Yes to #1|none|yes|
