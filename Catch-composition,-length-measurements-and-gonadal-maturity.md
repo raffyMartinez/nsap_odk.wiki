@@ -29,4 +29,4 @@ The next questions belong to a set that will be asked repeatedly depending on th
 |7|Weight of species|none|Enter the weight of the species|Yes to # 1|Numeric value greater than zero|yes|
 |8|Sample weight of the species|none|Enter the sampled weight of the species|Yes to # 1|Numeric value greater than zero|yes|
 
-You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, the color of the status becomes red indicating an error condition.
+You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, the color of the status becomes red indicating an error condition and the status text will say that sum of catch composition weight is overweight.
