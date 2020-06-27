@@ -46,16 +46,18 @@ Since we already know the taxonomic category of the species being measured, the 
 |Stomatopods|Body length||
 
 
+
 These are the questions that are asked for length measurements. These questions will be repeated.
 
 |#|What you selected in Question # 2|Questions|Description|Constraint|
 |---|---|---|---|---|
-|9|Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero|
-|10|Length weight|Length|Lenght of a measured individual|Numeric values greater than zero|
+|9|Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero but should not exceed max length of the species|
+|10|Length weight|Length|Lenght of a measured individual|Numeric values greater than zero but should not exceed max length of the species|
 |11|Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
 |12|Length frequency|Length class|Length class usually in intervals of half a cm|Numeric values greater than zero|
 |13|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
 
+Note that for lengths, we are able to use a constraint that it should not exceed that max length of the species. This is possible because one of the CSV files that you uploaded into your device contains length data for most of the fish species that are used for food. That length data in turn was taken from FishBase.
 
 Lastly, if you want to include gonadal maturity, sex, length, and weight for individuals belonging to the same species, these repeating set of questions will be asked.
 |#|Question|Description|Constraint|
