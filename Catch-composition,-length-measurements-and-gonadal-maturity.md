@@ -62,7 +62,7 @@ Note that for lengths, we are able to use a constraint that it should not exceed
 Lastly, if you want to include gonadal maturity, sex, length, and weight for individuals belonging to the same species, these repeating set of questions will be asked.
 |#|Question|Description|Constraint|
 |---|---|---|---|
-|14|Length of individual|Input the length of an individual from the species group|Numbers greater than zero|
+|14|Length of individual|Input the length of an individual from the species group|Numbers greater than zero but not to exceed max length of the species|
 |15|Weight of individual|Input the weight of an individual|Numbers greater than zero|
 |16|Sex|Select one item from the list|none|
 |17|Maturity stage|Select one item from the list|none|
