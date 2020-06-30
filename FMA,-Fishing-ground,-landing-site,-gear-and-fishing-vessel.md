@@ -26,4 +26,4 @@ Required input are denoted with a red asterisk. You can only move to the next pa
 |16|Provide name of fishing vessel|Provide name of fishing vessel by selecting from a list or by typing it|none|Yes|
 
 
-Next section: [Vessel]catch(https://github.com/raffyMartinez/nsap_odk/wiki/Vessel-catch)
+Next section: [Vessel catch](https://github.com/raffyMartinez/nsap_odk/wiki/Vessel-catch)
