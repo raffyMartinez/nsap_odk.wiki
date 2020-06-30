@@ -16,7 +16,7 @@ Visibility condition determines if a question is displayed on the form or not. I
 
 The next questions belong to a repeating set. A fisher could do multiple hauls using his gear in one fishing trip. Likewise, a fisher may have multiple gears with him (e.g. fish traps) and he scatters them around his favorite fishing spot. So soak time is asked for each individual haul or for each individual gear. ODK collect will propmpt you if you want to Add "Setting and hauling of gear and waypoints".
 
-|Page|Question|Description|Relevance condition|Constraint|Required|
+|Page|Question|Description|Visibility condition|Constraint|Required|
 |---|---|---|---|---|---|
 |6|Time gear was set|Provide date and time when gear was immersed into the water <br><br>This question and the rest of the remaining questions belong to a repeating group. <br><br>You will get a message asking if you want to "Add 'Setting and hauling of gear and waypoints'". As long as your reply is to Add, then you will be asked to answer the same set of questions.|Yes to # 1|Must be after time of departure from landing site but before time of arrival back to the landing site|Yes|
 |7|Waypoint at gear set|Provide waypoint name taken during setting of the fishing gear|Yes to # 1|None|Yes|
