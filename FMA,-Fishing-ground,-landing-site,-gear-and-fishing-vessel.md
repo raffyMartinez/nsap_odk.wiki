@@ -24,8 +24,6 @@ Required input are denoted with a red asterisk. You can only move to the next pa
 |14|Search for name or show all names|You are presented 2 choices:<br>Search name of vessel-If you know the name of the vessel, you can type in at least two letters of the name, then you can select from a list of names<br>Show entire list of vessels-If you do not know the name of the vessel, you can use this option. Be aware that this list can be potentially long|none|Yes|
 |15|Type in 2 or more letters of vessel name|If you selected the first option above, this is where you type in at least 2 consecutive letters of the fishing vessel's name|none|Yes|
 |16|Provide name of fishing vessel|Provide name of fishing vessel by selecting from a list or by typing it|none|Yes|
-|17|Number of boxes holding the catch||Must be numeric values greater than zero|No|
-|18|Weight of catch|Weight of the landed catch in kilograms<br> **Note:** What to do when there is no catch is not yet incorporated in this form|Must be a numeric value greater than zero|Yes|
-|19|Weight of sampled catch||||
 
-Next section: [Gear soak time and tracking](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-tracking)
+
+Next section: [Vessel]catch(https://github.com/raffyMartinez/nsap_odk/wiki/Vessel-catch)
