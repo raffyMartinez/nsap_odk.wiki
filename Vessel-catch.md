@@ -8,3 +8,5 @@ This section is where data on the volume of the catch is entered.  Data related 
 |4|Number of boxes sampled||Must be a numeric value greater than zero||
 |5|Raising factor||Must be a numeric value greater than zero||
 |6|Remarks||||
+
+Next section:[Gear soak time and tracking](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-tracking)
