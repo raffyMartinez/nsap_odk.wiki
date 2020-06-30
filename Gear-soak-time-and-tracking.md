@@ -19,8 +19,8 @@ The next questions belong to a repeating set. A fisher could do multiple hauls u
 |Page|Question|Description|Visibility condition|Constraint|Required|
 |---|---|---|---|---|---|
 |6|Time gear was set|Provide date and time when gear was immersed into the water <br><br>This question and the rest of the remaining questions belong to a repeating group. <br><br>You will get a message asking if you want to "Add 'Setting and hauling of gear and waypoints'". As long as your reply is to Add, then you will be asked to answer the same set of questions.|Yes to # 1|Must be after time of departure from landing site but before time of arrival back to the landing site|Yes|
-|7|Waypoint at gear set|Provide waypoint name taken during setting of the fishing gear|Yes to # 1|None|Yes|
+|7|Waypoint at gear set|Provide waypoint name taken during setting of the fishing gear|Yes to # 2|None|Yes|
 |8|Time gear was hauled|Provide date and time gear was taken out of the water|Yes to # 1|Must be after time of gear set but before time of arrival back at landing site|Yes|
-|9|Waypoint at gear haul|Waypoint taken when gear was out of the water. Only relevant for active gears such as trawls, drift gill nets and other gears that move horizontally across the water|Yes to # 1|None|No|
+|9|Waypoint at gear haul|Waypoint taken when gear was out of the water. Only relevant for active gears such as trawls, drift gill nets and other gears that move horizontally across the water|Yes to # 2|None|No|
 
 Next section: [Measuring fishing effort](https://github.com/raffyMartinez/nsap_odk/wiki/Measuring-effort)
