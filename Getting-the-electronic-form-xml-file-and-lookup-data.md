@@ -7,3 +7,5 @@ Both XML and csv files are available in one shared zipped file. In Google drive,
 The version of the electronic form in the link is 6.10.74
 
 **IMPORTANT** This page will always contain the latest version of the electronic form. If you want to check for updates, just go back to this page.
+
+This is a link to the xls file that contains data uploaded using ODK Collect. [Excel file of uploaded data](https://docs.google.com/spreadsheets/d/e/2PACX-1vRd7yMROjCTOgJf7UuM_uDLwvW2YZb4R3Na9-QPqkPk_ki6nLQOx_0Wbbb9itL_BOfBXA1XxMRpNRFV/pub?output=xlsx)
