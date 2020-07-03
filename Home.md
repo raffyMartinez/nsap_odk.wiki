@@ -6,7 +6,9 @@
 
 ### [Parts of a form](https://github.com/raffyMartinez/nsap_odk/wiki/Parts-of-the-electronic-form)
 
-### [FMA, fishing grounds, landing site, gear, vessel and weight of catch](https://github.com/raffyMartinez/nsap_odk/wiki/FMA,-Fishing-ground,-landing-site,-gear,-fishing-vessel-and-weight-of-catch)
+### [FMA, fishing grounds, landing site, gear, and fishing vessel](https://github.com/raffyMartinez/nsap_odk/wiki/FMA,-Fishing-ground,-landing-site,-gear-and-fishing-vessel)
+
+### [Vessel catch](https://github.com/raffyMartinez/nsap_odk/wiki/Vessel-catch)
 
 ### [Gear soak time and tracking](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-tracking)
 
