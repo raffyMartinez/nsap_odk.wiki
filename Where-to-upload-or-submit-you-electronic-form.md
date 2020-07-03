@@ -4,7 +4,7 @@ You have four options:
 
 |Option|Description|Instructions|Pros|Cons|
 |---|---|---|---|---|
-|Upload to Google sheets|Easiest option so far||Free|Slow|
+|Upload to Google sheets|Easiest option so far|[YouTube video](https://www.youtube.com/watch?v=GnXwGmhaI9U&t=257s)|Free|Slow|
 |Upload to Kobotoolbox.org|Also easy, however the server has recently been updated and the uploading the form causes a server 500 error||Fast|Limited to 10000 uploads per month
 |Upload to your own server|ODK and its derivatives are free. You can setup your own server to accept uploads coming from your ODK Collect forms||You are totally in control|Requires multitude of skillsets|
 |Upload to a paid server|There are providers that offer servers that cater to ODK uploads||You are totally in control|Not free|
