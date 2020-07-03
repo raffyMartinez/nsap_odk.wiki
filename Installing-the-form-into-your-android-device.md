@@ -7,7 +7,7 @@ For a thorough introduction to the ODK app, how it is used and setup, there is n
 
 2. Connect your phone to computer using USB cable.
 
-3. You should already have a copy of the the set of files used in creating the electronic form with you. If you have a zipped file, unzip it first in your computer. These are the files that you should have.
+3. You should already have a copy of the the set of files used in creating the electronic form with you. If you have a zipped file, unzip it first in your computer. These are the files that you should have. If you do not have the installation files, you can read here in [how to get the form definition xml file and associated lookup csv files](https://github.com/raffyMartinez/nsap_odk/wiki/Getting-the-e-form-xml-file-and-lookup-data)
 
 <img src="https://user-images.githubusercontent.com/32430299/85667869-a2535d00-b6f0-11ea-909c-caf30409cbec.jpg" width="500">
 
