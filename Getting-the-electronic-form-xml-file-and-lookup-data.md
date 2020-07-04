@@ -8,4 +8,4 @@ The version of the electronic form in the link is 6.10.76
 
 **IMPORTANT** This page will always contain the latest version of the electronic form. If you want to check for updates, just go back to this page.
 
-This is a link to the xls file that contains data uploaded using ODK Collect. [Excel file of uploaded data](https://docs.google.com/spreadsheets/d/e/2PACX-1vSMX5UFvhivYA83lqXZhHTfqySW1zeR91lmcnjucK1Fdmyvgxdqp4SN-91zphFq4fKbjl13j7ypNQpq/pub?output=xlsx)
+This is a link to the xls file that contains data uploaded using ODK Collect. [Excel file of uploaded data](https://docs.google.com/spreadsheets/d/e/2PACX-1vSh19-OwZC3i-HP2_bKin2iHmeA9OuNaiEOxmVekIlqt61cs0H-0IqdwrTy3wDxNnDb0xUyGkHBqA5y/pub?output=xlsx)
