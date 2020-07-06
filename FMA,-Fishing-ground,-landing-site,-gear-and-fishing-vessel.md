@@ -22,4 +22,4 @@ Required input are denoted with a red asterisk. You can only move to the next pa
 
 
 
-Next section: [Vessel catch](https://github.com/raffyMartinez/nsap_odk/wiki/Vessel-catch)
+Next section: [Fishing vessel](https://github.com/raffyMartinez/nsap_odk/wiki/Fishing-vessel)
