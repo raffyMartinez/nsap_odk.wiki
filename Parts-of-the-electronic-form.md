@@ -19,4 +19,4 @@ Back and Next buttons - use these buttons to go back one page or to move forward
 <img src="https://user-images.githubusercontent.com/32430299/85688701-91144b80-b704-11ea-97bf-bcd0f0508820.png" width="300"><br><br>
 
 
-Next section: [FMA, fishing ground, landing site, gear, vessel and weight of catch](https://github.com/raffyMartinez/nsap_odk/wiki/FMA,-Fishing-ground,-landing-site,-gear,-fishing-vessel-and-weight-of-catch)
+Next section: [FMA, fishing ground, landing site, and fishing gear](https://github.com/raffyMartinez/nsap_odk/wiki/FMA,-Fishing-ground,-landing-site,-and-fishing-gear)
