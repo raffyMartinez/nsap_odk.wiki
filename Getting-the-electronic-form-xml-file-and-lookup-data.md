@@ -6,7 +6,7 @@ As of this writing, there are 2 ways to get your xml file that does not require 
 
 |Method|Description|Links|
 |---|---|---|
-|Google drive|Free, simple to setup, but slow|[Link to the xml file](https://drive.google.com/file/d/16RuZG29uSK079ko1euK92-4fu_b8EY_v/view?usp=sharing)<br><br>[Link to csv files and other media]() |
+|Google drive|Free, simple to setup, but slow| * [Link to the xml file](https://drive.google.com/file/d/16RuZG29uSK079ko1euK92-4fu_b8EY_v/view?usp=sharing)<br>[Link to csv files and other media]()<br> |
 |kobotoolbox.org|Free, requires registration, setting up, fast|Discussed below|
 
 
