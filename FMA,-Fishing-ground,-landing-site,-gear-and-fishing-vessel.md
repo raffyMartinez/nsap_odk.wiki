@@ -19,11 +19,7 @@ Required input are denoted with a red asterisk. You can only move to the next pa
 |9|Provide name of landing site|Provide name of landing site by selecting from a list or by typing it|none|Yes|
 |10|Select gear from a list|You are presented 2 choices:<br>Yes - You will select one name from a list of fishing gears in the region<br>No - You have to type the name of the fishing gear|none|Yes|
 |11|Provide name of fishing gear|Provide name of fishing gear by selecting it from a list or by typing it in|none|Yes|
-|12|Select vessel from a list|You are presented 2 choices:<br>Yes - You will select one name from a list of fishing vessels in the region<br>No - You have to type the name of the fishing vessel|none|Yes|
-|13|Select fisheries sector|You are presented 2 choices:<br>- Commercial fisheries<br>- Municipal fisheries|none|Yes|
-|14|Search for name or show all names|You are presented 2 choices:<br>Search name of vessel-If you know the name of the vessel, you can type in at least two letters of the name, then you can select from a list of names<br>Show entire list of vessels-If you do not know the name of the vessel, you can use this option. Be aware that this list can be potentially long|none|Yes|
-|15|Type in 2 or more letters of vessel name|If you selected the first option above, this is where you type in at least 2 consecutive letters of the fishing vessel's name|none|Yes|
-|16|Provide name of fishing vessel|Provide name of fishing vessel by selecting from a list or by typing it|none|Yes|
+
 
 
 Next section: [Vessel catch](https://github.com/raffyMartinez/nsap_odk/wiki/Vessel-catch)
