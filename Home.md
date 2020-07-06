@@ -6,7 +6,7 @@
 
 ### [Parts of a form](https://github.com/raffyMartinez/nsap_odk/wiki/Parts-of-the-electronic-form)
 
-### [FMA, fishing grounds, landing site, and fishing gear](https://github.com/raffyMartinez/nsap_odk/wiki/FMA,-Fishing-ground,-landing-site,-gear-and-fishing-vessel)
+### [FMA, fishing grounds, landing site, and fishing gear](https://github.com/raffyMartinez/nsap_odk/wiki/FMA,-Fishing-ground,-landing-site,-and-fishing-gear)
 
 ### [Fishing vessel](https://github.com/raffyMartinez/nsap_odk/wiki/Fishing-vessel)
 
