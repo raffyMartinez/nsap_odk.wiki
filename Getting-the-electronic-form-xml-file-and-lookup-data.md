@@ -6,8 +6,8 @@ As of this writing, there are 2 ways to get your xml file that does not require 
 
 |Method|Description|Links|
 |---|---|---|
-|Google drive|Pros: Free, simple to setup <br> Cons: Slow upload of submissions, Google sheet has 5 million row limit|[Link to the xml file](https://drive.google.com/file/d/16RuZG29uSK079ko1euK92-4fu_b8EY_v/view?usp=sharing)<br><br>[Link to all required files (xml, csv and other media)]()pls see note|
-|kobotoolbox.org|Pros: Free, fast upload of data <br> Cons: Limit of 10,000 uploads/month, requires registration, setting up|Discussed below|
+|Google drive|Pros: Free, simple to setup <br> Cons: Slow upload of submissions, Google sheet has 5 million row limit|Discussed below on Google sheet stuff|
+|kobotoolbox.org|Pros: Free, fast upload of data <br> Cons: Limit of 10,000 uploads/month, requires registration, setting up|Discussed below on kobotoolbox stuff|
 
 
 
