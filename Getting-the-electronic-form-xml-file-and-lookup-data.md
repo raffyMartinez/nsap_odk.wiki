@@ -31,5 +31,10 @@ For two reasons, it is strongly advised that anyone who wants to use the electro
 1. Fisheries data will become huge in no time and to avoid the 10,000 upload limit/month, each group of users must have its own account
 2. You do not want your data mixed up with the data from other groups.
 
-Steps for working with kobotoolbox
+Overview of the steps for working with kobotoolbox
 1. Register for a free account at [kf.kobotoolbox.org](https://kf.kobotoolbox.org/)
+2. Make sure that you have a copy of the xlsform file that you will upload to kobotoolbox. The xlsform file is the "source code" of the electronic form. 
+3. Deploy the xlsform. Once deployed, the xlsform becomes available as an xml file for users to install to their android devices. 
+4. Setup your android device to use the URL of your kobotoolbox account.
+5. Inside ODK collect, use the "Get blank forms" menu item to download the electronic form into your device
+6. After data is encoded, it is submitted to your account in kobotoolbox. 
