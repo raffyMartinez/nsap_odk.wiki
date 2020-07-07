@@ -21,6 +21,9 @@ The version of the electronic form in the link is 6.10.85
 ### Downloading data from google drive
 [Click on this link](https://docs.google.com/spreadsheets/d/e/2PACX-1vRR_tjDdal62BF1n56KeuVkEl5P13g5n4gy0S1j_pxwh92B4vOvC2QH1tl8sB_iRR-GIm0xylADYUFL/pub?output=xlsx) to download data from Google sheets
 
+#### Setting up your own google sheets server for ODK Collect
+This short [Youtube video](https://www.youtube.com/watch?v=GnXwGmhaI9U) is a nice introduction to how to setup your own google sheets server where you can upload data encoded using ODK collect
+
 ## Kobotoolbox stuff
 Kobotoolbox.org offers a server where you can upload your xlsform definition file. From there, you can download electronic forms to your Android device. More importantly, kobotoolbox allows you to upload your data to their servers at a rate of 10,000 submissions per month. THese services are all free but require you to register first.
 
