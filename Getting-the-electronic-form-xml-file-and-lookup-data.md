@@ -28,4 +28,5 @@ For two reasons, it is strongly advised that anyone who wants to use the electro
 1. Fisheries data will become huge in no time and to avoid the 10,000 upload limit/month, each group of users must have its own account
 2. You do not want your data mixed up with the data from other groups.
 
-
+Steps for working with kobotoolbox
+1. Register for a free account at [kf.kobotoolbox.org](kf.kobotoolbox.org)
