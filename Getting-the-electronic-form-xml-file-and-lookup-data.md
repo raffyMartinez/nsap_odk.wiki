@@ -12,7 +12,7 @@ As of this writing, there are 2 ways to get your xml file that does not require 
 
 
 ## Google sheets stuff 
-Both XML and csv files are available in one shared folder. In Google drive, please [get the shared folder using this link](https://drive.google.com/file/d/1usxSya0uNFifg0YlSE6UDahkTEBTp-YT/view?usp=sharing)
+Both XML and csv files are available in one shared folder. In Google drive, please [get the shared folder using this link](https://drive.google.com/drive/folders/1vCSfC40qWVkbAhpX9pc82aMN4-7FIwIP?usp=sharing)
 
 The version of the electronic form in the link is 6.10.79
 
