@@ -29,4 +29,4 @@ For two reasons, it is strongly advised that anyone who wants to use the electro
 2. You do not want your data mixed up with the data from other groups.
 
 Steps for working with kobotoolbox
-1. Register for a free account at [kf.kobotoolbox.org](kf.kobotoolbox.org)
+1. Register for a free account at [kf.kobotoolbox.org](https://kf.kobotoolbox.org/)
