@@ -33,8 +33,10 @@ For two reasons, it is strongly advised that anyone who wants to use the electro
 
 Overview of the steps for working with kobotoolbox
 1. Register for a free account at [kf.kobotoolbox.org](https://kf.kobotoolbox.org/)
-2. Make sure that you have a copy of the xlsform file that you will upload to kobotoolbox. The xlsform file is the "source code" of the electronic form. 
-3. Deploy the xlsform. Once deployed, the xlsform becomes available as an xml file for users to install to their android devices. 
-4. Setup your android device to use the URL of your kobotoolbox account.
-5. Inside ODK collect, use the "Get blank forms" menu item to download the electronic form into your device
-6. After data is encoded, it is submitted to your account in kobotoolbox. 
+2. In ODK Collect, click on the Menu (three dots) and select General Settings.
+3. Select Server
+4. In Type, select ODK aggregate
+5. In URL, input https://kc.kobotoolbox.org + the user name of the form's creator so in this case it will be:<br> `https://kc.kobotoolbox.org/raf_martinez`
+6. In Username input the username that you used when registering
+7. In Password, input your password
+8. Inside ODK collect, use the "Get blank forms" menu item to download the electronic form into your device
