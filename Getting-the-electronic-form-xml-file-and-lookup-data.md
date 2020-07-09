@@ -25,7 +25,7 @@ The version of the electronic form in the link is 6.10.86
 This short [Youtube video](https://www.youtube.com/watch?v=GnXwGmhaI9U) is a nice introduction to how to setup your own google sheets server where you can upload data encoded using ODK collect
 
 ## Kobotoolbox stuff
-Kobotoolbox.org offers a server where you can upload your xlsform definition file. From there, you can download electronic forms to your Android device. More importantly, kobotoolbox allows you to upload your data to their servers at a rate of 10,000 submissions per month. THese services are all free but require you to register first.
+Kobotoolbox.org offers a server where you can upload your xlsform definition file. From there, you can download electronic forms to your Android device. More importantly, kobotoolbox allows you to upload your data to their servers at a rate of 10,000 submissions per month. These services are all free but require you to register first.
 
 For two reasons, it is strongly advised that anyone who wants to use the electronic form must have an account at kobotoolbox.org.
 1. Fisheries data will become huge in no time and to avoid the 10,000 upload limit/month, each group of users must have its own account
