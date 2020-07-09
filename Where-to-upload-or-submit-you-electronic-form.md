@@ -9,7 +9,3 @@ You have four options:
 |Upload to your own server|ODK and its derivatives are free. You can setup your own server to accept uploads coming from your ODK Collect forms||You are totally in control|Requires multitude of skillsets both to setup and keep the server running|
 |Upload to a paid server|There are providers that offer servers that cater to ODK uploads||You are totally in control|Not free|
 
-
-Ultimately, the best options are:
-* BFAR to have its own ODK Aggregate or ODK Central server
-* BFAR to pay for a ODK Aggregate or ODK Central server hosted by a 3rd party
