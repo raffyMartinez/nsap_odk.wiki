@@ -5,7 +5,7 @@ These content of the csv files are read by ODK collect and are saved in the app'
 So every time you see a list of landing sites, fishing grounds, vessels and scientific names, these are all coming from the csv files that are located in the media folder of the e-form.
 
 The table below lists the csv files that are used by the app, and their description
-|#||csv file name|description|
+|#|csv file name|description|
 |---|---|---|
 |1|effort_spec_select.csv|Contains the effort specifications for all the gears that will be listed in the e-form|
 |2|effortspec.csv|Contains the full name of the effort specification and the type of data it is expected to contain.<br><br>I-numeric integer values<br>D-numeric decimal values<br>T-text values<br>B-boolean (yes/no) values<br>U-undefined value|
