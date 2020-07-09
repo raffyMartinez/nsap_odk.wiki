@@ -46,4 +46,4 @@ For two reasons, it is strongly advised that anyone who wants to use the electro
 2. Setup one admin account by creating one at kobotoolbox.org
 3. Secure a copy of the file that is used to create the e-form. That file is an excel file that kobotoolbox will use to build the xml file that you will download to your Android device. Get the [xlsform file in this link]()
 4. Upload the file into the admin account and deploy it. After deploying, upload the media files that the form will need (csv and logo file)
-5. Follow steps 1 to 8 as described in [Overview of the steps for working with kobotoolbox](#how-to-setup-your-own-group-of-users-for-encoding-fisheries-landing)
+5. Follow steps 1 to 8 as described in [Overview of the steps for working with kobotoolbox](- how-to-setup-your-own-group-of-users-for-encoding-fisheries-landing)
