@@ -27,10 +27,10 @@ The next questions belong to a set that will be asked repeatedly depending on th
 |---|---|---|---|---|---|---|
 |4|Taxa|Fish|You will select one item from a list the taxonomic group of the species that you will be inputting|Yes to #1|none|yes|
 |5|Select species name from a list?|Yes|Select Yes or No<br><br>Select yes if you want to enter a species name <br><br>Select no if you want to enter a local name, common name or if you don't know the complete species name but you know the genus|None|None|Yes|
-|5|Seach species name|none|You will type in the first 3 letters of the species names of fish|If you select Yes in #4 and you alsoe selected Fish in #5|Must be at least 3 letters long|yes|
-|6|Species|none|A list of species names where you have to select only one item<br><br>For fish, the list is detemined by what you typed in #5<br>For invertebrates, the list is determined by what you selected in #4|Yes to # 1|none|yes|
-|7|Weight of species|none|Enter the weight of the species|Yes to # 1|Numeric value greater than zero|yes|
-|8|Sample weight of the species|none|Enter the sampled weight of the species|Yes to # 1|Numeric value greater than zero|yes|
+|6|Seach species name|none|You will type in the first 3 letters of the species names of fish|If you select Yes in #4 and you alsoe selected Fish in #5|Must be at least 3 letters long|yes|
+|7|Species|none|A list of species names where you have to select only one item<br><br>For fish, the list is detemined by what you typed in #5<br>For invertebrates, the list is determined by what you selected in #4|Yes to # 1|none|yes|
+|8|Weight of species|none|Enter the weight of the species|Yes to # 1|Numeric value greater than zero|yes|
+|9|Sample weight of the species|none|Enter the sampled weight of the species|Yes to # 1|Numeric value greater than zero|yes|
 
 You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, the color of the status becomes red indicating an error condition and the status text will say that sum of catch composition weight is overweight.
 
@@ -52,19 +52,19 @@ These are the questions that are asked for length measurements. These questions 
 
 |#|What you selected in Question # 2|Questions|Description|Constraint|
 |---|---|---|---|---|
-|9|Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero but should not exceed max length of the species|
-|10|Length weight|Length|Lenght of a measured individual|Numeric values greater than zero but should not exceed max length of the species|
-|11|Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
-|12|Length frequency|Length class|Length class usually in intervals of half a cm|Numeric values greater than zero|
-|13|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
+|10|Listing of lengths|Length|You will input the length of a measured individual|Numeric values greater than zero but should not exceed max length of the species|
+|11|Length weight|Length|Lenght of a measured individual|Numeric values greater than zero but should not exceed max length of the species|
+|12|Length weight|Weight|Weight of a measured individual|Numeric values greater than zero|
+|13|Length frequency|Length class|Length class usually in intervals of half a cm|Numeric values greater than zero|
+|14|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
 
 Note that for lengths, we are able to use a constraint that it should not exceed that max length of the species. This is possible because one of the CSV files that you uploaded into your device contains length data for most of the fish species that are used for food. That length data in turn was taken from FishBase.
 
 Lastly, if you want to include gonadal maturity, sex, length, and weight for individuals belonging to the same species, these repeating set of questions will be asked.
 |#|Question|Description|Constraint|
 |---|---|---|---|
-|14|Length of individual|Input the length of an individual from the species group|Numbers greater than zero but not to exceed max length of the species|
-|15|Weight of individual|Input the weight of an individual|Numbers greater than zero|
-|16|Sex|Select one item from the list|none|
-|17|Maturity stage|Select one item from the list|none|
-|18|Weight of stomach content|Input weight|Numbers greater than zero|
+|15|Length of individual|Input the length of an individual from the species group|Numbers greater than zero but not to exceed max length of the species|
+|16|Weight of individual|Input the weight of an individual|Numbers greater than zero|
+|17|Sex|Select one item from the list|none|
+|18|Maturity stage|Select one item from the list|none|
+|19|Weight of stomach content|Input weight|Numbers greater than zero|
