@@ -8,7 +8,7 @@ The table below lists the csv files that are used by the app, and their descript
 |#|csv file name|description|
 |---|---|---|
 |1|effort_spec_select.csv|Contains the effort specifications for all the gears that will be listed in the e-form|
-|2|effortspec.csv|Contains the full name of the effort specification and the type of data it is expected to contain.<br><br>I-numeric integer values<br>D-numeric decimal values<br>T-text values<br>B-boolean (yes/no) values<br>U-undefined value|
+|2|effortspec.csv|Contains the full name of the effort specification and the type of data it is expected to contain.<br><br>I-numeric integer values. Used when expected response are whole numbers (e.g. number of fishers, number of hooks)<br>D-numeric decimal values. Used when expected response are fractional numbers (e.g. depth of net, number of hours fishing) <br>T-text values (e.g. type of bait used) <br>B-boolean (yes/no) values. Used for Yes/No responses (e.g. Is the vessel equipped with sonar?) <br>U-undefined value|
 |3|enumerator_select.csv|contains the names of enumerators by region|
 |4|fg_select.csv|contains the name of fishing grounds by FMA, by region|
 |5|fish_species.csv|Contains species names of fish. It also contains the maximum length and the length type of the fish.|
