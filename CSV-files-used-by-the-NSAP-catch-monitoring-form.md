@@ -1,6 +1,6 @@
 As you may have already realized, the electronic form for collecting fish landing data  relies on csv files for important information on fishing gears, fishing grounds, landing sites, enumerators, and species names. All these files are located inside the media folder that accompanies each e-form.
 
-These content of the csv files are read by ODK collect and are saved in the app's internal database. 
+The content of the csv files are read by ODK collect and are saved in the app's internal database. 
 
 So every time you see a list of landing sites, fishing grounds, vessels and scientific names, these are all coming from the csv files that are located in the media folder of the e-form.
 
