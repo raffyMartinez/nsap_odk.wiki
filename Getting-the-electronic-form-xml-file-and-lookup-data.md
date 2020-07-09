@@ -36,7 +36,7 @@ Overview of the steps for working with kobotoolbox
 2. In ODK Collect, click on the Menu (three dots) and select General Settings.
 3. Select Server
 4. In Type, select ODK aggregate
-5. In URL, input https://kc.kobotoolbox.org + the user name of the form's creator so in this case it will be:<br> `https://kc.kobotoolbox.org/raf_martinez`
+5. In URL, input `https://kc.kobotoolbox.org/[user name of the form's creator]` so in this case it will be:<br> `https://kc.kobotoolbox.org/raf_martinez`
 6. In Username input the username that you used when registering
 7. In Password, input your password
 8. Inside ODK collect, use the "Get blank forms" menu item to download the electronic form into your device
