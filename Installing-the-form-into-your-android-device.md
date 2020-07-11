@@ -12,7 +12,7 @@ For a thorough introduction to the ODK app, how it is used and setup, there is n
 <img src="https://user-images.githubusercontent.com/32430299/85667869-a2535d00-b6f0-11ea-909c-caf30409cbec.jpg" width="500">
 
 
-You should have one xml file, seven csv files, and one graphic (png) file.
+You should have one xml file, 17 csv files (or less if you select to download the version for ODK Aggregate serve), and one graphic (png) file.
 
 ODK Collect will use the xml file as instructions in building the electronic form using ODK collect.
 
