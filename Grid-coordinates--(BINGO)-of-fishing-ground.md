@@ -8,3 +8,6 @@ For an introducrion of this grid system, please refer to this [documentation pag
 |2|Major grid number|Enter the major grid number here|Yes|Expected response is numeric and must be in the vicinity of the selected FMA in the region|Yes to #1|
 |3|Column name|Enter the column name|Yes|Expected response is a single letter from A to Y|Yes to #1|
 |4|Row name|Enter the row name|Yes|Expected response is a number from 1 to 25|Yes to #1|
+
+
+Next section: [Measuring fishing effort](https://github.com/raffyMartinez/nsap_odk/wiki/Measuring-effort)
