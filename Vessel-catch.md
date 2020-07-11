@@ -10,4 +10,4 @@ This section is where data on the volume of the catch is entered.  Data related 
 |6|Raising factor||Must be a numeric value greater than zero|No|Yes to #1|
 |7|Remarks||||None|
 
-Next section: [Gear soak time and tracking](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-tracking)
+Next section: [Grid coordinates of fishing ground](https://github.com/raffyMartinez/nsap_odk/wiki/Grid-coordinates--(BINGO)-of-fishing-ground)
