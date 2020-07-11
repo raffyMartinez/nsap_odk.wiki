@@ -12,6 +12,8 @@
 
 ### [Vessel catch](https://github.com/raffyMartinez/nsap_odk/wiki/Vessel-catch)
 
+### [Grid coordinates of fishing ground](https://github.com/raffyMartinez/nsap_odk/wiki/Grid-coordinates--(BINGO)-of-fishing-ground)
+
 ### [Gear soak time and tracking](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-tracking)
 
 ### [Measuring effort](https://github.com/raffyMartinez/nsap_odk/wiki/Measuring-effort)
