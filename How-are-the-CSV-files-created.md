@@ -44,9 +44,9 @@ The response is:
     "count": 1,
     "returned": 1,
     "data": [
-        {<br>
-            "SpecCode": 4618,<br>
-            "Genus": "Siganus",<br>
+        {
+            "SpecCode": 4618,
+            "Genus": "Siganus",
             "Species": "javus",
             "Author": "(Linnaeus, 1766)",
             "SpeciesRefNo": 1419,
