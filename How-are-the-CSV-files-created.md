@@ -44,9 +44,9 @@ The response is:
     "count": 1,
     "returned": 1,
     "data": [
-        {
-            "SpecCode": 4618,
-            "Genus": "Siganus",
+        {<br>
+            "SpecCode": 4618,<br>
+            "Genus": "Siganus",<br>
             "Species": "javus",
             "Author": "(Linnaeus, 1766)",
             "SpeciesRefNo": 1419,
@@ -151,5 +151,7 @@ The response is:
     ],
     "error": null
 }`
+
+The database is able to query all 3600+ items unattended and with good internet speed, takes less than a second to get the data for each species.
 
 2. We
