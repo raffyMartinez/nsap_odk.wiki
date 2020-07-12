@@ -9,7 +9,7 @@ ODK collect has a small toolbar with 3 items.<br><br>
 The jump menu (depicted as an arrow pointing to the southeast) allows you to see a bird's eye view of the form. This is especially handy when you will be filling up a long form, such as the first page of our electronic form.
 
 For example, the jump menu for our form looks like this:<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/87242640-2c295700-c461-11ea-863c-dcdf1b5185f8.jpg" width="300"><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/87242864-4ebc6f80-c463-11ea-8410-58530854b48d.jpg" width="300"><br><br>
 
 Tapping any folder will reveal its contents. For example, if we tap on the first folder we get a this summary view<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/87242756-284a0480-c462-11ea-86cc-93756d88669a.jpg" width="300"><br><br>
