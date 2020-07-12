@@ -32,7 +32,7 @@ The next questions belong to a set that will be asked repeatedly depending on th
 |8|Weight of species|none|Enter the weight of the species|Yes to # 1|Numeric value greater than zero|yes|
 |9|Sample weight of the species|none|Enter the sampled weight of the species|Yes to # 1|Numeric value greater than zero|yes|
 
-You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, the color of the status becomes red indicating an error condition and the status text will say that sum of catch composition weight is overweight.
+You will see on the end of this group of questions a status report. It tells you what the weight of the catch is and the running sum to species weight. If the sum of species weights is greater than weight of catch, you will see a red warning  saying that sum of catch composition weight is overweight.
 
 
 The next set of questions are all related to length measurements. The number of questions in the set will depend on what you selected in question # 2.
@@ -59,6 +59,8 @@ These are the questions that are asked for length measurements. These questions 
 |14|Length frequency|Frequency|Number of individuals belonging to the length class|Numeric values greater than zero|
 
 Note that for lengths, we are able to use a constraint that it should not exceed that max length of the species. This is possible because one of the CSV files that you uploaded into your device contains length data for most of the fish species that are used for food. That length data in turn was taken from FishBase.
+
+For length-weight data, if the sum of weights for the species exceeds that weight declared in catch composition, a red warning note will be displayed.
 
 Lastly, if you want to include gonadal maturity, sex, length, and weight for individuals belonging to the same species, these repeating set of questions will be asked.
 |#|Question|Description|Constraint|
