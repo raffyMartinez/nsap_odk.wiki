@@ -155,9 +155,9 @@ The response is:
 }`
 
 From the response, we can get the following data:
-1. Maximum length of the species -`"Length": 53`, 
-2. Length type - `"LTypeMaxM": "TL"`
-3. Importance - `"Importance": "commercial"`
+* Maximum length of the species -`"Length": 53`, 
+* Length type - `"LTypeMaxM": "TL"`
+* Importance - `"Importance": "commercial"`<br>
 and other interesting information.
 
 2. We use the database helper to select one or more NSAP regions. The CSV files created will only be relevant to the selected regions. For example, if we select Region 7 and Region 8 only, the csv files for fishing grounds, fishing gears, landing sites and fishing vessels will only contain data for the two selected regions.
