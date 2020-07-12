@@ -154,4 +154,10 @@ The response is:
 
 The database is able to query all 3600+ items unattended and with good internet speed, takes less than a second to get the data for each species.
 
-2. We
+2. We use the database helper to select one or more NSAP regions. The CSV files created will only be relevant to the selected regions. For example, if we select Region 7 and Region 8 only, the csv files for fishing grounds, fishing gears, landing sites and fishing vessels will only contain data for the two selected regions.
+
+3. The database helper helps ensure that duplicated data does not make its way to the CSV files.
+
+4. For fishing vessels, the database helper makes it easy to create fishing vessel names based on the registered name of the vessel, or if there is no name, the name of the owner. In ODK Collect, if the vessel has a registered name, the identifier **F/V** is prepended to it. It makes it easy to distinguish in ODK collect vessels which have a name or not.
+
+5. The most important function of the database helper is that it makes creating the CSV files specific to a region or a group of regions fast. For example, the total number of rows for all (18 csv files)[https://github.com/raffyMartinez/nsap_odk/wiki/CSV-files-used-by-the-NSAP-catch-monitoring-form] with Regions 4b, 5, 6, 7, and 8 selected is around 53,000 lines. About 1000 of these lines are dummy data for fishing vessels. The time it took to generate 53,000 line is around 2 seconds for a modern pc. Older pc models should take longer but certainly not more than 20 seconds.
