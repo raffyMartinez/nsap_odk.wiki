@@ -11,7 +11,7 @@ The jump menu (depicted as an arrow pointing to the southeast) allows you to see
 For example, the jump menu for our form looks like this:<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/87242864-4ebc6f80-c463-11ea-8410-58530854b48d.jpg" width="300"><br><br>
 
-Tapping any folder will reveal its contents. For example, if we tap on the first folder we get a this summary view<br><br>
+Tapping any folder will reveal its contents. For example, if we tap on the first folder we get this summary view<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/87242756-284a0480-c462-11ea-86cc-93756d88669a.jpg" width="300"><br><br>
 
 3. General settings - we already talked about how to setup page navigation using General settings. In an upcoming wiki page, we will talk about how to use the settings menu to connect to a server where we upload our collected data.
