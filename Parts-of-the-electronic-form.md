@@ -6,7 +6,7 @@ ODK collect has a small toolbar with 3 items.<br><br>
 
 2. The jump menu<br>
 
-The jump menu (depicted as an arrow pointing to the southeast) allows you to see a bird's eye view of the form. This is especially handy when you will be filling up a long form, such as the first page of our electronic form.
+The jump menu (depicted as an arrow pointing to the southeast) allows you to see a bird's eye view of the form.
 
 For example, the jump menu for our form looks like this:<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/87242864-4ebc6f80-c463-11ea-8410-58530854b48d.jpg" width="300"><br><br>
