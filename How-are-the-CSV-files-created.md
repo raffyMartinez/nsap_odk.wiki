@@ -7,4 +7,30 @@ To get the data, a 2-step query is made. The first is to get the fishbase specie
 
 [`https://fishbase.ropensci.org/taxa?Genus=Siganus&Species=javus`](https://fishbase.ropensci.org/taxa?Genus=Siganus&Species=javus)
 
+The response will be:
+
+`{
+    "count": 1,
+    "returned": 1,
+    "data": [
+        {
+            "SpecCode": 4618,
+            "Genus": "Siganus",
+            "Species": "javus",
+            "SpeciesRefNo": 1419,
+            "Author": "(Linnaeus, 1766)",
+            "FBname": "Streaked spinefoot",
+            "FamCode": 413,
+            "GenCode": 3273,
+            "SubGenCode": null,
+            "Remark": null,
+            "SubFamily": null,
+            "Family": "Siganidae",
+            "Order": "Perciformes",
+            "Class": "Actinopterygii"
+        }
+    ],
+    "error": null
+}`
+
 2. 
