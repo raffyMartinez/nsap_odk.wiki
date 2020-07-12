@@ -1,6 +1,6 @@
 This section is where data relevant to the fishing vessel sampled is encoded.
 
-Visibility condition determines if a question is displayed on the form or not. In question # 3 for example, the condition is "Yes to # 1". This means that question # 2 is only shown if you answered Yes to question # 1.
+Visibility condition determines if a question is displayed on the form or not. In question # 3 for example, the condition is "Yes to # 1". This means that question # 3 is only shown if you answered Yes to question # 1.
 
 |#|Question|Description|Constraints|Required|Visibility condition|
 |---|---|---|---|---|---|
