@@ -1,7 +1,7 @@
 CSV files are created using a helper database application. 
 
 These are some of the uses of the application.
-1. The list of 3600+ species of fish from the Philippines that was [downloaded from Fishbase](https://www.fishbase.se/FieldGuide/CountryFieldGuideList.php?requesttimeout=9999&Country=608) is just a simple list and does not contain data on species ID, max length, length type, importance to the fishery, and catching methods. Using REST API, the data was queried from [fishbase.ropensci.org](fishbase.ropensci.org). 
+1. The list of 3600+ species of fish from the Philippines that was [downloaded from Fishbase](https://www.fishbase.se/FieldGuide/CountryFieldGuideList.php?requesttimeout=9999&Country=608) is just a simple list and does not contain data on species ID, max length, length type, importance to the fishery, and catching methods. Using REST API, the data was queried from [fishbase.ropensci.org](fishbase.ropensci.org). The queries utilizing REST API are executed in the helper database and are executed for each of the 3600+ fish species.
 
 To get the data, a 2-step query is made. The first is to get the fishbase species ID of a scientific name. For example, this query is used to get the species ID and other data for Siganus javus.
 
@@ -35,7 +35,7 @@ The response will be:
 
 From the results above, we can get the species ID of the fish from this property-value pair `SpecCode: 4618`
 
-Now that we have the species ID, we use the next query to get max length, length type and other useful information:
+Now that we have the species ID by through the `SpecCode` property, we use the next query to get max length, length type and other useful information:
 
 
 [`https://fishbase.ropensci.org/species/4618?`](https://fishbase.ropensci.org/species/4618?)
@@ -154,7 +154,11 @@ The response is:
     "error": null
 }`
 
-The database helper is able to query all 3600+ species names in the list unattended and with good internet speed, takes less than a second to get the data for each species.
+From the response, we can get the following data:
+1. Maximum length of the species -`"Length": 53`, 
+2. Length type - `"LTypeMaxM": "TL"`
+3. Importance - `"Importance": "commercial"`
+and other interesting information.
 
 2. We use the database helper to select one or more NSAP regions. The CSV files created will only be relevant to the selected regions. For example, if we select Region 7 and Region 8 only, the csv files for fishing grounds, fishing gears, landing sites and fishing vessels will only contain data for the two selected regions.
 
