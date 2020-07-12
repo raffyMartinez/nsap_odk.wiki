@@ -23,6 +23,6 @@ The table below lists the csv files that are used by the app, and their descript
 |14|vessel_name_municipal.csv|Contains names of municipal fishing vessels in a region|
 |15|itemsets.csv|Alternative option<br><br>If the respository of submitted data is an ODK Aggergate server, then csv files 1, 3, 4, 6, 8, 9 and 10 are combined inside this file |
 |16|majorgrid_fma_50N.csv<br>majorgrid_fma_51N.csv|These files contains a list of major grid numbers that are found in an FMA|
-|17|inlandgrids50N.csv<br>inlandgrids51N.csv|Thses files contains a list of 2x2 km grid locations that are located inland. This file could become potentially large depending on the number of NSAP regions included in the e-form|
+|17|inlandgrids50N.csv<br>inlandgrids51N.csv|Thses files contains a list of 2x2 km grid locations that are located inland. The file inlandgrids51N.csv could become potentially large depending on the number of NSAP regions included in the e-form|
 
 Next section: [How are the csv files created]()
