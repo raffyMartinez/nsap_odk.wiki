@@ -1,5 +1,7 @@
 This section is where data on the volume of the catch is entered.  Data related to sampling of landed catch is also inputted here.
 
+Visibility condition determines if a question is displayed on the form or not. In question # 2 for example, the condition is "Yes to # 1". This means that question # 2 is only shown if you answered Yes to question # 1.
+
 |#|Question|Description|Constraint|Required|Visibility condition|
 |---|---|---|---|---|---|
 |1|Is this fishing operation successful|Yes/No question<br><br>Answer yes if vessel sampled has fish catch<br><br>If the response is no, please state in the remarks the reason for no catch. After this section, the form will end.|No|Yes|None|
