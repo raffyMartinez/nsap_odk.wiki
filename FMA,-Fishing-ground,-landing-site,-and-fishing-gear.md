@@ -9,8 +9,8 @@ Required input are denoted with a red asterisk. You can only move to the next pa
 |#|Question|Description|Constraints|Required|
 |---|---|---|---|---|
 |1|Provide date and time of sampling|You will be using a calendar widget to enter the date part and a time spinner to enter the time of day. A long press on the hour or minute part enables you to type in the hour or minute instead of scrolling through the numbers.|Any date in the future is not allowed|Yes|
-|2|NSAP Region|A dropdown list allows you to select one region|none|Yes|
-|3|Select enumerator from list|You are presented 2 choices:<br>Yes - You will select one name from a list of enumerators in the region<br>No - You have to type the name of the enumerator|none|Yes|
+|2|NSAP Region|A list allows you to select one region|none|Yes|
+|3|Select enumerator from a list?|You are presented 2 choices:<br>Yes - You will select one name from a list of enumerators in the region<br>No - You have to type the name of the enumerator|none|Yes|
 |4|Provide name of enumerator|Provide the name of the enumerator by selecting from a list or by typing it|none|Yes|
 |5|FMA|You will select from a list the FMA where the fish catch is from|none|Yes|
 |6|Select fishing ground|You will select the fishing ground where the fish catch is from|none|Yes|
