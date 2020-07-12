@@ -35,7 +35,7 @@ The response will be:
 
 From the results above, we can get the species ID of the fish from this property-value pair `SpecCode: 4618`
 
-Now that we have the species ID by through the `SpecCode` property, we use the next query to get max length, length type and other useful information:
+Now that we have the retrieved the species ID by using the `SpecCode` property, we use the next query to get max length, length type and other useful information:
 
 
 [`https://fishbase.ropensci.org/species/4618?`](https://fishbase.ropensci.org/species/4618?)
