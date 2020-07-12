@@ -2,6 +2,8 @@ This section of the electronic form deals with encoding the location of fishing 
 
 For an introducrion of this grid system, please refer to this [documentation page on Grid25](https://github.com/raffyMartinez/faddotnet/wiki/Grid25-fishing-ground-maps)
 
+Visibility condition determines if a question is displayed on the form or not. In question # 2 for example, the condition is "Yes to # 1". This means that question # 2 is only shown if you answered Yes to question # 1.
+
 |#|Question|Description|Required|Constraint|Visibility condition|Default value|
 |---|---|---|---|---|---|---|
 |1|Include BINGO coordinates of fishing ground|A yes/no question|Yes|None|None|Yes|
