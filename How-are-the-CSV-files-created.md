@@ -152,7 +152,7 @@ The response is:
     "error": null
 }`
 
-The database is able to query all 3600+ items unattended and with good internet speed, takes less than a second to get the data for each species.
+The database helper is able to query all 3600+ species names in the list unattended and with good internet speed, takes less than a second to get the data for each species.
 
 2. We use the database helper to select one or more NSAP regions. The CSV files created will only be relevant to the selected regions. For example, if we select Region 7 and Region 8 only, the csv files for fishing grounds, fishing gears, landing sites and fishing vessels will only contain data for the two selected regions.
 
