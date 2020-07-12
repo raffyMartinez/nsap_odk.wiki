@@ -5,7 +5,7 @@ For an introducrion of this grid system, please refer to this [documentation pag
 |#|Question|Description|Required|Constraint|Visibility condition|Default value|
 |---|---|---|---|---|---|---|
 |1|Include BINGO coordinates of fishing ground|A yes/no question|Yes|None|None|Yes|
-|2|Select UTM zone of fishing ground|Select the UTM zone where the fishing ground is located<br><br>51N - for majority of the Philippines<br>50N - for Palawan province|Yes|None|Yes to #1|51N|
+|2|Select UTM zone of fishing ground|Select the UTM zone where the fishing ground is located<br><br>51N - for majority of the Philippines<br><br>50N - for Palawan province|Yes|None|Yes to #1|51N|
 |2|Major grid number|Enter the major grid number here|Yes|Expected response is numeric and must be in the vicinity of the selected FMA in the region|Yes to #1|None|
 |3|Column name|Enter the column name|Yes|Expected response is a single letter from A to Y|Yes to #1|None|
 |4|Row name|Enter the row name|Yes|Expected response is a number from 1 to 25|Yes to #1|None|
