@@ -13,4 +13,4 @@ For an introducrion of this grid system, please refer to this [documentation pag
 One of the csv files that is loaded into the media folder of the e-form is used for detecting whether or not a grid location is located inland. A prominent warning note is displayed whenever this happens.
 
 
-Next section: [Measuring fishing effort](https://github.com/raffyMartinez/nsap_odk/wiki/Measuring-effort)
+Next section: [Gear soak time](https://github.com/raffyMartinez/nsap_odk/wiki/Gear-soak-time-and-tracking)
