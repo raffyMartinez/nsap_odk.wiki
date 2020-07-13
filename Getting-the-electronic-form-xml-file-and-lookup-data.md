@@ -45,6 +45,6 @@ For two reasons, it is strongly advised that anyone who wants to use the electro
 1. As mentioned earlier, it is preferable that groups of users (i.e. an NSAP region) setup their own account so that their data is separated from other regions.
 2. Setup one admin account by creating one at kobotoolbox.org
 3. Secure a copy of the file that is used to create the e-form. That file is an excel file that kobotoolbox will use to build the xml file that you will download to your Android device. Get the [xlsform file in this link]()
-4. Upload the file into the admin account and deploy it. After deploying, upload the media files that the form will need (csv and logo file)
+4. Upload the file into the admin account and deploy it. After deploying, upload the media files that the form will need (csv and logo file) Get the csv and logo files in this [Google drive shared folder](https://drive.google.com/drive/folders/1vCSfC40qWVkbAhpX9pc82aMN4-7FIwIP?usp=sharing)
 5. For each user that you would like to have access to your form, tell them to follow steps 1 to 8 as described in [Overview of the steps for working with kobotoolbox](#how-to-setup-your-own-group-of-users-for-encoding-fisheries-landing)
 6. Give access to each user to your form by following the [instructions in this page](https://support.kobotoolbox.org/managing_permissions.html)
