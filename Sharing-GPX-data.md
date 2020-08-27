@@ -9,3 +9,7 @@ The folder structure should look similar to these.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Sep-04-2020.gpx`<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Sep-06-2020.gpx`<br>
 &nbsp; &nbsp; &nbsp;`|--Lambay`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Sep-2020`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Oct-2020`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp &nbsp; &nbsp; `|--Oct-01-2020.gpx`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp &nbsp; &nbsp; `|--Oct-03-2020.gpx`<br>
