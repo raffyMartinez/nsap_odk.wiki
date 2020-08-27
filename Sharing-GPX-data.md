@@ -2,10 +2,10 @@ We will utilize shared folders in the cloud for saving data downloaded from GPS 
 
 The folder structure should look similar to these.
 
-`Parent folder`
-`   |--Bisugo`
-`   |--Pasayan`
-`   |--Lagaw`
-`      |--Sep-04-2020.gpx`
-`      |--Sep-06-2020.gpx`
-`   |--Lambay`
+`Parent folder`<br>
+`   |--Bisugo`<br>
+`   |--Pasayan`<br>
+`   |--Lagaw`<br>
+`      |--Sep-04-2020.gpx`<br>
+`      |--Sep-06-2020.gpx`<br>
+`   |--Lambay`<br>
