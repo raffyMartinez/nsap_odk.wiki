@@ -68,3 +68,8 @@ A good technique would be to use Leukoplast bandages as labeling strips because 
 ### Schdeuling downloads
 We should prevent a situation where someone will download on the same day data from these 40 units. So it will be a good idea to have a schedule where daily downloads happen so that the number of units to manage per day will not cause confusion. Five units daily is a fine number, so it means that a cycle where all 40 units are processed will take 8 days to complete. The memory or capacity of the SD card in each GPS unit is way capable of saving multiple GPX files. However, bear in mind that unpredictable loss of data do happen so we must consider these when creating a schedule. Ultimately, the scheduled number of units per day to process depends on whoever is assigned to the task.
 
+### Renaming the SD card of the GPS
+If possible, the SD card contained in each GPS unit should be renamed so that it is similar to the assigned name/label of the GPS unit. The idea is that when the SD card is opened in a computer, the name of the GPS is displayed instead of some generic name that was assigned to it at first.
+
+### Caution
+We should avoid a situation where we remove SD cards from more than one unit at the same time. MicroSD cards are by definition small and it is very easy to return them to the wrong unit. 
