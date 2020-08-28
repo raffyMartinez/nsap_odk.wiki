@@ -30,7 +30,7 @@ There can be more than one waypoint saved in a GPX file<br>
 &nbsp; &nbsp;`Point`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Name: Payaw`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
-&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br><br><br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br>
 
 Waypoint names are alpha-numeric but the default name is always numeric.
 
