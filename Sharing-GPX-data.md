@@ -20,7 +20,7 @@ A waypoint is a just a coordinate with a name and a timestamp indicating when th
 &nbsp; &nbsp;`Point`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Name: 001`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23722 Lat:12.2389`<br>
-&nbsp; &nbsp;&nbsp; &nbsp;`Time:Sep-o2-2020 03:31:24`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Sep-02-2020 03:31:24`<br>
 &nbsp; &nbsp;`Point`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Name: 004`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
