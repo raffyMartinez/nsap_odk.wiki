@@ -1,5 +1,23 @@
 We will utilize shared folders in the cloud for saving data downloaded from GPS units. Some well known shared folders are those from Dropbox, Google Drive, or Microsoft OneDrive.
 
+Downloaded waypoint and track data from GPS are saved as GPX files. These are plain text files that describe tracks and waypoint.
+
+### Tracks
+Tracks are lines and lines are just points connected to each other. In GPX, a track is described as
+`Track name: 001`<br>
+&nbsp; &nbsp;`Point`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-10-2020 12:31:24`<br>
+&nbsp; &nbsp;`Point`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23432 Lat:12.2312`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-10-2020 12:34:24`<br>
+&nbsp; &nbsp;`Point`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23427 Lat:12.2301`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-10-2020 12:37:24`<br>
+
+
+
+
 The folder structure should look similar to these.
 
 `Parent folder`<br>
@@ -23,4 +41,4 @@ A good technique would be to use Leukoplast bandages as labeling strips because 
 We should prevent a situation where someone will download on the same day data from these 40 units. So it will be a good idea to have a schedule where daily downloads happen so that the number of units to manage per day will not cause confusion. Five units daily is a fine number, so it means that a cycle where all 40 units are processed will take 8 days to complete. 
 
 ### Naming convention of the downloaded file
-All downloaded files should be renamed 
+All downloaded files should be renamed so that it contains the name of the GPS and the date of downloaded.
