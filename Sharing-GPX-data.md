@@ -21,11 +21,13 @@ A waypoint is a just a coordinate with a name and a timestamp indicating when th
 &nbsp; &nbsp;&nbsp; &nbsp;`Name: 001`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23722 Lat:12.2389`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Time:Sep-02-2020 03:31:24`<br>
-&nbsp; &nbsp;`Point`<br>
+
+There can be more than one waypoint saved in a GPX file<br>
+&nbsp; &nbsp;`Point`<br><br><br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Name: 004`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-04-2020 12:31:24`<br>
-&nbsp; &nbsp;`Point`<br>
+&nbsp; &nbsp;`Point`<br><br><br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Name: Payaw`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br><br><br>
