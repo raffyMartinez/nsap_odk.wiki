@@ -45,6 +45,10 @@ The folder structure should look similar to these.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Lambay Oct-01-2020.gpx`<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Lambay Oct-03-2020.gpx`<br>
 
+#### Naming convention of the downloaded file
+All downloaded files should be renamed so that it contains the name of the GPS and the date of download.
+**Example** `Lambay Oct-01-2020.gpx`.
+
 ### Assigning names to GPS units
 As proposed, we will be working with 40 fishers, with each fisher assigned a GPS unit. So this means that in the life of the project, we will be dealing with 40 similar GPS units. To easily identify one unit from the other, we will name each unit with familiar labels such as local names of fishes or anything relatable to fishers.
 
@@ -53,5 +57,3 @@ A good technique would be to use Leukoplast bandages as labeling strips because 
 ### Schdeuling downloads
 We should prevent a situation where someone will download on the same day data from these 40 units. So it will be a good idea to have a schedule where daily downloads happen so that the number of units to manage per day will not cause confusion. Five units daily is a fine number, so it means that a cycle where all 40 units are processed will take 8 days to complete. The memory or capacity of the SD card in each GPS unit is way capable of saving multiple GPX files. However, bear in mind that unpredictable loss of data do happen so we must consider these when creating a schedule. Ultimately, the scheduled number of units per day to process depends on whoever is assigned to the task.
 
-### Naming convention of the downloaded file
-All downloaded files should be renamed so that it contains the name of the GPS and the date of downloaded.
