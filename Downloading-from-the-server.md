@@ -24,6 +24,6 @@ Lets look at the flexibility of a database query download.
 
 2. You can modify the results returned by:
 * Specifying only those records by user name<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/91557006-43b39500-e966-11ea-8268-0ebe895f4699.jpg" alt="Download only those from specified user option" width="400"><br><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91566606-83827880-e976-11ea-81aa-ca298d507e2c.jpg" alt="Download only those from specified user option" width="400"><br><br><br>
 * Specifying only those records that used GPS tracking.<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/91566377-2686c280-e976-11ea-8eba-384de7bf4ade.jpg" alt="Download only tracked operations option" width="400"><br><br>
