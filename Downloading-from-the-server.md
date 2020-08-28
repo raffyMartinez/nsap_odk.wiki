@@ -1,10 +1,11 @@
 Data from the Kobotoolbox server can be conveniently downloaded in one file. We can choose to download it as an Excel file (xlsx) or via a query to the server's database using REST API. Here is how data is downloaded.
 
 1. Click on **Manage** from the NSAP-Data menu.
-<img src="https://user-images.githubusercontent.com/32430299/91619117-c700d500-e9be-11ea-8b87-eb8a58c744a7.jpg" alt="Download from Kobo server menu" width="500">
+<img src="https://user-images.githubusercontent.com/32430299/91619117-c700d500-e9be-11ea-8b87-eb8a58c744a7.jpg" alt="Manage menu item from the main window" width="600">
 
 2. Click on the **Download from server **menu item.
-<img src="https://user-images.githubusercontent.com/32430299/91619113-c5371180-e9be-11ea-8700-454e8dbd4506.jpg" alt="Manage menu item from the main window" width="300">
+<img src="https://user-images.githubusercontent.com/32430299/91619113-c5371180-e9be-11ea-8700-454e8dbd4506.jpg" alt="Download from Kobo server menu" width="300">
+
 3. Enter your user name and password
 4. Select the download link
 5. Select whether to download data as an Excel file or if you want to use a database query (via REST API with query results contained in JSON).
