@@ -32,6 +32,8 @@ There can be more than one waypoint saved in a GPX file<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br><br><br>
 
+Waypoint names are alpha-numeric but the default name is always numeric.
+
 ### Folder structure
 The folder structure could look similar to the following examples.
 #### Example 1
