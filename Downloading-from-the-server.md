@@ -7,7 +7,10 @@ Data from the Kobotoolbox server can be conveniently downloaded in one file. We 
 <img src="https://user-images.githubusercontent.com/32430299/91619113-c5371180-e9be-11ea-8700-454e8dbd4506.jpg" alt="Download from Kobo server menu" width="600">
 
 3. Enter your user name and password
-4. Select the download link
+<img src="https://user-images.githubusercontent.com/32430299/91619457-a71de100-e9bf-11ea-847f-d26204636566.jpg" alt="Provide user name and password" width="500">
+
+4. You will now see a summary of the forms that you have been given access to. Click on the download link on the form that you are interested in.
+<img src="https://user-images.githubusercontent.com/32430299/91619452-a6854a80-e9bf-11ea-81f1-c14a24cf4ac2.jpg" alt="Form summary with links for downloading data" width="500">
 5. Select whether to download data as an Excel file or if you want to use a database query (via REST API with query results contained in JSON).
 
 When you download server data as an Excel file, you have no choice but to download the entire data set that is stored in the server. This is actually an acceptable option if you have fast internet connection and the number of records to download does not reach to the thousands.
