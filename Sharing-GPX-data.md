@@ -46,10 +46,10 @@ The folder structure should look similar to these.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Lambay Oct-03-2020.gpx`<br>
 
 #### Naming convention of the downloaded file
-All downloaded files should be renamed so that it contains the name of the GPS and the date of download.
-**Example** `Lambay Oct-01-2020.gpx`.
+All downloaded files should be renamed so that it contains the name of the GPS and the date of download.<br>
+**Example** `Lambay Oct-01-2020.gpx`.<br>
 
-### Assigning names to GPS units
+#### Assigning names to GPS units
 As proposed, we will be working with 40 fishers, with each fisher assigned a GPS unit. So this means that in the life of the project, we will be dealing with 40 similar GPS units. To easily identify one unit from the other, we will name each unit with familiar labels such as local names of fishes or anything relatable to fishers.
 
 A good technique would be to use Leukoplast bandages as labeling strips because these are waterproof and have been proven in the field many times.
