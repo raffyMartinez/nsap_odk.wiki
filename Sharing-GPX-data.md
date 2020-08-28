@@ -51,7 +51,7 @@ As proposed, we will be working with 40 fishers, with each fisher assigned a GPS
 A good technique would be to use Leukoplast bandages as labeling strips because these are waterproof and have been proven in the field many times.
 
 ### Schdeuling downloads
-We should prevent a situation where someone will download on the same day data from these 40 units. So it will be a good idea to have a schedule where daily downloads happen so that the number of units to manage per day will not cause confusion. Five units daily is a fine number, so it means that a cycle where all 40 units are processed will take 8 days to complete. 
+We should prevent a situation where someone will download on the same day data from these 40 units. So it will be a good idea to have a schedule where daily downloads happen so that the number of units to manage per day will not cause confusion. Five units daily is a fine number, so it means that a cycle where all 40 units are processed will take 8 days to complete. The memory or capacity of the SD card in each GPS unit is way capable of saving multiple GPX files. However, bear in mind that unpredictable loss of data do happen so we must consider these when creating a schedule. Ultimately, the scheduled number of units per day to process depends on whoever is assigned to the task.
 
 ### Naming convention of the downloaded file
 All downloaded files should be renamed so that it contains the name of the GPS and the date of downloaded.
