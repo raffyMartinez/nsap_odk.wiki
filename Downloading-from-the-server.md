@@ -14,13 +14,13 @@ Lets look at the flexibility of a database query download.
 1. You have 4 download options which can be further modified by a user. These options are<br>
 
 * Get the entire dataset stored on the server<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/91557021-47471c00-e966-11ea-9c9e-ec118701b7b0.jpg" alt="Download all option" width="400"><br><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91566015-a06a7c00-e975-11ea-8969-20a73efbe2f2.jpg" alt="Download all option" width="400"><br><br><br>
 * Get a dataset not downloaded to your database<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/91557019-46ae8580-e966-11ea-9886-7e6bac6ed8db.jpg" alt="Get records not downloaded option" width="400"><br><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91566027-a4969980-e975-11ea-87aa-dddb303aaa6c.jpg" alt="Get records not downloaded option" width="400"><br><br><br>
 * Get a dataset that was sampled within a range of dates<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/91557015-457d5880-e966-11ea-930f-e00f372fd3b5.jpg" alt="Download records sampled within a date range" width="400"><br><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91566034-a6605d00-e975-11ea-8406-23df19d7aef4.jpg" alt="Download records sampled within a date range" width="400"><br><br><br>
 * Get a dataset sampled from a starting date and specifying the number of records to return<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/91557011-44e4c200-e966-11ea-947d-c31f2054d749.jpg" alt="Download from a date with limit to number of records to return option" width="400"><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91566040-a82a2080-e975-11ea-8601-bb57a073359f.jpg" alt="Download from a date with limit to number of records to return option" width="400"><br><br>
 
 2. You can modify the results returned by:
 * Specifying only those records by user name<br><br>
