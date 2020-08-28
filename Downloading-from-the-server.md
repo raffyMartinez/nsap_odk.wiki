@@ -17,7 +17,7 @@ Data from the Kobotoolbox server can be conveniently downloaded in one file. We 
 
 
 5. You will also see a list of users for the selected form
-<img src="https://user-images.githubusercontent.com/32430299/91619447-a4bb8700-e9bf-11ea-9d76-75742af4ce33.jpg" alt="List of users of the form" width="500"><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91619447-a4bb8700-e9bf-11ea-9d76-75742af4ce33.jpg" alt="List of users of the form" width="500">
 
 
 6. Click on the download link on the form that you are interested in.
@@ -26,7 +26,7 @@ Data from the Kobotoolbox server can be conveniently downloaded in one file. We 
 
 
 7. Select whether to download data as an Excel file or if you want to use a database query.
-<img src="https://user-images.githubusercontent.com/32430299/91620000-4e4f4800-e9c1-11ea-8e1b-0303de00e4f2.jpg" alt="Download options" width="400"><br><br><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91620000-4e4f4800-e9c1-11ea-8e1b-0303de00e4f2.jpg" alt="Download options" width="400"><br><br><br>
 
 When you download server data as an Excel file, you have no choice but to download the entire data set that is stored in the server. This is actually an acceptable option if you have fast internet connection and the number of records to download does not reach to the thousands.
 
