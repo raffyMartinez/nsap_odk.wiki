@@ -31,8 +31,8 @@ A waypoint is a just a coordinate with a name and a timestamp indicating when th
 &nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br><br><br>
 
 ### Folder structure
-The folder structure should look similar to these.
-
+The folder structure could look similar to the following examples.
+#### Example 1
 `Parent folder`<br>
 &nbsp; &nbsp; &nbsp;`|--Bisugo`<br>
 &nbsp; &nbsp; &nbsp;`|--Pasayan`<br>
@@ -43,7 +43,18 @@ The folder structure should look similar to these.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Sep-2020`<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Oct-2020`<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Lambay Oct-01-2020.gpx`<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Lambay Oct-03-2020.gpx`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Lambay Oct-03-2020.gpx`<br><br>
+
+#### Example 2
+`Parent folder`<br>
+&nbsp; &nbsp; &nbsp;`|--September 05 2020`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Lagaw Sep-05-2020.gpx`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Pasayan Sep-05-2020.gpx`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Bisugo Sep-05-2020.gpx`<br>
+&nbsp; &nbsp; &nbsp;`|--September 06 2020`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Bolinao Sep-06-2020.gpx`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Pansat Sep-06-2020.gpx`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `|--Danggit Sep-06-2020.gpx`<br>
 
 #### Naming convention of the downloaded file
 All downloaded files should be renamed so that it contains the name of the GPS and the date of download.<br>
