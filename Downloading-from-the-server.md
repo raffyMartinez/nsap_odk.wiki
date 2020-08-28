@@ -22,4 +22,4 @@ Lets look at the flexibility of a JSON download.
 * Specifying only those records by user name<br>
 <img src="https://user-images.githubusercontent.com/32430299/91557006-43b39500-e966-11ea-8268-0ebe895f4699.jpg" alt="Download only those from specified user option" width="400"><br><br><br>
 * Specifying only those records that used GPS tracking.<br>
-<img src="https://user-images.githubusercontent.com/32430299/91556999-41e9d180-e966-11ea-95e6-f6e5bab7fb2a.jpg" alt="Download only tracked operations option" widht="400"><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91556999-41e9d180-e966-11ea-95e6-f6e5bab7fb2a.jpg" alt="Download only tracked operations option" width="400"><br><br>
