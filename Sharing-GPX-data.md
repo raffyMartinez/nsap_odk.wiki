@@ -13,11 +13,22 @@ Tracks are lines and lines are just points connected to each other. In GPX, a tr
 &nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-10-2020 12:34:24`<br>
 &nbsp; &nbsp;`Point`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23427 Lat:12.2301`<br>
-&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-10-2020 12:37:24`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-10-2020 12:37:24`<br><br><br>
 
-
-
-
+### Waypoints
+A waypoint is a just a coordinate with a name and a timestamp indicating when that point was saved to the GPS. In GPX, a waypoint is described as<br><br>
+&nbsp; &nbsp;`Point`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Name: 001`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23722 Lat:12.2389`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Sep-o2-2020 03:31:24`<br>
+&nbsp; &nbsp;`Point`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Name: 004`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-10-2020 12:31:24`<br>
+&nbsp; &nbsp;`Point`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Name: Payaw`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br>
 The folder structure should look similar to these.
 
 `Parent folder`<br>
