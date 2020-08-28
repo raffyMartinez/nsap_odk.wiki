@@ -28,7 +28,9 @@ A waypoint is a just a coordinate with a name and a timestamp indicating when th
 &nbsp; &nbsp;`Point`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Name: Payaw`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
-&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br>
+&nbsp; &nbsp;&nbsp; &nbsp;`Time:Oct-14-2020 14:02:11`<br><br><br>
+
+### Folder structure
 The folder structure should look similar to these.
 
 `Parent folder`<br>
