@@ -1,9 +1,9 @@
 We will utilize shared folders in the cloud for saving data downloaded from GPS units. Some well known shared folders are those from Dropbox, Google Drive, or Microsoft OneDrive.
 
-Downloaded waypoint and track data from GPS are saved as GPX files. These are plain text files that describe tracks and waypoint.
+Downloaded waypoint and track data from GPS are saved as (GPX files)[(https://en.wikipedia.org/wiki/GPS_Exchange_Format)]. These are plain text files that describe tracks and waypoint.
 
 ### Tracks
-[Tracks](https://en.wikipedia.org/wiki/GPS_Exchange_Format) are lines and lines are just points connected to each other. In GPX, a track is described as<br><br>
+Tracks are lines and lines are just points connected to each other. In GPX, a track is described as<br><br>
 `Track name: 001`<br>
 &nbsp; &nbsp;`Point`<br>
 &nbsp; &nbsp;&nbsp; &nbsp;`Lon:123.23421 Lat:12.2342`<br>
