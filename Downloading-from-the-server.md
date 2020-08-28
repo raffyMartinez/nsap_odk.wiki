@@ -1,12 +1,16 @@
-Data from the Kobotoolbox server can be conveniently downloaded in one file. We can choose to download it as an Excel file (xlsx) or as a JSON string (REST API). Here is how data is downloaded.
+Data from the Kobotoolbox server can be conveniently downloaded in one file. We can choose to download it as an Excel file (xlsx) or via a query to the server's database using REST API. Here is how data is downloaded.
 
 1. Click on Manage from the NSAP-Data menu.
+2. Click on the Download from server menu item.
+3. Enter your user name and password
+4. Select the download link
+5. Select whether to download data as an Excel file or if you want to use a database query (via REST API with query results contained in JSON).
 
 When you download server data as an Excel file, you have no choice but to download the entire data set that is stored in the server. This is actually an acceptable option if you have fast internet connection and the number of records to download does not reach to the thousands.
 
-A more flexible option is to download the data using REST API. Unlike the Excel download which produces an actual file that you can open, the results of a REST API download is handled by the database and is never available to the user as a file.
+A more flexible option is to download the data using a query to the server. Unlike the Excel download which produces an actual file that you can open, the results of a query download is handled by the database and is never available to the user as a file.
 
-Lets look at the flexibility of a JSON download.
+Lets look at the flexibility of a database query download.
 1. You have 4 download options which can be further modified by a user. These options are<br>
 
 * Get the entire dataset stored on the server<br><br>
