@@ -19,5 +19,7 @@ Lets look at the flexibility of a JSON download.
 <img src="https://user-images.githubusercontent.com/32430299/91557011-44e4c200-e966-11ea-947d-c31f2054d749.jpg" alt="Download from a date with limit to number of records to return option" width="400"><br><br>
 
 2. You can modify the results returned by:
-* Specifying only those records by user name
-* Specifying only those records that used GPS tracking.
+* Specifying only those records by user name<br>
+<img src="https://user-images.githubusercontent.com/32430299/91557006-43b39500-e966-11ea-8268-0ebe895f4699.jpg" alt="Download only those from specified user option" width="400"><br><br><br>
+* Specifying only those records that used GPS tracking.<br>
+<img src="https://user-images.githubusercontent.com/32430299/91556999-41e9d180-e966-11ea-95e6-f6e5bab7fb2a.jpg" alt="Download only tracked operations option" widht="400"><br><br>
