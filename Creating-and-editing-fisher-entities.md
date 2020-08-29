@@ -26,3 +26,6 @@ The list of fish species is derived from a [page published by Fishbase](https://
 It is strongly recommend to provide the max length as well as the length type to be used in length measurement of the species.
 
 <img src="https://user-images.githubusercontent.com/32430299/91635950-3f06e380-ea2f-11ea-86c8-3afcaa7537a2.jpg" alt="Adding a fish species" width="500">
+
+### Invertebrate species
+The list of invertebrate fishery species were taken mostly from the FAO publications The Living Marine Resources of the Western Central Pacific [Volume 1: Seaweeds, corals, bivalves and gastropods](http://www.fao.org/3/w7191e/w7191e00.htm) and [Volume 2: Cephalopods, crustaceans, holothurians and sharks](http://www.fao.org/3/w7192e/w7192e00.htm)
