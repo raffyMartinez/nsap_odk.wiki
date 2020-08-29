@@ -9,3 +9,6 @@ The Kobotoolbox server allows downloading of submitted forms into a  single Exce
 
 3. Choose the excel file to import. Note that the ODK excel files has naming format composed of the name and followed by a date.
 <img src="https://user-images.githubusercontent.com/32430299/91623599-a771a880-e9ce-11ea-991b-d7db436f547a.jpg" alt="Select Excel file dialog" width="500">
+
+4. If successful, you will see the contents of the excel file opened in the application.
+<img src="https://user-images.githubusercontent.com/32430299/91623747-44344600-e9cf-11ea-897d-1c645696230e.jpg" alt="Excel data displayed in application" width="600">
