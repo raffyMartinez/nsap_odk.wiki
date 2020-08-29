@@ -1,13 +1,16 @@
 To begin creating and editing fishery entities,  look for the appropriate item in  **Edit** menu of the application.
+
 <img src="https://user-images.githubusercontent.com/32430299/91635518-be92b380-ea2b-11ea-9f6c-66a96833883b.jpg" alt="Edit menu of the application" width="200">
 <br><br>
 
 As an example, to create fishing ground entities, we click on the Add button.
+
 <img src="https://user-images.githubusercontent.com/32430299/91635612-7758f280-ea2c-11ea-9558-9e4331af1d24.jpg" alt="Creating a fishing ground entity" width="800">
 <br><br>
 We provide a 5-letter long identifier, and a name of a fishing ground. When saving, NSAP-ODK Database will ensure that all fields are provided for, the ID code for the fishing ground is unique and does not exceed required length, and lastly, the name is also unique.
 
 To edit a fishing ground, we select one from the list of fishing grounds and then click on the Edit button.
+
 <img src="https://user-images.githubusercontent.com/32430299/91635705-31505e80-ea2d-11ea-9714-daf8c8f2b5ca.jpg" alt="Editing a fishing ground" width="800">
 <br><br>
 We select an item in the list (Bohol Sea in our example). We can only change the spelling of the fishing ground name but not its code. When saving, NSAP-ODK Application will check that the changed name is not a duplicate of existing fishing ground names.
@@ -21,4 +24,5 @@ The list of fish species is derived from a [page published by Fishbase](https://
 3. Family
 
 It is strongly recommend to provide the max length as well as the length type to be used in length measurement of the species.
+
 <img src="https://user-images.githubusercontent.com/32430299/91635950-3f06e380-ea2f-11ea-86c8-3afcaa7537a2.jpg" alt="Adding a fish species" width="500">
