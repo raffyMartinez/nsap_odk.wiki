@@ -15,7 +15,7 @@ To edit a fishing ground, we select one from the list of fishing grounds and the
 <br><br>
 We select an item in the list (Bohol Sea in our example). We can only change the spelling of the fishing ground name but not its code. When saving, NSAP-ODK Application will check that the changed name is not a duplicate of existing fishing ground names.
 
-The same pattern applies for the rest of the entities that you see listed in the **Edit** menu except for species names of both fish and invertebrates.
+The same pattern applies for the rest of the entities that you see listed in the **Edit** menu except for fishing vessels and species names of both fish and invertebrates.
 
 #### Fish species
 The list of fish species is derived from a [page published by Fishbase](https://www.fishbase.se/FieldGuide/CountryFieldGuideList.php?requesttimeout=9999&Country=608). Adding a fish species to this list requires that you must provide all of the following.
@@ -38,3 +38,9 @@ The form for adding/editing an invertebrate species looks like the next example
 To prevent clashing of species IDs between fish and invertebrate species, all IDs for inverts start at a much bigger number - 500000.
 When adding a new invert species, the generic and specific names must be given. The taxa of the new record must be provided as well. If possible, also include a length value as well as length type.
 
+### Fishing vessels
+The form for creating fishing vessels provide fields for entering the vessel name, the name of the owner, ID number, and dimensions of the vessel. Only the Sector field is required. However, you must provide either the name of the vessel or the owner's name. Ideally, the source of records for fishing vessels should be from the Vessel Registration Database from BFAR and should not be edited manually.
+
+This is the form for adding or editing a fishing vessel
+
+<img src="https://user-images.githubusercontent.com/32430299/91636338-4bd90680-ea32-11ea-8cbb-6f959344f2ba.jpg" alt="Adding a fishing vessel" width="500">
