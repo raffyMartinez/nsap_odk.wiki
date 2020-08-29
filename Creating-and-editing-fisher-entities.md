@@ -36,5 +36,5 @@ The form for adding/editing an invertebrate species looks like the next example
 <br><br>
 
 To prevent clashing of species IDs between fish and invertebrate species, all IDs for inverts start at a much bigger number - 500000.
-When adding a new invert species, the generic, specific as well as taxa of the new record must be provided. If possible, also include a length value as well as length type.
+When adding a new invert species, the generic and specific names must be given. The taxa of the new record must be provided as well. If possible, also include a length value as well as length type.
 
