@@ -19,10 +19,11 @@ The table below lists the csv files that are used by the app, and their descript
 |10|ls_select.csv|Contains the names of landing sites that are found in a fishing ground of an FMA in a region|
 |11|not_fish_species.csv|contains the names of invertebrates, maximum size and size type|
 |12|size_measure.csv|Contains the complete name of size types/length types of species|
-|13|vessel_name_commercial.csv|Contains names of commercial fishing vessels in a region|
-|14|vessel_name_municipal.csv|Contains names of municipal fishing vessels in a region|
-|15|itemsets.csv|Alternative option<br><br>If the respository of submitted data is an ODK Aggergate server, then csv files 1, 3, 4, 6, 8, 9 and 10 are combined inside this file |
-|16|majorgrid_fma_50N.csv<br>majorgrid_fma_51N.csv|These files contains a list of major grid numbers that are found in an FMA|
-|17|inlandgrids50N.csv<br>inlandgrids51N.csv|Thses files contains a list of 2x2 km grid locations that are located inland. The file inlandgrids51N.csv could become potentially large depending on the number of NSAP regions included in the e-form|
+|13|regionFMA_fmaID.csv|Contains FMA ID numbers of all FMAs used in the e-form|
+|14|vessel_name_commercial.csv|Contains names of commercial fishing vessels in a region|
+|15|vessel_name_municipal.csv|Contains names of municipal fishing vessels in a region|
+|16|itemsets.csv|Alternative option<br><br>If the respository of submitted data is an ODK Aggergate server, then csv files 1, 3, 4, 6, 8, 9 and 10 are combined inside this file |
+|17|majorgrid_fma_50N.csv<br>majorgrid_fma_51N.csv|These files contains a list of major grid numbers that are found in an FMA|
+|18|inlandgrids50N.csv<br>inlandgrids51N.csv|Thses files contains a list of 2x2 km grid locations that are located inland. The file inlandgrids51N.csv could become potentially large depending on the number of NSAP regions included in the e-form|
 
 Next section: [How are the csv files created]()
