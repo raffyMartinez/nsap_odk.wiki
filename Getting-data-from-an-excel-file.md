@@ -13,11 +13,11 @@ The Kobotoolbox server allows downloading of submitted forms into a  single Exce
 
 
 4. If successful, you will see the contents of the excel file opened in the application. The second column of the spreadsheet will tell you if a record is already saved in the database or not.
-<img src="https://user-images.githubusercontent.com/32430299/91623747-44344600-e9cf-11ea-897d-1c645696230e.jpg" alt="Excel data displayed in application" width="600">
+<img src="https://user-images.githubusercontent.com/32430299/91627279-f0365b00-e9e8-11ea-98ae-af372405b853.jpg" alt="Excel data displayed in application" width="600">
 
 
 5. Use the **View** menu to see the content of other NSAP tables.
-<img src="https://user-images.githubusercontent.com/32430299/91623810-9ecda200-e9cf-11ea-982b-5ac66ae63dc0.jpg" alt="The View menu option will display other NSAP tables" width="600">
+<img src="https://user-images.githubusercontent.com/32430299/91627281-f3314b80-e9e8-11ea-8210-ae020f67a51d.jpg" alt="The View menu option will display other NSAP tables" width="600">
 
 
 6.To save the imported data into the application's database, use the **Upload to database** menu<br>
@@ -25,4 +25,4 @@ The Kobotoolbox server allows downloading of submitted forms into a  single Exce
 
 
 7. The spreadsheet is updated showing the results of the uploading.
-<img src="https://user-images.githubusercontent.com/32430299/91623971-6aa6b100-e9d0-11ea-892e-6238659d1f21.jpg" alt="Results of the upload to database option showing records already save" width="600">
+<img src="https://user-images.githubusercontent.com/32430299/91627285-fcbab380-e9e8-11ea-9bb8-1338c1f857a7.jpg" alt="Results of the upload to database option showing records already save" width="600">
