@@ -10,7 +10,7 @@ To view NSAP data that has been saved to the application's database, follow thes
 <img src="https://user-images.githubusercontent.com/32430299/91625660-bd399a80-e9db-11ea-9dce-6cd5ab563d10.jpg" alt="Summary view of a gear unload" width="600">
 
 4. We can specify the total number of boats and total catch weight that were landed for that day.
-<img src="" alt="" width="">
+<img src="https://user-images.githubusercontent.com/32430299/91625697-186b8d00-e9dc-11ea-9ec0-c8256a93f8b2.jpg" alt="Specifying boats and weight of catch landed" width="500">
 
 5. We can double-click on any item in the summary view to show the complete details of the landed catch.
 <img src="" alt="" width="">
