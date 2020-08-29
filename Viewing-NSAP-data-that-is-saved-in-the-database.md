@@ -33,7 +33,7 @@ Under the **NSAP Data** menu, select either **Sampling calendar** or **Download 
 
 ### Download history of sampled fishing vessel landings
 
-1. If you select **Download history**, you will see a list of dates when data was downloaded from the server. The example below shows the landing data that was downloaded on August 29, 2020.
+1. If you select **Download history**, you will see a list of dates when data was downloaded from the server. The example below shows the landing data that was downloaded on August 29, 2020. Double clicking on any item will open a window that shows the complete details of the landed fishing vessel.
 <img src="https://user-images.githubusercontent.com/32430299/91628363-9f773000-e9f1-11ea-8239-77f5355622f3.jpg" alt="Landing data by download date" width="700">
 <br><br>
 
