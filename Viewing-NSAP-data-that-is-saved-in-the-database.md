@@ -43,6 +43,6 @@ Under the **NSAP Data** menu, select either **Sampling calendar** or **Download 
 <br><br>
 
 
-3. The last link allows you to edit the number of boats and total catch landed
+3. Selecting the last link, gear unload, allows you to edit the number of boats and total catch landed
 <img src="https://user-images.githubusercontent.com/32430299/91628365-a4d47a80-e9f1-11ea-9c4d-382cda810d70.jpg" alt="Spreadsheet for editing number of boats and total weight of catch landed" width="600">
 <br><br>
