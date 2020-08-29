@@ -7,7 +7,7 @@ To view NSAP data that has been saved to the application's database, follow thes
 <img src="https://user-images.githubusercontent.com/32430299/91625562-f6253f80-e9da-11ea-9df5-56f547d55737.jpg" alt="Calendar of sampled landings in a landing site" width="800">
 
 3. Each day can be double-clicked to reveal a summary view of the individual sampled landings.
-<img src="" alt="" width="">
+<img src="https://user-images.githubusercontent.com/32430299/91625660-bd399a80-e9db-11ea-9dce-6cd5ab563d10.jpg" alt="Summary view of a gear unload" width="600">
 
 4. We can specify the total number of boats and total catch weight that were landed for that day.
 <img src="" alt="" width="">
