@@ -33,3 +33,8 @@ The list of invertebrate fishery species were taken mostly from the FAO publicat
 The form for adding/editing an invertebrate species looks like the next example
 
 <img src="https://user-images.githubusercontent.com/32430299/91636111-a8d3bd00-ea30-11ea-8cae-244e0b0f0c3a.jpg" alt="Adding an invertebrate species" width="500">
+<br><br>
+
+To prevent clashing of species IDs between fish and invertebrate species, all IDs for inverts start at a much bigger number - 500000.
+When adding a new invert species, the generic, specific as well as taxa of the new record must be provided. If possible, also include a length value as well as length type.
+
