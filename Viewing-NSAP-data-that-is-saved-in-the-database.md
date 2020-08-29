@@ -1,6 +1,6 @@
 To view NSAP data that has been saved to the application's database, follow these steps.
 
-Under the **NSAP Data** menu, select either **Sampling calendar** or **Download history**
+Under the **NSAP Data** menu, select either **Sampling calendar** or **Download history**<br>
 <img src="https://user-images.githubusercontent.com/32430299/91625564-f9203000-e9da-11ea-9662-8b9d75c7018c.jpg" alt="Menu option for viewing saved NSAP data" width="200">
 <br><br>
 
