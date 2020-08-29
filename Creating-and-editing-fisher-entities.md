@@ -29,3 +29,7 @@ It is strongly recommend to provide the max length as well as the length type to
 
 ### Invertebrate species
 The list of invertebrate fishery species were taken mostly from the FAO publications The Living Marine Resources of the Western Central Pacific [Volume 1: Seaweeds, corals, bivalves and gastropods](http://www.fao.org/3/w7191e/w7191e00.htm) and [Volume 2: Cephalopods, crustaceans, holothurians and sharks](http://www.fao.org/3/w7192e/w7192e00.htm)
+
+The form for adding/editing an invertebrate species looks like the next example
+
+<img src="https://user-images.githubusercontent.com/32430299/91636111-a8d3bd00-ea30-11ea-8cae-244e0b0f0c3a.jpg" alt="Adding an invertebrate species" width="500">
