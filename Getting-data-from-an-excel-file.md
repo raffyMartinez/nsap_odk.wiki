@@ -1,0 +1,11 @@
+The Kobotoolbox server allows downloading of submitted forms into a  single Excel file. To save the data in that Excel file into the application's database, here is what you can do.
+
+1. Click on the **Manage** menu item 
+<img src="https://user-images.githubusercontent.com/32430299/91619117-c700d500-e9be-11ea-8b87-eb8a58c744a7.jpg" alt="Manage menu item from the main window" width="200">
+
+
+2. Select **Import ODK Excel**
+<img src="https://user-images.githubusercontent.com/32430299/91623597-a5a7e500-e9ce-11ea-854b-6fb0d46576bc.jpg" alt="Import excel ODK data option" width="150"> 
+
+3. Choose the excel file to import. Note that the ODK excel files has naming format composed of the name and followed by a date.
+<img src="https://user-images.githubusercontent.com/32430299/91623599-a771a880-e9ce-11ea-991b-d7db436f547a.jpg" alt="Select Excel file dialog" width="500">
