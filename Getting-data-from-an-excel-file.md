@@ -20,7 +20,7 @@ The Kobotoolbox server allows downloading of submitted forms into a  single Exce
 <img src="https://user-images.githubusercontent.com/32430299/91623810-9ecda200-e9cf-11ea-982b-5ac66ae63dc0.jpg" alt="The View menu option will display other NSAP tables" width="600">
 
 
-6.To save the imported data into the application's database, use the **Upload to database** menu
+6.To save the imported data into the application's database, use the **Upload to database** menu<br>
 <img src="https://user-images.githubusercontent.com/32430299/91623974-6c707480-e9d0-11ea-892b-ce85e6d7282c.jpg" alt="Menu option for saving imported data into the database" width="150">
 
 
