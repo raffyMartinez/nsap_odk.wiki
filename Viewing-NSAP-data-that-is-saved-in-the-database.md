@@ -19,3 +19,11 @@ To view NSAP data that has been saved to the application's database, follow thes
 5. We can double-click on any item in the summary view to show the complete details of the landed vessel.
 <img src="https://user-images.githubusercontent.com/32430299/91626024-2f12e380-e9de-11ea-98dd-69c981c87e28.jpg" alt="Opening the complete details of a selected vessel landing" width="700">
 <br><br>
+
+6. To edit the total number of boats and total weight of catch per gear per day (gear unload) in a fishing ground, just right click on any fishing ground as shown.
+<img src="https://user-images.githubusercontent.com/32430299/91627034-c9772500-e9e6-11ea-8a54-1627af44849c.jpg" alt="Context menu for opening gear unload window for a fishing ground" width="200">
+<br><br>
+
+7. A spreadsheet will open that allows you to input number of boats landed and total weight of catch per day.
+<img src="https://user-images.githubusercontent.com/32430299/91627032-c5e39e00-e9e6-11ea-8c9e-5e1face327a9.jpg" alt="Spreadsheet for editing boats and catch landed per day in a landing site" width="700">
+<br><br>
