@@ -26,10 +26,10 @@ ODK collect uses 19 csv files
 |Names of fishing gears|gear.csv|Supplies names of all fishing gears|Small and rarely changes|
 ||ID of inputted FMA|regionFMA_fmaID.csv||Provide ID code of selected FMA|Small and rarely changes|
 |Names of GPS units|gps_select.csv|Supplies names of GPS|Small|
-|Major grid numbers of UTM Zone 50N per FMA|majorgrid_fma_50N.csv|Used for verifying if inputted major grid number is found in an FMA|Small|
-|Major grid numbers of UTM Zone 51N per FMAmajorgrid_fma_51N.csv|Used for verifying if inputted major grid number is found in an FMA|Small|
+|Major grid numbers of UTM Zone 50N per FMA|majorgrid_fma_50N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium sized list|
+|Major grid numbers of UTM Zone 51N per FMA|majorgrid_fma_51N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium size list|
 |Inland minor grids of UTM Zone 50N|inlandgrids50N.csv|Used for verifying if inputted fishing grid name is not located inland|Long list of more than a thousand items|
-|Inland minor grids of UTM Zone 51N|inlandgrids51N.csv|Used for verifying if inputted fishing grid name is not located inland|Long list of more than a thousand items|
+|Inland minor grids of UTM Zone 51N|inlandgrids51N.csv|Used for verifying if inputted fishing grid name is not located inland|A much longer list of more than a thousand items|
 |Fish species names|fish_species.csv|Provide species names of fish, max length, and length type|A list of more than 3000 species|
 |Invertebrate species names|not_fish_species.csv|Provide species names of invertebreates|Short list of species names|
 |Names of length types|size_measure.csv|Provide name of length type when inputting length values|Small list|
