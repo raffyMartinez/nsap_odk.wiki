@@ -15,4 +15,10 @@ We select an item in the list (Bohol Sea in our example). We can only change the
 The same pattern applies for the rest of the entities that you see listed in the **Edit** menu except for species names of both fish and invertebrates.
 
 #### Fish species
-The list of fish species is derived from a list published by Fishbase
+The list of fish species is derived from a [page published by Fishbase](https://www.fishbase.se/FieldGuide/CountryFieldGuideList.php?requesttimeout=9999&Country=608). Adding a fish species to this list requires that you must provide all of the following.
+1. Species name (genus and species)
+2. Fishbase species ID
+3. Family
+
+It is strongly recommend to provide the max length as well as the length type to be used in length measurement of the species.
+<img src="https://user-images.githubusercontent.com/32430299/91635950-3f06e380-ea2f-11ea-86c8-3afcaa7537a2.jpg" alt="Adding a fish species" width="500">
