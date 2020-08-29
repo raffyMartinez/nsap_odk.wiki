@@ -1,11 +1,11 @@
 To begin creating and editing fishery entities,  look for the appropriate item in  **Edit** menu of the application.
-<img src="https://user-images.githubusercontent.com/32430299/91635518-be92b380-ea2b-11ea-9f6c-66a96833883b.jpg" alt="Edit menu of the application" width="300">
+<img src="https://user-images.githubusercontent.com/32430299/91635518-be92b380-ea2b-11ea-9f6c-66a96833883b.jpg" alt="Edit menu of the application" width="200">
 <br><br>
 
 As an example, to create fishing ground entities, we click on the Add button.
 <img src="https://user-images.githubusercontent.com/32430299/91635612-7758f280-ea2c-11ea-9558-9e4331af1d24.jpg" alt="Creating a fishing ground entity" width="800">
 <br><br>
-We provide an 5 letter long identifier, and a name of a fishing ground. When saving, NSAP-ODK Database will ensure that all fields are provided for, the ID code for the fishing ground is unique and does not exceed required length, and lastly, the name is also unique.
+We provide a 5-letter long identifier, and a name of a fishing ground. When saving, NSAP-ODK Database will ensure that all fields are provided for, the ID code for the fishing ground is unique and does not exceed required length, and lastly, the name is also unique.
 
 To edit a fishing ground, we select one from the list of fishing grounds and then click on the Edit button.
 <img src="https://user-images.githubusercontent.com/32430299/91635705-31505e80-ea2d-11ea-9714-daf8c8f2b5ca.jpg" alt="Editing a fishing ground" width="800">
