@@ -22,9 +22,8 @@ ODK collect uses 19 csv files
 |Commercial fishing vessels|vessel_name_commercial.csv|Supplies names of commercial fishing vessels in a region|Could become large|
 |Names of fishing effort indicators|effortspec.csv|Supplies the actual name of a fishing indicator and its data type|Small and will rarely change|
 |Fishing effort indicators for each gear listed in #5|effort_spec_select.csv|Supplies effort indicators for a fishing gear|Small and will rarely change|
-|Fishing gears used per region|gear_select.csv|Supplies names of fishing gears used in a region|Small and will rarely change|
 |Names of fishing gears|gear.csv|Supplies names of all fishing gears|Small and rarely changes|
-||ID of inputted FMA|regionFMA_fmaID.csv||Provide ID code of selected FMA|Small and rarely changes|
+|ID of inputted FMA|regionFMA_fmaID.csv|Provide ID code of selected FMA|Small and rarely changes|
 |Names of GPS units|gps_select.csv|Supplies names of GPS|Small|
 |Major grid numbers of UTM Zone 50N per FMA|majorgrid_fma_50N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium sized list|
 |Major grid numbers of UTM Zone 51N per FMA|majorgrid_fma_51N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium size list|
