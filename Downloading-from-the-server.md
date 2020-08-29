@@ -35,24 +35,24 @@ A more flexible option is to download the data using a query to the server. Unli
 Lets look at the flexibility of a database query download.
 1. You have 4 download options which can be further modified by a user. These options are<br>
 
-* Get the entire dataset stored on the server<br><br>
+* Get the entire dataset stored on the server<br><
 <img src="https://user-images.githubusercontent.com/32430299/91566015-a06a7c00-e975-11ea-8969-20a73efbe2f2.jpg" alt="Download all option" width="400"><br><br>
-* Get a dataset not downloaded to your database<br><br>
+* Get a dataset not downloaded to your database<br><
 <img src="https://user-images.githubusercontent.com/32430299/91566027-a4969980-e975-11ea-87aa-dddb303aaa6c.jpg" alt="Get records not downloaded option" width="400">
 <br><br>
 
-* Get a dataset that was sampled within a range of dates<br><br>
+* Get a dataset that was sampled within a range of dates<br><
 <img src="https://user-images.githubusercontent.com/32430299/91566034-a6605d00-e975-11ea-8406-23df19d7aef4.jpg" alt="Download records sampled within a date range" width="400">
 <br><br>
 
-* Get a dataset sampled from a starting date and specifying the number of records to return<br><br>
+* Get a dataset sampled from a starting date and specifying the number of records to return<br><
 <img src="https://user-images.githubusercontent.com/32430299/91566040-a82a2080-e975-11ea-8601-bb57a073359f.jpg" alt="Download from a date with limit to number of records to return option" width="400">
 <br><br>
 
 2. You can modify the results returned by:
-* Specifying only those records by user name<br><br>
+* Specifying only those records by user name<br>
 <img src="https://user-images.githubusercontent.com/32430299/91566606-83827880-e976-11ea-81aa-ca298d507e2c.jpg" alt="Download only those from specified user option" width="400">
 <br><br>
 
-* Specifying only those records that used GPS tracking.<br><br>
+* Specifying only those records that used GPS tracking.<br>
 <img src="https://user-images.githubusercontent.com/32430299/91566377-2686c280-e976-11ea-8eba-384de7bf4ade.jpg" alt="Download only tracked operations option" width="400"><br><br>
