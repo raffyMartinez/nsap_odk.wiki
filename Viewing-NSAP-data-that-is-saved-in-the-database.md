@@ -38,8 +38,8 @@ Under the **NSAP Data** menu, select either **Sampling calendar** or **Download 
 <br><br>
 
 
-2. You can also choose to view only those landings that were tracked by GPS, as well as the relevant gear unload.
-<img src="https://user-images.githubusercontent.com/32430299/91628366-ad2cb580-e9f1-11ea-8723-c1aed3d9181d.jpg" alt="Links for viewing tracked fishing operations" width="200">
+2. The encircled links allows you to view only those landings that were tracked by GPS, as well as the relevant gear unload.
+<img src="https://user-images.githubusercontent.com/32430299/91628518-0b0dcd00-e9f3-11ea-96dc-de090e85a4ea.jpg" alt="Links for viewing tracked fishing operations" width="200">
 <br><br>
 
 
