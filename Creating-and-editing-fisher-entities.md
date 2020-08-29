@@ -11,3 +11,8 @@ To edit a fishing ground, we select one from the list of fishing grounds and the
 <img src="https://user-images.githubusercontent.com/32430299/91635705-31505e80-ea2d-11ea-9714-daf8c8f2b5ca.jpg" alt="Editing a fishing ground" width="800">
 <br><br>
 We select an item in the list (Bohol Sea in our example). We can only change the spelling of the fishing ground name but not its code. When saving, NSAP-ODK Application will check that the changed name is not a duplicate of existing fishing ground names.
+
+The same pattern applies for the rest of the entities that you see listed in the **Edit** menu except for species names of both fish and invertebrates.
+
+#### Fish species
+The list of fish species is derived from a list published by Fishbase
