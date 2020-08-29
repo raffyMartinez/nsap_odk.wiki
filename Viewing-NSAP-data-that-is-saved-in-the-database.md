@@ -34,12 +34,15 @@ Under the **NSAP Data** menu, select either **Sampling calendar** or **Download 
 ### Download history of sampled fishing vessel landings
 
 1. If you select **Download history**, you will see a list of dates when data was downloaded from the server. The example below shows the landing data that was downloaded on August 29, 2020.
-<img src="https://user-images.githubusercontent.com/32430299/91628363-9f773000-e9f1-11ea-8239-77f5355622f3.jpg" alt="Landing data by download date" width="700"<br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91628363-9f773000-e9f1-11ea-8239-77f5355622f3.jpg" alt="Landing data by download date" width="700">
+<br><br>
 
 
 2. You can also choose to view only those landings that were tracked by GPS, as well as the relevant gear unload.
-<img src="https://user-images.githubusercontent.com/32430299/91628366-ad2cb580-e9f1-11ea-8723-c1aed3d9181d.jpg" alt="Links for viewing tracked fishing operations" width="200"<br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91628366-ad2cb580-e9f1-11ea-8723-c1aed3d9181d.jpg" alt="Links for viewing tracked fishing operations" width="200">
+<br><br>
 
 
 3. The last link allows you to edit the number of boats and total catch landed
-<img src="https://user-images.githubusercontent.com/32430299/91628365-a4d47a80-e9f1-11ea-9c4d-382cda810d70.jpg" alt="Spreadsheet for editing number of boats and total weight of catch landed" width="600"<br><br>
+<img src="https://user-images.githubusercontent.com/32430299/91628365-a4d47a80-e9f1-11ea-9c4d-382cda810d70.jpg" alt="Spreadsheet for editing number of boats and total weight of catch landed" width="600">
+<br><br>
