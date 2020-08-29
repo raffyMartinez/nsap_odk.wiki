@@ -11,27 +11,27 @@ When we select an NSAP Region from the list, we are shown a list of enumerators 
 
 How many CSV files are used by ODK Collect?
 ODK collect uses 19 csv files
-|Description|file name|Use|Size|
-|---|---|---|---|
-|FMAs per region|fma_select.csv|Supplies names of FMAs in a Region|Small and fixed in size|
-|Fishing grounds|fg_select.csv|Supplies names of fishing grounds in an FMA|Small and will rarely change|
-|Enumerators|enumerator_select.csv|Supplies names of enumerators for a Region|Small but will change depending on employment status of enumerator|
-|Landing sites|ls_select.csv|Supplies names of landing sites in a fishing ground|Small and will rarely change|
-|Names of fishing gears|gear_select.csv|Supplies what fishin gears are used in a Region|Small and will rarely change|
-|Municipal fishing vessels|vessel_name_municipal.csv|Supplies names of municipal fishing vessels in a region|Could become large|
-|Commercial fishing vessels|vessel_name_commercial.csv|Supplies names of commercial fishing vessels in a region|Could become large|
-|Names of fishing effort indicators|effortspec.csv|Supplies the actual name of a fishing indicator and its data type|Small and will rarely change|
-|Fishing effort indicators for each gear listed in #5|effort_spec_select.csv|Supplies effort indicators for a fishing gear|Small and will rarely change|
-|Names of fishing gears|gear.csv|Supplies names of all fishing gears|Small and rarely changes|
-|ID of inputted FMA|regionFMA_fmaID.csv|Provide ID code of selected FMA|Small and rarely changes|
-|Names of GPS units|gps_select.csv|Supplies names of GPS|Small|
-|Major grid numbers of UTM Zone 50N per FMA|majorgrid_fma_50N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium sized list|
-|Major grid numbers of UTM Zone 51N per FMA|majorgrid_fma_51N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium size list|
-|Inland minor grids of UTM Zone 50N|inlandgrids50N.csv|Used for verifying if inputted fishing grid name is not located inland|Long list of more than a thousand items|
-|Inland minor grids of UTM Zone 51N|inlandgrids51N.csv|Used for verifying if inputted fishing grid name is not located inland|A much longer list of more than a thousand items|
-|Fish species names|fish_species.csv|Provide species names of fish, max length, and length type|A list of more than 3000 species|
-|Invertebrate species names|not_fish_species.csv|Provide species names of invertebreates|Short list of species names|
-|Names of length types|size_measure.csv|Provide name of length type when inputting length values|Small list|
+|#|Description|file name|Use|Size|
+|---|---|---|---|---|
+|1|FMAs per region|fma_select.csv|Supplies names of FMAs in a Region|Small and fixed in size|
+|2|Fishing grounds|fg_select.csv|Supplies names of fishing grounds in an FMA|Small and will rarely change|
+|3|Enumerators|enumerator_select.csv|Supplies names of enumerators for a Region|Small but will change depending on employment status of enumerator|
+|4|Landing sites|ls_select.csv|Supplies names of landing sites in a fishing ground|Small and will rarely change|
+|5|Names of fishing gears|gear_select.csv|Supplies what fishin gears are used in a Region|Small and will rarely change|
+|6|Municipal fishing vessels|vessel_name_municipal.csv|Supplies names of municipal fishing vessels in a region|Could become large|
+|7|Commercial fishing vessels|vessel_name_commercial.csv|Supplies names of commercial fishing vessels in a region|Could become large|
+|8|Names of fishing effort indicators|effortspec.csv|Supplies the actual name of a fishing indicator and its data type|Small and will rarely change|
+|9|Fishing effort indicators for each gear listed in #5|effort_spec_select.csv|Supplies effort indicators for a fishing gear|Small and will rarely change|
+|10|Names of fishing gears|gear.csv|Supplies names of all fishing gears|Small and rarely changes|
+|11|ID of inputted FMA|regionFMA_fmaID.csv|Provide ID code of selected FMA|Small and rarely changes|
+|12|Names of GPS units|gps_select.csv|Supplies names of GPS|Small|
+|13|Major grid numbers of UTM Zone 50N per FMA|majorgrid_fma_50N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium sized list|
+|14|Major grid numbers of UTM Zone 51N per FMA|majorgrid_fma_51N.csv|Used for verifying if inputted major grid number is found in an FMA|Medium size list|
+|15|Inland minor grids of UTM Zone 50N|inlandgrids50N.csv|Used for verifying if inputted fishing grid name is not located inland|Long list of more than a thousand items|
+|16|Inland minor grids of UTM Zone 51N|inlandgrids51N.csv|Used for verifying if inputted fishing grid name is not located inland|A much longer list of more than a thousand items|
+|17|Fish species names|fish_species.csv|Provide species names of fish, max length, and length type|A list of more than 3000 species|
+|18|Invertebrate species names|not_fish_species.csv|Provide species names of invertebreates|Short list of species names|
+|19|Names of length types|size_measure.csv|Provide name of length type when inputting length values|Small list|
 
 One CSV file will list only one type of data. For example, the landing site csv file will contain many landing sites.
 
