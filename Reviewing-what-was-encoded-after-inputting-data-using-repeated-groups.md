@@ -46,6 +46,7 @@ From here you can now verify the weights of the species and edit them if they ar
 
 The next example is the length-frequency repeat.
 <img src="https://user-images.githubusercontent.com/32430299/91657916-a8522980-eaf7-11ea-8e0d-c84c951ed536.jpg" width="800">
+
 This example shows that the 20 cm length class is duplicated. Most likely this is a mistake.
 
 Our last example shows a length-weight and maturity stage repeat.
