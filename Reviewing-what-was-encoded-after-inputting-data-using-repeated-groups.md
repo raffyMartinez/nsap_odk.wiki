@@ -1,0 +1,16 @@
+As you may have already experienced, inputting data involving fish length and weight are done in a repeated manner. Before we submit the form to the server, it is a good idea to review what we have inputted inside repeating groups. Specific to length-frequency, we would like to avoid duplicated entries. When we enter individual weights inside repeating groups, reviewing the data could help us detect errors that result to questionable weight values.
+
+Other data that we repeatedly input include gear effort specifications, gear soak time, as well as fishing grid locations. 
+
+**Caution to smartphone users** The e-form is best used in tablets because the smaller screen size of phones might hide important information. The limitations imposed by smaller screen sizes of phones is made clearer when some warnings regarding inputted data are not shown in the screen. But when the screen is scrolled upwards or downwards, the warning is there.
+
+When it comes to inputted length and weight data, there are three basic things we want to review.
+1. Check inputted weight and length. We want to review if the weights and lengths are similar to our original notes.
+2. Check if we inputted all items that have been measured. For example, we measured 5 individuals for length-weight but we only inputted 4 records. It is also possible that we only measured 4 individuals but the we inputted 5 items.
+3. Remove an empty group that we mistakenly added. It may happen that need to input Len-Freq data for fish but for crabs we will be inputting length, weight, sex, and maturity. We mistakenly added a Len-Weight and maturity group to the fish sample and now we have one empty group. We want to remove it.
+
+For inputted grid locations, gear soak times, and fishing gear specs, here are some things that we should review.
+1. Check inputted fishing grid locations to ensure that none of them are inland
+2. Check fishing gear specs to ensure that we encoded the correct values
+3. Check whether the dates and times when the gear was set and retrieved are similar to our original notes
+4. Check that the number of records that we inputted are similar to our original notes.
