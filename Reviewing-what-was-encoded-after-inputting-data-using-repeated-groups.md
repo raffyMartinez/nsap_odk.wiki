@@ -35,7 +35,7 @@ There is an icon that represents a repeating group. The example below is for fis
 
 <img src="https://user-images.githubusercontent.com/32430299/91658178-8063c580-eaf9-11ea-8b8b-9d790c74cf10.jpg" width="800">
 <br><br>
-If you click on the row, you can review the contents of the repeating group.
+If you click on the row, you can review the contents of the repeating group. If yo want to add another fishing grid location, you can do so by clicking on the Add icon.
 
 As the example will show, one of the inputted fishing grids is located inland. Now you have a chance to correct what could be a mistake in encoding.
 
