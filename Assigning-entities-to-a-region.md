@@ -12,7 +12,7 @@ From our example, we see the number of gears, fishing vessels, and enumerators a
 <img src="https://user-images.githubusercontent.com/32430299/91650596-1a088400-eab4-11ea-8ea3-faba6d8d595a.jpg" alt="Edit window for regions" width="700">
 <br><br>
 
-You can view the entities that have been copied to a region. For example, to see what fishing gears are there for a region, just click on the property named Number of gears. A table will appear on the bottom of the form showing a list of gears.
+You can view the entities that have been copied to a region. For example, to see what fishing gears are there for a region, just click on the property named Number of gears. A table will appear on the bottom of the form showing a list of gears. This example is from Region 4B.
 
 <img src="https://user-images.githubusercontent.com/32430299/91650594-183ec080-eab4-11ea-9211-fececb551924.jpg" alt="Table showing gears assigned to a region" width="400">
 <br><br>
