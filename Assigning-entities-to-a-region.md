@@ -33,4 +33,4 @@ Select from the drop-down list the fishing gear that you want to add.
 <br><br>
 Where is this list from? This list is derived from the database of fishery entities that we discussed in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities). So whenever we assign an entity to a region, those entities are the ones we created earlier.
 
-If a fishing ground name is not found in the list, then we have to go back on step and follow the procedure described in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities)
+If a fishing ground name is not found in the list, then we have to go back one step and follow the procedure described in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities)
