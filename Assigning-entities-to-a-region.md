@@ -27,7 +27,7 @@ Notice that there is no row for Number of fishing grounds. The reason is that fi
 If you want to assign another fishing gear to a region, just click on the Add button.
 <img src="https://user-images.githubusercontent.com/32430299/91650791-91d7ae00-eab6-11ea-9beb-4166d6d39f5d.jpg" alt="Adding another fishing gear to a region" width="700">
 <br><br>
-Select from the drop-down list the fishing ground that you want to add.
+Select from the drop-down list the fishing gear that you want to add.
 <br>
 <img src="https://user-images.githubusercontent.com/32430299/91650790-900dea80-eab6-11ea-97da-7dd28a918295.jpg" alt="Dropdown list of fishing gears" width="400">
 <br><br>
