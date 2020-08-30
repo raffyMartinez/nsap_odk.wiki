@@ -15,6 +15,8 @@ For inputted grid locations, gear soak times, and fishing gear specs, here are s
 3. Check whether the dates and times when the gear was set and retrieved are similar to our original notes
 4. Check that the number of records that we inputted are similar to our original notes.
 
+### Navigating through the e-form's questions and responses
+
 ODK-Collect has icons that you can use to navigate through different parts of the e-form.
 The arrow icon <img src="https://docs.getodk.org/_images/jumpicon.png" width="20"> is used to open the jump menu. From there you can [go to any question of the form](https://docs.getodk.org/collect-filling-forms/#jumping-to-questions).
 
