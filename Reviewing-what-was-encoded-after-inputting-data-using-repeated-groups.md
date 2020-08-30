@@ -31,7 +31,8 @@ Another icon in ODK collect is the trash can for [deleting a row in a repeated g
 
 <img src="https://user-images.githubusercontent.com/32430299/91655763-cdd63780-eae5-11ea-8c93-a555dfd449e3.jpg" width=300><br><br>
 
-There is an icon that represents a repeating group.
+There is an icon that represents a repeating group.<br>
+
 <img src="https://user-images.githubusercontent.com/32430299/91657530-3debba00-eaf4-11ea-8aee-95533b387616.jpg" width="300">
 <br><br>
 
