@@ -30,3 +30,15 @@ The Add icon is for [adding additional rows](https://docs.getodk.org/collect-fil
 Another icon in ODK collect is the trash can for [deleting a row in a repeated group](https://docs.getodk.org/collect-filling-forms/#removing-instances-of-repeats)
 
 <img src="https://user-images.githubusercontent.com/32430299/91655763-cdd63780-eae5-11ea-8c93-a555dfd449e3.jpg" width=300><br><br>
+
+There is an icon that represents a repeating group.
+<img src="https://user-images.githubusercontent.com/32430299/91657530-3debba00-eaf4-11ea-8aee-95533b387616.jpg" width="300">
+<br><br>
+
+If you click on the row, you can review then contents of the repeating group.
+
+<img src="https://user-images.githubusercontent.com/32430299/91657607-e6018300-eaf4-11ea-8d4a-17993808a2e3.jpg" width="300">
+<br><br>
+As the example will show, one of the inputted fishing grids is located inland. Now you have a chance to correct what could be a mistake in encoding.
+
+
