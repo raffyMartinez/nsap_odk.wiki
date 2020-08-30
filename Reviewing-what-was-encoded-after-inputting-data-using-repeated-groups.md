@@ -42,4 +42,17 @@ If you click on the row, you can review then contents of the repeating group.
 <br><br>
 As the example will show, one of the inputted fishing grids is located inland. Now you have a chance to correct what could be a mistake in encoding.
 
+Shown next is a catch composition repeat and its contents.
+<img src="https://user-images.githubusercontent.com/32430299/91657906-8c4e8800-eaf7-11ea-9fad-618c0628013a.jpg" width = "800">
+<br><br>
+From here you can now verify the weights of the species and edit them if they are wrong.
 
+The next example is the length-frequency repeat.
+<img src="https://user-images.githubusercontent.com/32430299/91657916-a8522980-eaf7-11ea-8e0d-c84c951ed536.jpg" width="800">
+<br><br>
+This example shows that the 20 cm length class is duplicated. Most likely this is a mistake.
+
+Our last example shows a length-weight and maturity stage repeat.
+<img src="https://user-images.githubusercontent.com/32430299/91657910-94a6c300-eaf7-11ea-906b-3a57ab0f2182.jpg" width="800">
+<br><br>
+Due to the small screen, the summary is not as readable compared to a tablet. With the information shown, you can verify if the inputted data are correct or not.
