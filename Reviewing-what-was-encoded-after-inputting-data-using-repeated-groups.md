@@ -16,5 +16,5 @@ For inputted grid locations, gear soak times, and fishing gear specs, here are s
 4. Check that the number of records that we inputted are similar to our original notes.
 
 ODK-Collect has icons that you can use to navigate through different parts of the e-form.
-The arrow icon <img src="https://docs.getodk.org/_images/jumpicon.png" width="50"> is used to open the jump menu. From there you can [go to any question of the form](https://docs.getodk.org/collect-filling-forms/#jumping-to-questions).
+The arrow icon <img src="https://docs.getodk.org/_images/jumpicon.png" width="30"> is used to open the jump menu. From there you can [go to any question of the form](https://docs.getodk.org/collect-filling-forms/#jumping-to-questions).
 
