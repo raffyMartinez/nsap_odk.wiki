@@ -5,7 +5,7 @@ From the **Edit** menu, choose **NSAP Regions**
 <img src="https://user-images.githubusercontent.com/32430299/91650592-15dc6680-eab4-11ea-9b40-6ca1134ff721.jpg" alt="NSAP Regions menu option from the Edit menu" width="250">
 <br><br>
 
-We select one region for editing. To start editing, so we can click on the Edit button, or double click on the region's row. This will open a new window where we can edit the properties of a region.
+We select one region for editing. In our example, we selected Region 4A. To start editing, we click on the Edit button or we double click on the region's row. This will open a new window where we can edit the properties of a region.
 
 From our example, we see the number of gears, fishing vessels, and enumerators assigned to a region. If you are working on a new database, these numbers will be zero.
 
