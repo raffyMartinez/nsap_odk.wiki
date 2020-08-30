@@ -18,6 +18,6 @@ For inputted grid locations, gear soak times, and fishing gear specs, here are s
 ODK-Collect has icons that you can use to navigate through different parts of the e-form.
 The arrow icon <img src="https://docs.getodk.org/_images/jumpicon.png" width="20"> is used to open the jump menu. From there you can [go to any question of the form](https://docs.getodk.org/collect-filling-forms/#jumping-to-questions).
 
-ODK-collect also has the Add icon and the Up-Arrow icon <img src="https://user-images.githubusercontent.com/32430299/91655621-74b9d400-eae4-11ea-96ef-4cd3d2de05a4.jpg" width="300">.
+ODK-collect also has the Add icon and the Up-Arrow icon <img src="https://user-images.githubusercontent.com/32430299/91655621-74b9d400-eae4-11ea-96ef-4cd3d2de05a4.jpg" width="300">
 The up arrow icon 
 
