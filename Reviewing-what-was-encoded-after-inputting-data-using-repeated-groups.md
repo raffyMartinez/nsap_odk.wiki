@@ -24,3 +24,7 @@ ODK-collect also has the Add icon and the Up-Arrow icon.
 The up arrow icon is used to go up the hierarchy of questions in your e-form.
 
 The Add icon is for [adding additional rows](https://docs.getodk.org/collect-filling-forms/#adding-instances-of-repeats) to your repeat.
+
+Another icon in ODK collect is the trash can for [deleting a row in a repeated group](https://docs.getodk.org/collect-filling-forms/#removing-instances-of-repeats)
+
+<img src="https://user-images.githubusercontent.com/32430299/91655763-cdd63780-eae5-11ea-8c93-a555dfd449e3.jpg" width=300><br><br>
