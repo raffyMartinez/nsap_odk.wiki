@@ -27,6 +27,10 @@ Notice that there is no row for Number of fishing grounds. The reason is that fi
 If you want to assign another fishing gear to a region, just click on the Add button.
 <img src="https://user-images.githubusercontent.com/32430299/91650791-91d7ae00-eab6-11ea-9beb-4166d6d39f5d.jpg" alt="Adding another fishing gear to a region" width="700">
 <br><br>
-Select from the drop-down list the fishing ground that you want to add. Where is this list from? This list is derived from the database of fishery entities that we discussed in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities). So whenever we assign an entity to a region, those entities are the ones we created earlier.
+Select from the drop-down list the fishing ground that you want to add.
+<br>
+<img src="https://user-images.githubusercontent.com/32430299/91650790-900dea80-eab6-11ea-97da-7dd28a918295.jpg" alt="Dropdown list of fishing gears" width="400">
+<br><br>
+Where is this list from? This list is derived from the database of fishery entities that we discussed in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities). So whenever we assign an entity to a region, those entities are the ones we created earlier.
 
 If a fishing ground name is not found in the list, then we have to go back on step and follow the procedure described in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities)
