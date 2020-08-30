@@ -1,5 +1,7 @@
 After creating fishery entities, then we can start assigning or copying these entities to an NSAP Region. As an example, we will populate Region 4 with the entities we need.
 
+The procedures described in this page also applies to assigning a fishing ground to and FMA, as well as assigning  landing site to a fishing ground.
+
 From the **Edit** menu, choose **NSAP Regions**
 
 <img src="https://user-images.githubusercontent.com/32430299/91650592-15dc6680-eab4-11ea-9b40-6ca1134ff721.jpg" alt="NSAP Regions menu option from the Edit menu" width="250">
