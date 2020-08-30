@@ -34,3 +34,7 @@ Select from the drop-down list the fishing gear that you want to add.
 Where is this list from? This list is derived from the database of fishery entities that we discussed in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities). So whenever we assign an entity to a region, those entities are the ones we created earlier.
 
 If a fishing ground name is not found in the list, then we have to go back one step and follow the procedure described in [Creating and editing fishery entities](https://github.com/raffyMartinez/nsap_odk/wiki/Creating-and-editing-fishery-entities)
+
+There is a way to directly add a new entity while assigning it to an NSAP region, an FMA, or a fishing ground. Whenever a property label has an asterisk, it means that you can double click on that property to create a new fishery entity. For example, if we want to add a new fishing gear to a region, we double click on the Gear* label (note that there is an asterisk at the end). We can now add a new fishing gear entity and have assigned to an NSAP region on one step.
+<img src="https://user-images.githubusercontent.com/32430299/91651862-52b05980-eac4-11ea-8e6e-d5945ca9f5a4.jpg" alt="Add fishing gear direct" width="800">
+<br><br>
