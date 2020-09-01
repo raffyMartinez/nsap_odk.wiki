@@ -10,7 +10,7 @@ Under the **NSAP Data** menu, select either **Sampling calendar** or **Download 
 <img src="https://user-images.githubusercontent.com/32430299/91625562-f6253f80-e9da-11ea-9df5-56f547d55737.jpg" alt="Calendar of sampled landings in a landing site" width="800">
 <br><br>
 To those familiar with the NSAP database structure, this represents the gear unload table of a landing site for a month.
-
+<br><br>
 
 2. Each day can be double-clicked to reveal a summary view of the individual sampled landings.
 <img src="https://user-images.githubusercontent.com/32430299/91625660-bd399a80-e9db-11ea-9dce-6cd5ab563d10.jpg" alt="Summary view of a gear unload" width="600">
