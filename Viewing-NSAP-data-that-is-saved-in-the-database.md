@@ -4,7 +4,7 @@ Under the **NSAP Data** menu, select either **Sampling calendar** or **Download 
 <img src="https://user-images.githubusercontent.com/32430299/91625564-f9203000-e9da-11ea-9662-8b9d75c7018c.jpg" alt="Menu option for viewing saved NSAP data" width="200">
 <br><br>
 
-### Calendar of sampled fishing vessel landings
+### Viewing NSAP data as a calendar
 
 1. If you select **Sampling calendar** you will see a list of NSAP regions that when clicked, will show FMAs, fishing grounds, and landing sites. In our example below, we see the sampled landings from different gears for a month. The numbers represent how many landings were sampled in a day. 
 <img src="https://user-images.githubusercontent.com/32430299/91625562-f6253f80-e9da-11ea-9df5-56f547d55737.jpg" alt="Calendar of sampled landings in a landing site" width="800">
@@ -31,7 +31,7 @@ Under the **NSAP Data** menu, select either **Sampling calendar** or **Download 
 <br><br>
 
 
-### Download history of sampled fishing vessel landings
+### Viewing NSAP data by date of download from the server
 
 1. If you select **Download history**, you will see a list of dates when data was downloaded from the server. The example below shows the landing data that was downloaded on August 29, 2020. Double clicking on any item will open a window that shows the complete details of the landed fishing vessel.
 <img src="https://user-images.githubusercontent.com/32430299/91628363-9f773000-e9f1-11ea-8239-77f5355622f3.jpg" alt="Landing data by download date" width="700">
