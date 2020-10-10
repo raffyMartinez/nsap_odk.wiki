@@ -15,7 +15,7 @@ The data management tools that are available in Kobotoolbox.org are free for eve
 |---|---|---|
 |1|Fill in registration form at [kf.kobotoolbox.org](https://kf.kobotoolbox.org/accounts/register/#/)<br><br>If you are registering multiple users, just use the same e-mail address for each user that is registered. However, make sure that user-names are unique|
 <img src="https://user-images.githubusercontent.com/32430299/95650294-56002180-0b15-11eb-9b88-33b32cfa4fe4.jpg" alt="Registration form" width="500"/>|
-|2|Open your project page and select the form that you want to add users. Click on the Sharing icon|<img="https://user-images.githubusercontent.com/32430299/95650488-96ac6a80-0b16-11eb-9e82-0b86dfa5157d.jpg" alt="Page of projects with the sharing icon selected" width="500">
+|2|Open your project page and select the form that you want to add users. Click on the Sharing icon|<img src="https://user-images.githubusercontent.com/32430299/95650488-96ac6a80-0b16-11eb-9e82-0b86dfa5157d.jpg" alt="Page of projects with the sharing icon selected" width="500">
 
 
 
