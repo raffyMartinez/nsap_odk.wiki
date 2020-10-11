@@ -27,4 +27,6 @@ Now that ODK-Collect in your Android device knows the URL of the server, it is t
 1. In the main menu page of ODK-Collect, select **Get Blank Form**<br><br>
 [![3-dot menu](https://user-images.githubusercontent.com/32430299/95668992-8eebd500-0bad-11eb-96a5-af342e3eaebf.jpg)](https://user-images.githubusercontent.com/32430299/95668931-ca39d400-0bac-11eb-848b-bd6ebd365efe.jpg)
 2. Select the **Fisheries landing survey** form that is listed in your device by clicking on the **Get Selected** button<br><br>
+[![select blank form](https://user-images.githubusercontent.com/32430299/95671133-d1b9a700-0bc5-11eb-9055-eecccead3ede.jpg)
+](https://user-images.githubusercontent.com/32430299/95671119-b9e22300-0bc5-11eb-8d76-53cea91f3b41.jpg)
 3. Wait for a few moments while the form and associated files are downloaded into your device<br><br>
