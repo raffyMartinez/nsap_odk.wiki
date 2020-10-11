@@ -18,4 +18,11 @@ Click on the images on the table to see a bigger image.
 |4.|Fill up the user name and select permissions<br><br>For a user to be able to submit encoded landing data to the website, the user must be granted the **Add submissions** permissions. Do not grant other permissions unless the user needs them. For enumerators on the field, the **Add submissions** grant is all that they need<br><br> This [page gives an overview on permissions](https://support.kobotoolbox.org/managing_permissions.html#setting-project-specific-user-permissions)|[![add user and permissions](https://user-images.githubusercontent.com/32430299/95667429-9e145800-0b98-11eb-9fa4-95af6bdb38e1.jpg)](https://user-images.githubusercontent.com/32430299/95668124-2d723900-0ba2-11eb-9e9a-9c1164869849.jpg)|
 
 
+### Downloading the e-form definition file
+As mentioned earlier, the e-forms that you open in ODK-Collect in Android are best created or designed using [XLSForm](http://xlsform.org/en/). It is a standard the uses an excel spreadsheet to design simple to complex forms. You can get a copy of the xlsform that is used by Kobotoolbox. Just follow these steps.
+1. Select a project or form and then click on the 3-dot icon.<br><br>
+![more actions](https://user-images.githubusercontent.com/32430299/95668245-da998100-0ba3-11eb-826b-fd243a362e4f.jpg)
+2. From the menu, click on Download XLS.<br><br>
+![download xls](https://user-images.githubusercontent.com/32430299/95668244-d8cfbd80-0ba3-11eb-9192-a0bd877ffe1d.jpg)
+
 
