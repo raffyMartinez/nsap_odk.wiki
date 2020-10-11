@@ -12,7 +12,7 @@ a. In **Type**, Select ODK<br>
 b. In **URL**, input the following: `https://kc.kobotoolbox.org/[user_name]`<br>
 In this case, since we use bfar_six as the user name, this makes the complete server url as:<br>
 `https://kc.kobotoolbox.org/bfar_six`<br>
-c. In **Username**, input the user name of that you registered in kobotoolbox.org<br>
+c. In **Username**, input the user name that you registered in kobotoolbox.org<br>
 d. In **Password**, input the password of the user that you registered in kobotoolbox.org<br>
 
 <br><br>
