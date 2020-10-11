@@ -8,12 +8,12 @@ This page contains instructions in how to setup your Android device so that the 
 4. Select Server settings<br><br>
 [![server settings](https://user-images.githubusercontent.com/32430299/95668995-914e2f00-0bad-11eb-8608-e2ae1618be48.jpg)](https://user-images.githubusercontent.com/32430299/95668929-c6a64d00-0bac-11eb-9d02-f495d0083e02.jpg)
 5. Provide the following:<br>
-a. In type, Select ODK<br>
-b. In url, input the following: `https://kc.kobotoolbox.org/[user_name]`<br>
+a. In ##Type##, Select ODK<br>
+b. In ##URL##, input the following: `https://kc.kobotoolbox.org/[user_name]`<br>
 In this case, since we use bfar_six as the user name, this makes the complete server url as:<br>
 `https://kc.kobotoolbox.org/bfar_six`<br>
-c. In username, input the user name of that you registered in kobotoolbox.org<br>
-d. In password, input the password of the user that you registered in kobotoolbox.org<br>
+c. In ##Username##, input the user name of that you registered in kobotoolbox.org<br>
+d. In ##Password##, input the password of the user that you registered in kobotoolbox.org<br>
 
 <br><br>
 [![server details](https://user-images.githubusercontent.com/32430299/95668994-90b59880-0bad-11eb-89be-dd42c41e76fc.jpg)](https://user-images.githubusercontent.com/32430299/95668932-cad26a80-0bac-11eb-9465-20c2f8da2f0b.jpg)
