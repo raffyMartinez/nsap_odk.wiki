@@ -1,5 +1,7 @@
 This page contains instructions in how to setup your Android device so that the data that is encoded using ODK Collect is uploaded to the correct database that is located in the internet or the cloud
 
+### Configuring ODK-Collect to connect to your database in Kobotoolbox
+
 1. Make sure that you have already downloaded and completely installed ODK-Collect into your Android device. If not, open Google Play to get a copy of ODK-Collect so that it gets installed into your device<br><br>
 2. Open ODK-Collect and click on the 3-dot menu<br><br>
 [![3-dot menu](https://user-images.githubusercontent.com/32430299/95668992-8eebd500-0bad-11eb-96a5-af342e3eaebf.jpg)](https://user-images.githubusercontent.com/32430299/95668931-ca39d400-0bac-11eb-848b-bd6ebd365efe.jpg)
@@ -18,3 +20,11 @@ d. In **Password**, input the password of the user that you registered in koboto
 
 <br><br>
 [![server details](https://user-images.githubusercontent.com/32430299/95668994-90b59880-0bad-11eb-89be-dd42c41e76fc.jpg)](https://user-images.githubusercontent.com/32430299/95668932-cad26a80-0bac-11eb-9465-20c2f8da2f0b.jpg)
+
+
+### Getting the form from Kobotoolbox
+Now that ODK-Collect in your Android device knows the URL of the server, it is time to download the e-form.
+1. In the main menu page of ODK-Collect, select **Get Blank Form**<br><br>
+[![3-dot menu](https://user-images.githubusercontent.com/32430299/95668992-8eebd500-0bad-11eb-96a5-af342e3eaebf.jpg)](https://user-images.githubusercontent.com/32430299/95668931-ca39d400-0bac-11eb-848b-bd6ebd365efe.jpg)
+2. Select the **Fisheries landing survey** form that is listed in your device by clicking on the **Get Selected** button<br><br>
+3. Wait for a few moments while the form and associated files are downloaded into your device<br><br>
