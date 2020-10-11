@@ -21,9 +21,24 @@ Click on the images on the table to see a bigger image.
 ### Downloading the e-form definition file
 As mentioned earlier, the e-forms that you open in ODK-Collect in Android are best created or designed using [XLSForm](http://xlsform.org/en/). It is a standard the uses an excel spreadsheet to design simple to complex forms. You can get a copy of the xlsform that is used by Kobotoolbox. Just follow these steps.
 1. Select a project or form and then click on the 3-dot icon.<br><br>
-![more actions](https://user-images.githubusercontent.com/32430299/95668245-da998100-0ba3-11eb-826b-fd243a362e4f.jpg)4
+![more actions](https://user-images.githubusercontent.com/32430299/95668245-da998100-0ba3-11eb-826b-fd243a362e4f.jpg)
 <br><br>
 2. From the menu, click on Download XLS.<br><br>
 ![download xls](https://user-images.githubusercontent.com/32430299/95668244-d8cfbd80-0ba3-11eb-9192-a0bd877ffe1d.jpg)
 
 
+### Download data
+To download data that was submitted by users using their Android devices, follow these steps:
+
+1. Click on the project that contains the database<br><br>
+[![click on project name](https://user-images.githubusercontent.com/32430299/95668478-2ac61280-0ba7-11eb-8267-51e299a869e2.jpg)](https://user-images.githubusercontent.com/32430299/95668452-c905a880-0ba6-11eb-8429-702e4b4b629f.jpg)
+2. Click on the Downloads menu item<br><br>
+[![click on downloads](https://user-images.githubusercontent.com/32430299/95668476-2863b880-0ba7-11eb-96b2-ad899090dd84.jpg)](https://user-images.githubusercontent.com/32430299/95668460-cefb8980-0ba6-11eb-8acc-6111803a60a5.jpg)
+3. From the dropdown, select XLS (Legacy)<br><br>
+[![click on xls legacy](https://user-images.githubusercontent.com/32430299/95668479-2b5ea900-0ba7-11eb-8d03-80020c9e0353.jpg)](https://user-images.githubusercontent.com/32430299/95668459-cdca5c80-0ba6-11eb-8659-c497f2e82efd.jpg)
+4. Click on the New export button<br><br>
+[![click on new export](https://user-images.githubusercontent.com/32430299/95668477-2994e580-0ba7-11eb-878b-7069eec1d422.jpg)](https://user-images.githubusercontent.com/32430299/95668458-cd31c600-0ba6-11eb-83cc-da56acf8c19d.jpg)
+5. Wait for the excel file to finish<br><br>
+[![wait pending download](https://user-images.githubusercontent.com/32430299/95668481-2c8fd600-0ba7-11eb-8dac-cfba64031045.jpg)](https://user-images.githubusercontent.com/32430299/95668457-cc992f80-0ba6-11eb-935d-632c8898a37e.jpg)
+6. The download link is ready. <br><br>
+[![download available](https://user-images.githubusercontent.com/32430299/95668480-2bf73f80-0ba7-11eb-82cf-fb4450801dc1.jpg)](https://user-images.githubusercontent.com/32430299/95668456-cc009900-0ba6-11eb-8cbe-610d65cfedb5.jpg)
