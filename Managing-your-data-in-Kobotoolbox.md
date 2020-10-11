@@ -21,10 +21,10 @@ Click on the images on the table to see a bigger image.
 ### Downloading the e-form definition file
 As mentioned earlier, the e-forms that you open in ODK-Collect in Android are best created or designed using [XLSForm](http://xlsform.org/en/). It is a standard the uses an excel spreadsheet to design simple to complex forms. You can get a copy of the xlsform that is used by Kobotoolbox. Just follow these steps.
 1. Select a project or form and then click on the 3-dot icon.<br><br>
-![more actions](https://user-images.githubusercontent.com/32430299/95668245-da998100-0ba3-11eb-826b-fd243a362e4f.jpg)
+[![more actions](https://user-images.githubusercontent.com/32430299/95668532-dbccad00-0ba7-11eb-8e27-8cc10c795f20.jpg)](https://user-images.githubusercontent.com/32430299/95668245-da998100-0ba3-11eb-826b-fd243a362e4f.jpg)
 <br><br>
 2. From the menu, click on Download XLS.<br><br>
-![download xls](https://user-images.githubusercontent.com/32430299/95668244-d8cfbd80-0ba3-11eb-9192-a0bd877ffe1d.jpg)
+[![download xls](https://user-images.githubusercontent.com/32430299/95668531-da02e980-0ba7-11eb-8a9d-0a0a2af60efb.jpg)](https://user-images.githubusercontent.com/32430299/95668244-d8cfbd80-0ba3-11eb-9192-a0bd877ffe1d.jpg)
 
 
 ### Download data
