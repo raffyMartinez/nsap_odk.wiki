@@ -11,7 +11,7 @@ This page contains instructions in how to setup your Android device so that the 
 a. In **Type**, Select ODK<br>
 b. In **URL**, input the following: `https://kc.kobotoolbox.org/[user_name]`<br>
 where `user_name` is the owner of the project/database in Kobotoolbox <br>
-In this case, since use bfar_six as the owner/admin of the database, this makes the complete server url as:<br>
+In this case, since bfar_six is the owner/admin of the database, this makes the complete server url as:<br>
 `https://kc.kobotoolbox.org/bfar_six`<br>
 c. In **Username**, input the user name that you registered in kobotoolbox.org<br>
 d. In **Password**, input the password of the user that you registered in kobotoolbox.org<br>
