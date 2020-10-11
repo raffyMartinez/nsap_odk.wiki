@@ -26,7 +26,7 @@ As mentioned earlier, the e-forms that you open in ODK-Collect in Android are be
 2. From the menu, click on Download XLS.<br><br>
 [![download xls](https://user-images.githubusercontent.com/32430299/95668531-da02e980-0ba7-11eb-8a9d-0a0a2af60efb.jpg)](https://user-images.githubusercontent.com/32430299/95668244-d8cfbd80-0ba3-11eb-9192-a0bd877ffe1d.jpg)
 
-
+<br><br>
 ### Download data
 To download data that was submitted by users using their Android devices, follow these steps:
 
