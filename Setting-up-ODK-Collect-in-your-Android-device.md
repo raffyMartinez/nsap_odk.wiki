@@ -1,6 +1,6 @@
 This page contains instructions in how to setup your Android device so that the data that is encoded using ODK Collect is uploaded to the correct database that is located in the internet or the cloud
 
-1. Make sure that you have already downloaded and completely installed ODK-Collect into your Android device. If not, open Google Play to get a copy of ODK-Collect installed into your device<br><br>
+1. Make sure that you have already downloaded and completely installed ODK-Collect into your Android device. If not, open Google Play to get a copy of ODK-Collect so that it gets installed into your device<br><br>
 2. Open ODK-Collect and click on the 3-dot menu<br><br>
 [![3-dot menu](https://user-images.githubusercontent.com/32430299/95668992-8eebd500-0bad-11eb-96a5-af342e3eaebf.jpg)](https://user-images.githubusercontent.com/32430299/95668931-ca39d400-0bac-11eb-848b-bd6ebd365efe.jpg)
 3. Select General settings<br><br>
