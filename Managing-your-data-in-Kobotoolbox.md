@@ -34,7 +34,7 @@ While inside the project page of your Kobotoolbox database, you can download the
 3. You will download data that you might have already gotten from previous downloads. For example, in a previous download there were 100 submissions in the excel file. After 2 days, 20 submissions were made.  In your next download, you have no choice but to download 120 submissions. For a small dataset, this will not really matter but when it reaches thousands of submissions, this will become a hindrance
 
 Use the helper application (NSAP-ODK Database Application) for a more flexible and much better way of downloading the data.
-
+<br><br>
 To download data that was submitted by users using their Android devices, follow these steps
 
 1. Click on the project that contains the database<br><br>
