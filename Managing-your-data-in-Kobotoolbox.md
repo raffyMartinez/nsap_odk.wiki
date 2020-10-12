@@ -1,5 +1,7 @@
 Kobotoolbox.org is a site that offers a set of open-source tools that makes it easy for anyone to collect data in challenging situations. For the needs of NSAP, Kobotoolbox offers the following:
 
+**Hint:** Ctrl-click on a link or image to see its contents on a separate tab.
+
 |Feature|Description|
 |---|---|
 |1. Create a cloud-based database where fish landing data encoded into e-forms using Android devices are submitted|Kobotooobox has a form designer where elements of the form are dragged into the form's surface. However, forms are best created using [XLSForm](http://xlsform.org/en/).  After a form is defined, a matching database is created that matches the fields that are found in the forms|
@@ -9,7 +11,7 @@ Kobotoolbox.org is a site that offers a set of open-source tools that makes it e
 
 
 ### Adding users and managing user permissions
-The images can be clicked to see the its contents at a bigger size. Ctrl-click on a link or image to see its contents on a separate tab.
+The images can be clicked to see the its contents at a bigger size. 
 |Step|Description|Image|
 |---|---|---|
 |1|Register users that will be using the tablets. The user names and e-mail addresses will be used in ODK-APP. You have to hill in registration form at [kf.kobotoolbox.org](https://kf.kobotoolbox.org/accounts/register/#/) to register a user.<br><br>If you are registering multiple users, just use the same e-mail address for each user that is registered. However, make sure that user-names are unique|[![registration form](https://user-images.githubusercontent.com/32430299/95667433-a10f4880-0b98-11eb-9ce4-da23727d2ed7.jpg)](https://user-images.githubusercontent.com/32430299/95650294-56002180-0b15-11eb-9b88-33b32cfa4fe4.jpg)|
