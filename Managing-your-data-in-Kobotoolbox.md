@@ -1,4 +1,4 @@
-Kobotoolbox.org is a site that offers a set of open-source tools that makes it easy for anyone to collect data in challenging situations. For the needs of NSAP, Kobotoolbox offers the following:
+[Kobotoolbox.org](https://www.kobotoolbox.org/) is a site that offers a set of open-source tools that makes it easy for anyone to collect data in challenging situations. For the needs of NSAP, Kobotoolbox offers the following:
 
 **Hint:** Ctrl-click on a link or image to see its contents on a separate tab.
 
