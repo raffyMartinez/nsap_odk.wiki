@@ -4,7 +4,7 @@ This page contains instructions in how to setup your Android device so that the 
 
 1. Make sure that you have already downloaded and completely installed ODK-Collect into your Android device. If not, open Google Play to get a copy of ODK-Collect so that it gets installed into your device<br><br>
 2. Open ODK-Collect and click on the 3-dot menu<br><br>
-
+[![3-dot menu_tn](https://user-images.githubusercontent.com/32430299/95702877-2cafd480-0c80-11eb-8deb-4e3a0ad64b51.jpg)](https://user-images.githubusercontent.com/32430299/95702812-f40ffb00-0c7f-11eb-905e-715eadde348d.jpg)
 3. Select General settings<br><br>
 [![general settings_tn](https://user-images.githubusercontent.com/32430299/95702600-6207f280-0c7f-11eb-9927-c1e8f0fbfdeb.jpg)](https://user-images.githubusercontent.com/32430299/95702588-57e5f400-0c7f-11eb-9f82-46a614d48fc3.jpg)
 4. Select Server settings<br><br>
