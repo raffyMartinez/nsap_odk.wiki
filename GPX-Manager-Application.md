@@ -42,6 +42,27 @@ Enrolling a GPS unit saves the friendly name and device ID of a GPS to the datab
 **Folder** - Folder in the GPS where GPX files are saved. Double-click to navigate to the folder<br>
 **Device ID** - This is detected by the software and is not editable by the user<br>
 
+### Finding out GPS data saved in a device
+When a GPS is enrolled, you can now see the files that contain GPX data that are saved in a GPS. Garmin GPS creates two types of GPX files. One type only 
+contain waypoints and the other type only contain track data.<br>
+
+[![gpx files in folder_tn](https://user-images.githubusercontent.com/32430299/96077913-9845ac00-0ee3-11eb-83f8-89f7090be525.jpg)](https://user-images.githubusercontent.com/32430299/96077922-9e3b8d00-0ee3-11eb-8ec4-cadc59fdeff7.jpg)<br>
+
+Just click on the folder name that is shown below an enrolled device to see a table listing GPX files that are saved in the GPS.<br>
+
+[![gpx file table_tn](https://user-images.githubusercontent.com/32430299/96078174-320d5900-0ee4-11eb-92ae-83cceac3762f.jpg)](https://user-images.githubusercontent.com/32430299/96078179-346fb300-0ee4-11eb-9762-f73699680c4c.jpg)<br>
+
+The table contains the following columns:
+**Filename** 
+**Size**
+**Date created**
+**Date modified**
+**Waypoint count**  - indicates how many waypoints are in the file. GPX track files created by Garmin GPS models will contain zero waypoints
+**Track count** - indicate how many tracks are in the file. GPX waypoint files made by Garmin GPS models will not have tracks.
+**Track points count** - indicate how many points are contained in the track
+**Track time span** - indicate the time span of the track expressed as hours and minutes 
+**Track total length** - indicate total length of the track in kilometers
+**Date range** - indicate the starting date of the track and the ending date of the track<br>
 ### Creating a trip
 When a GPS is enrolled, trips can be created that utilize a GPS for tracking.<br>
 
