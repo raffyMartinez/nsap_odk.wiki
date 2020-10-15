@@ -33,5 +33,5 @@ Enrolling a GPS unit saves the friendly name and device ID of a GPS to the datab
 **Device code** - A three-letter code derived from the device name<br>
 **Brand** - Brand name of the GPS<br>
 **Model** - Model name of the GPX<br>
-**Molder** - Folder in the GPS where GPX files are saved.<br><br>Double-click to navigate to the folder<br>
+**Folder** - Folder in the GPS where GPX files are saved. Double-click to navigate to the folder<br>
 **Device ID** - This is detected by the software and is not editable by the user<br>
