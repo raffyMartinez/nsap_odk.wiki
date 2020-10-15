@@ -9,7 +9,7 @@ The purpose of the GPX Manager Application is to make it easy for the site coord
 |2|Transfer what has been written in the logbooks into the GPX Manager. <br><br>After time of departure and time of arrival is encoded, the application will select from the saved tracks in the GPS only those points whose timestamps fall in between time of departure and arrival. The selected points will be saved into the database. <br><br>After waypoints written in the logbook are encoded, the application will get the corresponding waypoints saved in the GPS and copy them into the database.<br><br>This will be a recurring task done throughout the life of the project.|
 
 ### Logbook
-The logbook will contain a record of the details of a fishing operation. It will contain the name of the fisher/boat operator, name of fishing vessel, fishing gear used, name of GPS used for tracking, and a table of waypoints representing location and time of gear setting and hauling.<br>
+The logbook will contain a record of the details of a fishing operation. It will contain the name of the fisher/boat operator, name of fishing vessel, fishing gear used, name of GPS used for tracking, and a table of waypoints representing location and time of gear setting and hauling.<br><br>
 [![logbook page_tn](https://user-images.githubusercontent.com/32430299/96075927-bbba2800-0ede-11eb-9c40-d043ddf4e578.jpg)](https://user-images.githubusercontent.com/32430299/96075859-90cfd400-0ede-11eb-8de8-1c13d9c3d609.jpg)<br>
 
 ### Database
