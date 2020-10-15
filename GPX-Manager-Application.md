@@ -29,9 +29,9 @@ Enrolling a GPS unit saves the friendly name and device ID of a GPS to the datab
 #### Procedure
 1. Connect a GPS unit to the computer or to the extension USB-hub. Wait for the few seconds so that the computer can detect the device. From the **Edit** menu, click on **Scan USB storage**. Connect only one device at a time to prevent confusion when encoding the GPS data into the database. Fill up the following fields:<br><br>
 
-**Device name** - This is the friendly name that is assigned to the GPS
-**Device code** - A three-letter code derived from the device name
-**Brand** - Brand name of the GPS
-**Model** - Model name of the GPX
-**Molder** - Folder in the GPS where GPX files are saved.<br><br>Double-click to navigate to the folder
-**Device ID** - This is detected by the software and is not editable by the user
+**Device name** - This is the friendly name that is assigned to the GPS<br>
+**Device code** - A three-letter code derived from the device name<br>
+**Brand** - Brand name of the GPS<br>
+**Model** - Model name of the GPX<br>
+**Molder** - Folder in the GPS where GPX files are saved.<br><br>Double-click to navigate to the folder<br>
+**Device ID** - This is detected by the software and is not editable by the user<br>
