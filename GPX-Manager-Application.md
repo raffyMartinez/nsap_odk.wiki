@@ -39,3 +39,10 @@ Enrolling a GPS unit saves the friendly name and device ID of a GPS to the datab
 **Model** - Model name of the GPX<br>
 **Folder** - Folder in the GPS where GPX files are saved. Double-click to navigate to the folder<br>
 **Device ID** - This is detected by the software and is not editable by the user<br>
+
+### Creating a trip
+When a GPS is enrolled, trips can be created that utilize a GPS for tracking.<br>
+
+[![trip log UI_tn](https://user-images.githubusercontent.com/32430299/96076936-1fddeb80-0ee1-11eb-8899-ebd1aceca8c8.jpg)](https://user-images.githubusercontent.com/32430299/96076964-29675380-0ee1-11eb-9c02-4c89d164bba4.jpg)<br>
+
+Under a detected GPS, click **Trip log** to view existing trips, add a new trip, edit a trip, or delete a trip.
