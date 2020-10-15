@@ -46,9 +46,9 @@ Enrolling a GPS unit saves the friendly name and device ID of a GPS to the datab
 When a GPS is enrolled, you can now see the files that contain GPX data that are saved in a GPS. Garmin GPS creates two types of GPX files. One type only 
 contain waypoints and the other type only contain track data.<br>
 
-[![gpx files in folder_tn](https://user-images.githubusercontent.com/32430299/96077913-9845ac00-0ee3-11eb-83f8-89f7090be525.jpg)](https://user-images.githubusercontent.com/32430299/96077922-9e3b8d00-0ee3-11eb-8ec4-cadc59fdeff7.jpg)<br>
-
 Just click on the folder name that is shown below an enrolled device to see a table listing GPX files that are saved in the GPS.<br>
+
+[![gpx files in folder_tn](https://user-images.githubusercontent.com/32430299/96077913-9845ac00-0ee3-11eb-83f8-89f7090be525.jpg)](https://user-images.githubusercontent.com/32430299/96077922-9e3b8d00-0ee3-11eb-8ec4-cadc59fdeff7.jpg)<br>
 
 The table contains the following columns:<br>
 
