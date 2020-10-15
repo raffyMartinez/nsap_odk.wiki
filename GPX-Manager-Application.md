@@ -10,3 +10,12 @@ The purpose of the GPX Manager Application is to make it easy for the site coord
 
 ### Logbook
 The logbook will contain a record of the details of a fishing operation. It will contain the name of the fisher/boat operator, name of fishing vessel, name of GPS used for tracking, and a table of waypoints representing location and time of gear setting and hauling.
+
+### Database
+GPX Manager Application contains a database with the following tables
+|Table name|description|
+|---|---|
+|devices|Stores data for GPS that are enrolled in the system|
+|gear|Stores code and names of fishing gears|
+|trips|Stored data for a fishing trip|
+|trip_waypoints|Stores waypoint data for each trip|
