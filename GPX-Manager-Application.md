@@ -33,6 +33,8 @@ Enrolling a GPS unit saves the friendly name and device ID of a GPS to the datab
 
 2. Fill up the following fields:<br>
 
+![enroll gps_tn](https://user-images.githubusercontent.com/32430299/96077302-038e7e80-0ee2-11eb-98ce-21573fd98645.jpg)(https://user-images.githubusercontent.com/32430299/96077307-07ba9c00-0ee2-11eb-85b7-d37520add712.jpg)<br>
+
 **Device name** - This is the friendly name that is assigned to the GPS<br>
 **Device code** - A three-letter code derived from the device name<br>
 **Brand** - Brand name of the GPS<br>
