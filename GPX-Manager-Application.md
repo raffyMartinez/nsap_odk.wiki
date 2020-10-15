@@ -27,7 +27,9 @@ Due to the number of GPS devices that will be connected to the computer daily, i
 Enrolling a GPS unit saves the friendly name and device ID of a GPS to the database. This will be done once for every GPS unit that is used. After a device is enrolled, it will show the folder of the device where the GPX data are saved. When a GPS is enrolled, it is now possible to encode trip data that are written in the logbook.
 
 #### Procedure
-1. Connect a GPS unit to the computer or to the extension USB-hub. Wait for the few seconds so that the computer can detect the device. From the **Edit** menu, click on **Scan USB storage**. Connect only one device at a time to prevent confusion when encoding the GPS data into the database. Fill up the following fields:<br><br>
+1. Connect a GPS unit to the computer or to the extension USB-hub. Wait for the few seconds so that the computer can detect the device. From the **Edit** menu, click on **Scan USB storage**. When enrolling, connect only one device at a time to prevent confusion when encoding the GPS data into the database. 
+
+2. Fill up the following fields:<br>
 
 **Device name** - This is the friendly name that is assigned to the GPS<br>
 **Device code** - A three-letter code derived from the device name<br>
