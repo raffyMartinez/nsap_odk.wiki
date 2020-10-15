@@ -52,7 +52,7 @@ Just click on the folder name that is shown below an enrolled device to see a ta
 
 The table contains the following columns:<br>
 
-[![gpx file table_tn](https://user-images.githubusercontent.com/32430299/96078174-320d5900-0ee4-11eb-92ae-83cceac3762f.jpg)](https://user-images.githubusercontent.com/32430299/96078179-346fb300-0ee4-11eb-9762-f73699680c4c.jpg)<br>
+[![gpx file table_tn](https://user-images.githubusercontent.com/32430299/96078174-320d5900-0ee4-11eb-92ae-83cceac3762f.jpg)](https://user-images.githubusercontent.com/32430299/96113817-4cacf580-0f17-11eb-8816-b2981838b0ca.jpg)<br>
 
 **Filename** <br>
 **Size** <br>
