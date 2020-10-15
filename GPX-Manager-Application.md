@@ -13,6 +13,7 @@ The logbook will contain a record of the details of a fishing operation. It will
 
 ### Database
 GPX Manager Application contains a database with the following tables
+[![schema_tn](https://user-images.githubusercontent.com/32430299/96074675-d76fff00-0edb-11eb-9b0f-cae821777d48.jpg)](https://user-images.githubusercontent.com/32430299/96074656-cc1cd380-0edb-11eb-980d-01ca02ad5940.jpg)
 |Table name|description|
 |---|---|
 |devices|Stores data for GPS that are enrolled in the system|
