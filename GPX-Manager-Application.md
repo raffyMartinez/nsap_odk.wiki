@@ -69,4 +69,9 @@ When a GPS is enrolled, trips can be created that utilize a GPS for tracking.<br
 
 [![trip log UI_tn](https://user-images.githubusercontent.com/32430299/96076936-1fddeb80-0ee1-11eb-8899-ebd1aceca8c8.jpg)](https://user-images.githubusercontent.com/32430299/96076964-29675380-0ee1-11eb-9c02-4c89d164bba4.jpg)<br>
 
-Under a detected GPS, click **Trip log** to view existing trips, add a new trip, edit a trip, or delete a trip.
+For each GPS, the **Trip log** can be clicked for viewing saved trips, adding, editing, or deleting trips..
+
+#### Adding a trip
+When you click on the **Add button**, a form will open to let you encode the details of a fishing trip.<br>
+[![add fshing trip form_tn](https://user-images.githubusercontent.com/32430299/96094959-8f170800-0f00-11eb-90cc-b575310c3ca4.jpg)](https://user-images.githubusercontent.com/32430299/96094876-79a1de00-0f00-11eb-8f44-572b17f243dc.jpg)
+
