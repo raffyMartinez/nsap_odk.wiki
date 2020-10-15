@@ -61,7 +61,7 @@ The table contains the following columns:<br>
 **Waypoint count**  - indicates how many waypoints are in the file. GPX track files created by Garmin GPS models will contain zero waypoints <br>
 **Track count** - indicate how many tracks are in the file. GPX waypoint files made by Garmin GPS models will not have tracks. <br>
 **Track points count** - indicate how many points are contained in the track <br>
-**Track time span** - indicate the time span of the track expressed as hours and minutes  <br>
+**Track time span** - indicate the time span of the track expressed as hours and minutes. The timespan only includes the time period when the boat is moving.  <br>
 **Track total length** - indicate total length of the track in kilometers <br>
 **Date range** - indicate the starting date of the track and the ending date of the track <br>
 ### Creating a trip
