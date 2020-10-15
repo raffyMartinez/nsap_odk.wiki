@@ -50,9 +50,10 @@ contain waypoints and the other type only contain track data.<br>
 
 Just click on the folder name that is shown below an enrolled device to see a table listing GPX files that are saved in the GPS.<br>
 
+The table contains the following columns:<br>
+
 [![gpx file table_tn](https://user-images.githubusercontent.com/32430299/96078174-320d5900-0ee4-11eb-92ae-83cceac3762f.jpg)](https://user-images.githubusercontent.com/32430299/96078179-346fb300-0ee4-11eb-9762-f73699680c4c.jpg)<br>
 
-The table contains the following columns:
 **Filename** <br>
 **Size** <br>
 **Date created**<br>
