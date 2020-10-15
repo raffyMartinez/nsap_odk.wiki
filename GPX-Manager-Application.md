@@ -19,3 +19,20 @@ GPX Manager Application contains a database with the following tables
 |gear|Stores code and names of fishing gears|
 |trips|Stores data for a fishing trip|
 |trip_waypoints|Stores waypoint data for each trip|
+
+### USB hub
+Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.
+
+### Enrolling a GPS unit
+Enrolling a GPS unit saves the friendly name and device ID of a GPS to the database. This will be done once for every GPS unit that is used. After a device is enrolled, it will show the folder of the device where the GPX data are saved. When a GPS is enrolled, it is now possible to encode trip data that are written in the logbook.
+
+#### Procedure
+1. Connect a GPS unit to the computer or to the extension USB-hub. Wait for the few seconds so that the computer can detect the device. From the **Edit** menu, click on **Scan USB storage**. Connect only one device at a time to prevent confusion when encoding the GPS data into the database. Fill up the following fields
+|Field|Description|
+|---|---|
+|Device name|This is the friendly name that is assigned to the GPS|
+|Device code|A three-letter code derived from the device name|
+|Brand|Brand name of the GPS|
+|Model|Model name of the GPX|
+|Folder|Folder in the GPS where GPX files are saved.<br><br>Double-click to navigate to the folder|
+|Device ID|This is detected by the software and is not editable by the user|
