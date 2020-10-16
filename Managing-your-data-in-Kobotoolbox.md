@@ -47,7 +47,7 @@ Here is how it is done.
 [![project media files_tn](https://user-images.githubusercontent.com/32430299/96312582-7876cb00-103e-11eb-9a75-83c16e45f96d.jpg)](https://user-images.githubusercontent.com/32430299/96312541-639a3780-103e-11eb-874d-78c40d640596.jpg)<br>
 
 
-3. The wiki has a page that discusses the [CSV files used by the NSAP catch monitoring form](https://github.com/raffyMartinez/nsap_odk/wiki/CSV-files-used-by-the-NSAP-catch-monitoring-form). Click on the link to know more about these files.
+3. If you want to know more about these files, the wiki has a page that discusses the [CSV files used by the NSAP catch monitoring form](https://github.com/raffyMartinez/nsap_odk/wiki/CSV-files-used-by-the-NSAP-catch-monitoring-form).
 
 ### Download data
 While inside the project page of your Kobotoolbox database, you can download the data that was submitted by enumerators using their Android devices. Bear in mind the following limitations:
