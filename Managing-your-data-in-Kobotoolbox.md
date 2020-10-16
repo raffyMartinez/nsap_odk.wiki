@@ -48,20 +48,14 @@ Here is how it is done.
 
 3. There are three options for managing files in the server<br>
 * Upload file - you can upload a file that is in your computer or you can select a file that is online<br>
-To upload a file, select Media upload<br>
-<img src="https://user-images.githubusercontent.com/32430299/96320458-081f7800-1045-11eb-942f-16e2f865b7ee.jpg" alt="Upload file from computer" width="400"><br>
-To upload a file that is aldready online, select Media URL<br>
-<img src="https://user-images.githubusercontent.com/32430299/96320456-0655b480-1045-11eb-997b-8864f9eefe55.jpg" alt="" width="400"><br>
+To upload a file, select Media upload<br><br>
+<img src="https://user-images.githubusercontent.com/32430299/96320458-081f7800-1045-11eb-942f-16e2f865b7ee.jpg" alt="Upload file from computer" width="400"><br><br>
+To upload a file that is aldready online, select Media URL<br><br>
+<img src="https://user-images.githubusercontent.com/32430299/96320456-0655b480-1045-11eb-997b-8864f9eefe55.jpg" alt="" width="400"><br><br>
 * Download file - click on the download icon
 * Delete file  - click on the trash can icon<br>
 
 To update an existing file, delete it then upload the replacement file.
-
-
-
-
-
-
 
 ### Download data
 While inside the project page of your Kobotoolbox database, you can download the data that was submitted by enumerators using their Android devices. Bear in mind the following limitations:
