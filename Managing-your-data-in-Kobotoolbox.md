@@ -46,6 +46,12 @@ Here is how it is done.
 
 [![project media files_tn](https://user-images.githubusercontent.com/32430299/96312582-7876cb00-103e-11eb-9a75-83c16e45f96d.jpg)](https://user-images.githubusercontent.com/32430299/96312541-639a3780-103e-11eb-874d-78c40d640596.jpg)<br>
 
+3. There are three options for managing files in the server<br>
+* Upload file
+* Download file
+* Delete file
+
+
 
 
 
