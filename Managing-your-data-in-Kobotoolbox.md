@@ -31,7 +31,7 @@ As mentioned earlier, the e-forms that you open in ODK-Collect in Android are be
 <br><br>
 
 ### Upload CSV Files and related media
-One type of question that is widely used in ODJK-Collect is the[select type questions](https://docs.getodk.org/form-question-types/#select-widgets) where an example, displaying a selection of fishing gears, is shown below<br>
+One type of question that is widely used in ODJK-Collect is the [select type question](https://docs.getodk.org/form-question-types/#select-widgets) where an example, displaying a selection of fishing gears, is shown below<br>
 
 [![choices in ODK-collect_tn](https://user-images.githubusercontent.com/32430299/96312026-5761aa80-103d-11eb-9191-5cf74b97ed24.jpg)](https://user-images.githubusercontent.com/32430299/96311933-22edee80-103d-11eb-8436-8ae92c1807b1.jpg)
 
