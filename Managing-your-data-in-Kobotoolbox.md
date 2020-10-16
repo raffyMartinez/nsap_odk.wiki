@@ -55,7 +55,7 @@ To upload a file that is aldready online, select Media URL<br><br>
 * Download file - click on the download icon
 * Delete file  - click on the trash can icon<br>
 
-To update an existing file, delete it then upload the replacement file.
+To update an existing file, delete it then upload the replacement file. **Important** the replacement file should have the same file name as the original file or else the update will not work.
 
 ### Download data
 While inside the project page of your Kobotoolbox database, you can download the data that was submitted by enumerators using their Android devices. Bear in mind the following limitations:
