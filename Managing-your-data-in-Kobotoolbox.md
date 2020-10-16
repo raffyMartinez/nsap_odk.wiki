@@ -28,8 +28,25 @@ As mentioned earlier, the e-forms that you open in ODK-Collect in Android are be
 <br><br>
 2. From the menu, click on Download XLS.<br><br>
 [![download xls](https://user-images.githubusercontent.com/32430299/95668531-da02e980-0ba7-11eb-8a9d-0a0a2af60efb.jpg)](https://user-images.githubusercontent.com/32430299/95668244-d8cfbd80-0ba3-11eb-9192-a0bd877ffe1d.jpg)
-
 <br><br>
+
+### Upload CSV Files and related media
+One type of question that is widely used in ODJK-Collect are [select type questions](https://docs.getodk.org/form-question-types/#select-widgets) where an example is show below.<br>
+
+[![choices in ODK-collect_tn](https://user-images.githubusercontent.com/32430299/96312026-5761aa80-103d-11eb-9191-5cf74b97ed24.jpg)](https://user-images.githubusercontent.com/32430299/96311933-22edee80-103d-11eb-8436-8ae92c1807b1.jpg)
+
+ODK-Collect gets the choices from CSV files that are downloaded into your device. To make these files available for downloading, you first upload them to the kobotoolbox server. Here is how it is done.
+
+1. Click on the project that contains the database<br><br>
+[![click on project name](https://user-images.githubusercontent.com/32430299/95668478-2ac61280-0ba7-11eb-8267-51e299a869e2.jpg)](https://user-images.githubusercontent.com/32430299/95668452-c905a880-0ba6-11eb-8429-702e4b4b629f.jpg)
+
+2. Click on Settings, then Media.<br>
+
+[![project media files_tn](https://user-images.githubusercontent.com/32430299/96312582-7876cb00-103e-11eb-9a75-83c16e45f96d.jpg)](https://user-images.githubusercontent.com/32430299/96312541-639a3780-103e-11eb-874d-78c40d640596.jpg
+)<br>
+The list of files that you see will be downloaded to Android devices that use ODK-Collect.
+
+
 ### Download data
 While inside the project page of your Kobotoolbox database, you can download the data that was submitted by enumerators using their Android devices. Bear in mind the following limitations:
 1. The data is contained in one excel file
