@@ -51,7 +51,7 @@ Here is how it is done.
 To upload a file saved in your computer, select Media upload<br><br>
 <img src="https://user-images.githubusercontent.com/32430299/96320458-081f7800-1045-11eb-942f-16e2f865b7ee.jpg" alt="Upload file from computer" width="400"><br><br>
 To upload a file that is aldready online, select Media URL<br><br>
-<img src="https://user-images.githubusercontent.com/32430299/96320456-0655b480-1045-11eb-997b-8864f9eefe55.jpg" alt="" width="400"><br><br>
+<img src="https://user-images.githubusercontent.com/32430299/96320456-0655b480-1045-11eb-997b-8864f9eefe55.jpg" alt="" width="350"><br><br>
 * Download file - click on the download icon
 * Delete file  - click on the trash can icon<br>
 
