@@ -55,9 +55,9 @@ The table contains the following columns:<br>
 [![gpx file table_tn](https://user-images.githubusercontent.com/32430299/96078174-320d5900-0ee4-11eb-92ae-83cceac3762f.jpg)](https://user-images.githubusercontent.com/32430299/96113817-4cacf580-0f17-11eb-8816-b2981838b0ca.jpg)<br>
 
 **Filename** <br>
-**Size** <br>
-**Date created**<br>
-**Date modified**<br>
+**Size** - GPX files are text files so this means that they have typically small file sizes and rarely go beyond 1 MB in size.<br>
+**Date created** - this is the date when the file was created<br>
+**Date modified** - this is the date when the file was modified. When this date and date of creation are the same, then this means that the content of the file hasn't changed.<br>
 **Waypoint count**  - indicates how many waypoints are in the file. GPX track files created by Garmin GPS models will contain zero waypoints <br>
 **Track count** - indicate how many tracks are in the file. GPX waypoint files made by Garmin GPS models will not have tracks. <br>
 **Track points count** - indicate how many points are contained in the track <br>
