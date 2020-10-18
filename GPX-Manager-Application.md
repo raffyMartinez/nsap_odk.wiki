@@ -77,15 +77,15 @@ When you click on the **Add button**, a form will open to let you encode the det
 
 As you can see, the data that you will encode in a trip are those that are written in the logbook. Just copy the logbook's content into this form.
 
-**Name of operator**
-**Name of fishing vessel**
-**Gear used** - select from the dropdown list the gear that was used
-**Other fishing gear** - if the fishing gear name is not on the list, then type the name of the gear used here
-**Date and time of departure** - enter the date and time of departure
-**Date and time of arrival** - enter the date and time of arrival
-**Trip identifier** - this is a computer-generated numeric ID of the fishing trip
-**GPS used** - this is the GPS used in the trip
-**Summary** - shows summary information of the trip consisting of track length in kilometers, duration in hours, and number of points in the track
+**Name of operator** - enter the name of the operator<br>
+**Name of fishing vessel** - enter the name of the fishing vessel<br>
+**Gear used** - select from the dropdown list the gear that was used<br>
+**Other fishing gear** - if the fishing gear name is not on the list, then type the name of the gear used here<br>
+**Date and time of departure** - enter the date and time of departure<br>
+**Date and time of arrival** - enter the date and time of arrival<br>
+**Trip identifier** - this is a computer-generated numeric ID of the fishing trip<br>
+**GPS used** - this is the GPS used in the trip<br>
+**Summary** - shows summary information of the trip consisting of track length in kilometers, duration in hours, and number of points in the track<br>
 
 #### Buttons
 **Extract track** - this button extracts track data from the GPX file. It looks at the date of departure and date of arrival and extracts track points whose timestamps fall in between these two dates.
