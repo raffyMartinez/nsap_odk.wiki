@@ -87,11 +87,14 @@ As you can see, the data that you will encode in a trip are those that are writt
 **GPS used** - this is the GPS used in the trip<br>
 **Summary** - shows summary information of the trip consisting of track length in kilometers, duration in hours, and number of points in the track<br>
 
-#### Buttons
+##### Buttons
 **Extract track** - this button extracts track data from the GPX file. It looks at the date of departure and date of arrival and extracts track points whose timestamps fall in between these two dates.
 
 **OK** - click on the OK button to save to the database.<br>
 **Cancel** - click to cancel the operation.<br>
+
+#### Editing a trip
+Double click a trip that is listed on the table or select a trip in the table and click on the **Edit** button.
 
 
 
