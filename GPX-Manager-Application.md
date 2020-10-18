@@ -69,9 +69,29 @@ When a GPS is enrolled, trips can be created that utilize a GPS for tracking.<br
 
 [![trip log UI_tn](https://user-images.githubusercontent.com/32430299/96076936-1fddeb80-0ee1-11eb-8899-ebd1aceca8c8.jpg)](https://user-images.githubusercontent.com/32430299/96076964-29675380-0ee1-11eb-9c02-4c89d164bba4.jpg)<br>
 
-For each GPS, the **Trip log** can be clicked for viewing saved trips, adding, editing, or deleting trips..
+For each GPS, the **Trip log** can be clicked for viewing saved trips, adding, editing, or deleting trips.
 
 #### Adding a trip
-When you click on the **Add button**, a form will open to let you encode the details of a fishing trip.<br>
+When you click on the **Add button**, a form will open to let you encode the details of a fishing trip. <br>
 [![add fshing trip form_tn](https://user-images.githubusercontent.com/32430299/96094959-8f170800-0f00-11eb-90cc-b575310c3ca4.jpg)](https://user-images.githubusercontent.com/32430299/96094876-79a1de00-0f00-11eb-8f44-572b17f243dc.jpg)
+
+As you can see, the data that you will encode in a trip are those that are written in the logbook. Just copy the logbook's content into this form.
+
+**Name of operator**
+**Name of fishing vessel**
+**Gear used** - select from the dropdown list the gear that was used
+**Other fishing gear** - if the fishing gear name is not on the list, then type the name of the gear used here
+**Date and time of departure** - enter the date and time of departure
+**Date and time of arrival** - enter the date and time of arrival
+**Trip identifier** - this is a computer-generated numeric ID of the fishing trip
+**GPS used** - this is the GPS used in the trip
+**Summary** - shows summary information of the trip consisting of track length in kilometers, duration in hours, and number of points in the track
+
+#### Buttons
+**Extract track** - this button extracts track data from the GPX file. It looks at the date of departure and date of arrival and extracts track points whose timestamps fall in between these two dates.
+
+**OK** - click on the OK button to save to the database.<br>
+**Cancel** - click to cancel the operation.<br>
+
+
 
