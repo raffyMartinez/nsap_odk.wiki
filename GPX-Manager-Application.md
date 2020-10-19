@@ -113,5 +113,9 @@ These are the items that you have to provide:<br>
 **Trip ID** - this is the trip ID where the waypoint belongs.<br>
 *ID** - this is a computer identifier.<br>
 
+##### Buttons
+**OK** - click on the OK button to save to the database.<br>
+**Cancel** - click to cancel the operation.<br>
+
 
 
