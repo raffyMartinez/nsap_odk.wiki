@@ -25,6 +25,15 @@ GPX Manager Application contains a database with the following tables<br>
 ### USB hub
 Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.
 
+## Setting up the application
+Setting up the application is required when the software is opened for the first time. You will be asked to provide information regarding
+1. GPX folder in computer - provide the folder where backup copies of GPX files will be saved.
+2. GPX folder in device - provide the folder in the device where GPX files are saved
+3. Path to backend database - provide the filename of the Access Database (MDB) where the application data are saved
+4. Offset from GMT - all timestamps found in GPX files are in Greenwich Mean Time or GMT. The offset is equal to how many hours ahead or behind is the local time (where you are located) to GMT. Default value is +8 or 8.
+
+
+
 ## Enrolling a GPS unit
 Enrolling a GPS unit saves the friendly name and device ID of a GPS to the database. This will be done once for every GPS unit that is used. After a device is enrolled, it will show the folder of the device where the GPX data are saved. When a GPS is enrolled, it is now possible to encode trip data that are written in the logbook.
 
