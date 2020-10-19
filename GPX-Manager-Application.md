@@ -14,7 +14,7 @@ The logbook will contain a record of the details of a fishing operation. It will
 [![logbook page_tn](https://user-images.githubusercontent.com/32430299/96075927-bbba2800-0ede-11eb-9c40-d043ddf4e578.jpg)](https://user-images.githubusercontent.com/32430299/96075859-90cfd400-0ede-11eb-8de8-1c13d9c3d609.jpg)<br>
 
 ### USB hub
-Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.
+Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.<br>
 ![4 port USB](https://user-images.githubusercontent.com/32430299/96517637-dfdd8680-129b-11eb-8f6c-8688777cbee2.jpg)
 
 ### Labeled GPS units
