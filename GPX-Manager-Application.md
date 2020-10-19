@@ -111,7 +111,7 @@ These are the items that you have to provide:<br>
 **Timestamp** - the timestamp is generated from the waypoint selected.<br>
 **Set number#** - enter what set the waypoint was taken from.<br>
 **Trip ID** - this is the trip ID where the waypoint belongs.<br>
-*ID** - this is a computer identifier.<br>
+**ID** - this is a computer identifier.<br>
 
 ##### Buttons
 **OK** - click on the OK button to save to the database.<br>
