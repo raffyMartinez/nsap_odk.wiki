@@ -106,6 +106,12 @@ Select any trip that is listed on the table and then click on the Add button.
 
 
 These are the items that you have to provide:<br>
-**Waypoint name
+**Waypoint name** - select the waypoint from the dropdown list. The waypoints listed are only those whose timestamps are in between date of departure and date of arrival of the fishing vessel.<br>
+**Waypoint type** - from the dropdown list, select if it is taken during setting or hauling of the gear.<br>
+**Timestamp** - the timestamp is generated from the waypoint selected.<br>
+**Set number#** - enter what set the waypoint was taken from.<br>
+**Trip ID** - this is the trip ID where the waypoint belongs.<br>
+*ID** - this is a computer identifier.<br>
+
 
 
