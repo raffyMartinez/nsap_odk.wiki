@@ -25,7 +25,7 @@ GPX Manager Application contains a database with the following tables<br>
 ### USB hub
 Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.
 
-### Enrolling a GPS unit
+## Enrolling a GPS unit
 Enrolling a GPS unit saves the friendly name and device ID of a GPS to the database. This will be done once for every GPS unit that is used. After a device is enrolled, it will show the folder of the device where the GPX data are saved. When a GPS is enrolled, it is now possible to encode trip data that are written in the logbook.
 
 #### Procedure
