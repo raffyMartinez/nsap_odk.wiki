@@ -102,7 +102,8 @@ After a trip is created, then you can add waypoints to the trip.
 #### Adding waypoints to a trip
 Select any trip that is listed on the table and then click on the Add button.
 
-[![add trip waypoint_tn](https://user-images.githubusercontent.com/32430299/96389915-a0a02e80-11e4-11eb-8eb5-e1b736e53254.jpg)](https://user-images.githubusercontent.com/32430299/96389889-79496180-11e4-11eb-9b37-d6ce1c2f5c6d.jpg)
+[![add trip waypoint_tn](https://user-images.githubusercontent.com/32430299/96389915-a0a02e80-11e4-11eb-8eb5-e1b736e53254.jpg)](https://user-images.githubusercontent.com/32430299/96390464-608e7b00-11e7-11eb-8d2c-8b061a5b4457.jpg)
+
 
 These are the items that you have to provide:<br>
 **Waypoint name
