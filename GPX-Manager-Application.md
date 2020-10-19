@@ -15,6 +15,7 @@ The logbook will contain a record of the details of a fishing operation. It will
 
 ### USB hub
 Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.
+![4 port USB](https://user-images.githubusercontent.com/32430299/96517637-dfdd8680-129b-11eb-8f6c-8688777cbee2.jpg)
 
 ### Labeled GPS units
 All GPS units that will used for vessel tracking should be clearly labelled with a friendly name. The names can be anything as long as one unit is easily recognized from another. A useful DIY label material is Leukoplast tape<br>
