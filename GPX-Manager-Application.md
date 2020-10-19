@@ -96,5 +96,15 @@ As you can see, the data that you will encode in a trip are those that are writt
 #### Editing a trip
 Double click a trip that is listed on the table or select a trip in the table and click on the **Edit** button.
 
+### Trip waypoints
+After a trip is created, then you can add waypoints to the trip.
+
+#### Adding waypoints to a trip
+Select any trip that is listed on the table and then click on the Add button.
+
+[![add trip waypoint_tn](https://user-images.githubusercontent.com/32430299/96389915-a0a02e80-11e4-11eb-8eb5-e1b736e53254.jpg)](https://user-images.githubusercontent.com/32430299/96389889-79496180-11e4-11eb-9b37-d6ce1c2f5c6d.jpg)
+
+These are the items that you have to provide:<br>
+**Waypoint name
 
 
