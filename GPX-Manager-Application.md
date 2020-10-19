@@ -13,6 +13,13 @@ The purpose of the GPX Manager Application is to make it easy for the site coord
 The logbook will contain a record of the details of a fishing operation. It will contain the name of the fisher/boat operator, name of fishing vessel, fishing gear used, name of GPS used for tracking, and a table of waypoints representing location and time of gear setting and hauling.<br><br>
 [![logbook page_tn](https://user-images.githubusercontent.com/32430299/96075927-bbba2800-0ede-11eb-9c40-d043ddf4e578.jpg)](https://user-images.githubusercontent.com/32430299/96075859-90cfd400-0ede-11eb-8de8-1c13d9c3d609.jpg)<br>
 
+### USB hub
+Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.
+
+### Labeled GPS units
+All GPS units that will used for vessel tracking should be clearly labelled with a friendly name. The names can be anything as long as one unit is easily recognized from another. A useful DIY label material is Leukoplast tape<br>
+![leukoplast](https://user-images.githubusercontent.com/32430299/96517489-99882780-129b-11eb-90c9-9b422ff391e6.jpg)
+
 ### Database
 GPX Manager Application contains a database with the following tables<br>
 [![schema_tn](https://user-images.githubusercontent.com/32430299/96074675-d76fff00-0edb-11eb-9b0f-cae821777d48.jpg)](https://user-images.githubusercontent.com/32430299/96074656-cc1cd380-0edb-11eb-980d-01ca02ad5940.jpg)<br>
@@ -23,8 +30,7 @@ GPX Manager Application contains a database with the following tables<br>
 |trips|Stores data for a fishing trip|
 |trip_waypoints|Stores waypoint data for each trip|
 
-### USB hub
-Due to the number of GPS devices that will be connected to the computer daily, it is recommended to use a 4-slot USB extension in order to minimize mechanical wear and tear of the computer's USB port.
+
 
 ## Setting up the application
 Setting up the application is required when the software is opened for the first time. You will be asked to provide information regarding:<br>
