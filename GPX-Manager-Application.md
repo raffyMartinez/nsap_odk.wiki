@@ -2,7 +2,7 @@ The USAID-FishRight Program's vessel tracking project for blue swimming crab (BS
 * Track of fishing operations consisting of points sampled while the fishing vessel is conducting fishing operations. The sampled points represent location of the vessel at a given time. The track of a fishing operation will consist of many location (i.e. xy coordinates) and time values.
 * Waypoints representing when and where notable events happened. Waypoints are represented by a point location and the time when the location was acquired. Example of events whose waypoints are determined include setting of gear and hauling of gear.
 
-The purpose of the GPX Manager Application is to make it easy for the site coordinator to collect waypoint and track data from 20 GPS units. GPX Manager will eliminate manual downloading of data thus minimize errors. The site coordinator's two main tasks when it comes to managing GPS data are:
+The purpose of the GPX Manager Application is to make it easy for the site coordinator to collect waypoint and track data from 20 GPS units. GPX Manager will eliminate manual downloading of data thus minimize errors. The site coordinator's tasks when it comes to managing GPS data are:
 |Task|Description|
 |---|---|
 |1.|[Setting up the application](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#setting-up-the-application).The application has to be setup before it can be used. This task will be done once.|
@@ -32,7 +32,7 @@ GPX Manager Application contains a database with the following tables<br>
 |trip_waypoints|Stores waypoint data for each trip|
 
 ## Getting a copy of the installer
-The installer files for GPX Manager as available as a [downloaded from Google Drive](https://drive.google.com/file/d/1mKgoA5AoaNy1lNUPRwzIMmYQQ1nglXgJ/view?usp=sharing)
+Get a copy of the installer for GPX Manager which is available as a [downloaded from Google Drive](https://drive.google.com/file/d/1mKgoA5AoaNy1lNUPRwzIMmYQQ1nglXgJ/view?usp=sharing).
 
 ## Setting up the application
 Setting up the application is required when the software is opened for the first time. You will be asked to provide information regarding:<br>
