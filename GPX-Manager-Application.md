@@ -34,6 +34,9 @@ GPX Manager Application contains a database with the following tables<br>
 ## Getting a copy of the installer
 Get a copy of the installer for GPX Manager which is available as a [downloaded from Google Drive](https://drive.google.com/file/d/1mKgoA5AoaNy1lNUPRwzIMmYQQ1nglXgJ/view?usp=sharing).
 
+## Install GPX Manager
+The application is installed following the usual procedures when installing Windows software. To make it easy for the user to locate the database, it is recommended that the installation folder is close to the root folder thus avoiding a long path to the database. When the installer asks where to install the software, it is recommended to save it in **c:\GPX Manager**.
+
 ## Setting up the application
 Setting up the application is required when the software is opened for the first time. You will be asked to provide information regarding:<br>
 1. GPX folder in computer - provide the folder where backup copies of GPX files will be saved.<br>
