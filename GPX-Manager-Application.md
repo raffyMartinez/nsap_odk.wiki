@@ -46,6 +46,7 @@ The application is installed following the usual procedures in setting up Window
 |5.|We will change the install location to **c:\GPX Manager**|[![install gpx 3_tn](https://user-images.githubusercontent.com/32430299/96654572-3a471780-136e-11eb-886a-177b1eb0ce29.jpg)](https://user-images.githubusercontent.com/32430299/96654588-40d58f00-136e-11eb-972b-8fffe6413094.jpg)|
 |6.|Continue by pressing the **Next** button|[![install gpx 4_tn](https://user-images.githubusercontent.com/32430299/96654578-3ca97180-136e-11eb-9f38-39869a808b34.jpg)](https://user-images.githubusercontent.com/32430299/96654586-403cf880-136e-11eb-974a-23d74095ed4b.jpg)|
 |7.|Installation is finished|[![install gpx 5_tn](https://user-images.githubusercontent.com/32430299/96654580-3d420800-136e-11eb-906a-b8656c9a31b0.jpg)](https://user-images.githubusercontent.com/32430299/96654585-3fa46200-136e-11eb-95f9-e7e927b14314.jpg)|
+|8.|Application is now available in the Start Menu|[![start menu icon_tn](https://user-images.githubusercontent.com/32430299/96655394-eccbaa00-136f-11eb-80e1-49ec5619678b.jpg)]https://user-images.githubusercontent.com/32430299/96655390-eb9a7d00-136f-11eb-8275-e048cdaf2acf.jpg)|
 
 ## Setting up the application
 Setting up the application is required when the software is opened for the first time. Setup is available using **Edit -> Settings** menu. You will be asked to provide information regarding:<br>
