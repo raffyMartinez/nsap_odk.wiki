@@ -39,7 +39,7 @@ The application is installed following the usual procedures in setting up Window
 
 |Step|Description|Image|
 |---|---|---|
-|1|Unzip the file. You will get two files as a result<br><br>1. setup.exe<br>2. SetupGPX.msi||
+|1|Unzip the file. You will get two files as a result<br><br>1. setup.exe<br>2. SetupGPX.msi|![setup files](https://user-images.githubusercontent.com/32430299/96655159-6b741780-136f-11eb-901a-d7127426137b.jpg)|
 |2.|Double click on setup.exe||
 |3.|First screen of installer|[![install gpx 1_tn](https://user-images.githubusercontent.com/32430299/96654583-3e733500-136e-11eb-8768-fa2110ba230a.jpg)](https://user-images.githubusercontent.com/32430299/96654594-429f5280-136e-11eb-9da6-c7125be709e9.jpg)|
 |4.|This screen shows the default install location. **We will not accept this**|[![install gpx 2_tn](https://user-images.githubusercontent.com/32430299/96654582-3dda9e80-136e-11eb-8b05-5b03a1e7f1fe.jpg)](https://user-images.githubusercontent.com/32430299/96654590-4206bc00-136e-11eb-9423-a0e1bc1df7d6.jpg)|
