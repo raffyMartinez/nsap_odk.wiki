@@ -18,7 +18,7 @@ Due to the number of GPS devices that will be connected to the computer daily, i
 ![4 port USB](https://user-images.githubusercontent.com/32430299/96517831-3cd93c80-129c-11eb-8788-cec4ba74f2b6.jpg)
 
 ### Labeled GPS units
-All GPS units that will used for vessel tracking should be clearly labelled with a friendly name. The names can be anything as long as one unit is easily recognized from another. A useful DIY label material is Leukoplast tape<br>
+All GPS units that will used for vessel tracking should be clearly labelled with a friendly name. The names can be anything as long as the label makes one unit easily recognized from another. A useful DIY label material is Leukoplast tape<br>
 ![leukoplast](https://user-images.githubusercontent.com/32430299/96517489-99882780-129b-11eb-90c9-9b422ff391e6.jpg)
 
 ### Database
