@@ -44,6 +44,8 @@ Setting up the application is required when the software is opened for the first
 3. Path to backend database - provide the filename of the Access Database (MDB) where the application data are saved.<br>
 4. Offset from GMT - all timestamps found in GPX files are in Greenwich Mean Time or GMT. The offset is equal to how many hours ahead or behind is the local time (where you are located) to GMT. Default value is +8 or 8.<br>
 
+From the **Edit** menu, select **Settings**.
+
 [![settings form_tn](https://user-images.githubusercontent.com/32430299/96517046-c5ef7400-129a-11eb-98cf-58c9391dbbae.jpg)](https://user-images.githubusercontent.com/32430299/96517051-c7b93780-129a-11eb-88f5-2c4eba72fbf8.jpg)
 
 ## Enrolling a GPS unit
