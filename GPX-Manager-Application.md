@@ -38,13 +38,12 @@ Get a copy of the installer for GPX Manager which is available as a [downloaded 
 The application is installed following the usual procedures in setting up Windows software. To make it easy for the user to locate the database, it is recommended that the installation folder is close to the root folder thus avoiding a long path to the database. When the installer asks where to setup the software, it is recommended to install it in **c:\GPX Manager**.
 
 ## Setting up the application
-Setting up the application is required when the software is opened for the first time. You will be asked to provide information regarding:<br>
+Setting up the application is required when the software is opened for the first time. Setup is available using **Edit -> Settings** menu. You will be asked to provide information regarding:<br>
 1. GPX folder in computer - provide the folder where backup copies of GPX files will be saved.<br>
 2. GPX folder in device - provide the folder in the device where GPX files are saved. For Garmin devices, the path is usually **Garmin\GPX**<br>
 3. Path to backend database - provide the filename of the Access Database (MDB) where the application data are saved.<br>
 4. Offset from GMT - all timestamps found in GPX files are in Greenwich Mean Time or GMT. The offset is equal to how many hours ahead or behind is the local time (where you are located) to GMT. Default value is +8 or 8.<br>
 
-From the **Edit** menu, select **Settings**.
 
 [![settings form_tn](https://user-images.githubusercontent.com/32430299/96517046-c5ef7400-129a-11eb-98cf-58c9391dbbae.jpg)](https://user-images.githubusercontent.com/32430299/96517051-c7b93780-129a-11eb-88f5-2c4eba72fbf8.jpg)
 
