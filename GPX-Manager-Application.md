@@ -37,11 +37,15 @@ Get a copy of the installer for GPX Manager which is available as a [downloaded 
 ## Install GPX Manager
 The application is installed following the usual procedures in setting up Windows software. To make it easy for the user to locate the database, it is recommended that the installation folder is close to the root folder thus avoiding a long path to the database. When the installer asks where to setup the software, it is recommended to install it in **c:\GPX Manager**.
 
-|Step|Description|
-|---|---|
-|1|Unzip the file. You will get two files as a result<br><br>1. setup.exe<br>2. SetupGPX.msi|
-|2.|Double click on setup.exe|
-|3.||
+|Step|Description|Image|
+|---|---|---|
+|1|Unzip the file. You will get two files as a result<br><br>1. setup.exe<br>2. SetupGPX.msi||
+|2.|Double click on setup.exe||
+|3.|First screen of installer|[![install gpx 1_tn](https://user-images.githubusercontent.com/32430299/96654583-3e733500-136e-11eb-8768-fa2110ba230a.jpg)](https://user-images.githubusercontent.com/32430299/96654594-429f5280-136e-11eb-9da6-c7125be709e9.jpg)|
+|4.|This screen shows the default install location. **We will not accept this**|[![install gpx 2_tn](https://user-images.githubusercontent.com/32430299/96654582-3dda9e80-136e-11eb-8b05-5b03a1e7f1fe.jpg)](https://user-images.githubusercontent.com/32430299/96654590-4206bc00-136e-11eb-9423-a0e1bc1df7d6.jpg)|
+|5.|We will change the install location to **c:\GPX Manager**|[![install gpx 3_tn](https://user-images.githubusercontent.com/32430299/96654572-3a471780-136e-11eb-886a-177b1eb0ce29.jpg)](https://user-images.githubusercontent.com/32430299/96654588-40d58f00-136e-11eb-972b-8fffe6413094.jpg)|
+|6.|Continue by pressing the **Next** button|[![install gpx 4_tn](https://user-images.githubusercontent.com/32430299/96654578-3ca97180-136e-11eb-9f38-39869a808b34.jpg)](https://user-images.githubusercontent.com/32430299/96654586-403cf880-136e-11eb-974a-23d74095ed4b.jpg)|
+|7.|Installation is finished|[![install gpx 5_tn](https://user-images.githubusercontent.com/32430299/96654580-3d420800-136e-11eb-906a-b8656c9a31b0.jpg)](https://user-images.githubusercontent.com/32430299/96654585-3fa46200-136e-11eb-95f9-e7e927b14314.jpg)|
 
 ## Setting up the application
 Setting up the application is required when the software is opened for the first time. Setup is available using **Edit -> Settings** menu. You will be asked to provide information regarding:<br>
