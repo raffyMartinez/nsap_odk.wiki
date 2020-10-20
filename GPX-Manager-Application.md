@@ -31,7 +31,8 @@ GPX Manager Application contains a database with the following tables<br>
 |trips|Stores data for a fishing trip|
 |trip_waypoints|Stores waypoint data for each trip|
 
-
+## Getting a copy of the installer
+The installer files for GPX Manager as available as a [downloaded from Google Drive](https://drive.google.com/file/d/1mKgoA5AoaNy1lNUPRwzIMmYQQ1nglXgJ/view?usp=sharing)
 
 ## Setting up the application
 Setting up the application is required when the software is opened for the first time. You will be asked to provide information regarding:<br>
