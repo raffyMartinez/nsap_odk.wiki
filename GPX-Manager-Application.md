@@ -161,7 +161,7 @@ You will use a navigation tree that allows you to see trip and waypoint data in 
 
 |View|Image|
 |---|---|
-|Trip calendar|[![trip calendar_tn](https://user-images.githubusercontent.com/32430299/96668720-5bb7fb80-138e-11eb-9639-b68077deeb97.jpg)](https://user-images.githubusercontent.com/32430299/96668762-712d2580-138e-11eb-9087-8bfb1e806bb2.jpg)|
+|Trip calendar|[![trip calendar_tn](https://user-images.githubusercontent.com/32430299/96668720-5bb7fb80-138e-11eb-9639-b68077deeb97.jpg)](https://user-images.githubusercontent.com/32430299/96668762-712d2580-138e-11eb-9087-8bfb1e806bb2.jpg)<br><br>If a day in the calendar is marked with an "x", you can double click on it to view the details|
 |Trips by GPS|[![trips by gps_tn](https://user-images.githubusercontent.com/32430299/96668729-5f4b8280-138e-11eb-9ee5-961e7b12b8ee.jpg)](https://user-images.githubusercontent.com/32430299/96668735-61addc80-138e-11eb-9ca6-82bf7426c9d9.jpg)|
 
 
