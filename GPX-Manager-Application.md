@@ -8,6 +8,7 @@ The purpose of the GPX Manager Application is to make it easy for the site coord
 |1.|[Setting up the application](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#setting-up-the-application).The application has to be setup before it can be used. This task will be done once.|
 |2.|[Enrolling many GPS units](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#enrolling-a-gps-unit) into GPX Manager so that the device ID and friendly names of the units are saved into the database. This will be done once for each GPS.|
 |3.|[Encoding what has been written in the logbooks](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#encoding-logbook-data-into-the-database) into the GPX Manager. <br><br>This will consist of two repetitive sub-tasks<br>1. [Encoding trips](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#adding-a-trip)<br>2. [Encoding waypoints for each trip](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#adding-waypoints-to-a-trip)<br><br>|
+|4.|Reviewing what has been encoded into the database|
 
 ### Logbook
 The logbook will contain a record of the details of a fishing operation. It will contain the name of the fisher/boat operator, name of fishing vessel, fishing gear used, name of GPS used for tracking, and a table of waypoints representing location and time of gear setting and hauling.<br><br>
@@ -152,6 +153,16 @@ These are the items that you have to provide:<br>
 ##### Buttons
 **OK** - click on the OK button to save to the database.<br>
 **Cancel** - click to cancel the operation.<br>
+
+## Reviewing the data
+To review what has been encoded into the database, use the **Edit -> Trip calendar** menu.
+
+You will use a navigation tree that allows you to see trip and waypoint data in a calendar, or as a table.
+
+|View|Image|
+|---|---|
+|Trip calendar|[![trip calendar_tn](https://user-images.githubusercontent.com/32430299/96668720-5bb7fb80-138e-11eb-9639-b68077deeb97.jpg)](https://user-images.githubusercontent.com/32430299/96668762-712d2580-138e-11eb-9087-8bfb1e806bb2.jpg)|
+|Trips by GPS|[![trips by gps_tn](https://user-images.githubusercontent.com/32430299/96668729-5f4b8280-138e-11eb-9ee5-961e7b12b8ee.jpg)](https://user-images.githubusercontent.com/32430299/96668735-61addc80-138e-11eb-9ca6-82bf7426c9d9.jpg)|
 
 
 
