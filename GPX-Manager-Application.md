@@ -34,7 +34,7 @@ GPX Manager Application contains a database with the following tables<br>
 |device_waypoint_gpx|Stores the text of a GPX file|
 
 ## Getting a copy of the installer
-Get a copy of the installer for GPX Manager which is available as a [downloaded from Google Drive](https://drive.google.com/file/d/1mKgoA5AoaNy1lNUPRwzIMmYQQ1nglXgJ/view?usp=sharing).
+Get a copy of the installer for GPX Manager which is available as a [downloaded from Google Drive](https://drive.google.com/file/d/1aRhxq8jeZbF12C9j9qtdvyxC6egEM29I/view?usp=sharing).
 
 ## Install GPX Manager
 The application is installed following the usual procedures in setting up Windows software. To make it easy for the user to locate the database, it is recommended that the installation folder is close to the root folder thus avoiding a long path to the database. When the installer asks where to setup the software, it is recommended to install it in **c:\GPX Manager**.
