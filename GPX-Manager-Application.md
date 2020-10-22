@@ -24,13 +24,14 @@ All GPS units that will used for vessel tracking should be clearly labelled with
 
 ### Database
 GPX Manager Application contains a database with the following tables<br>
-[![schema_tn](https://user-images.githubusercontent.com/32430299/96074675-d76fff00-0edb-11eb-9b0f-cae821777d48.jpg)](https://user-images.githubusercontent.com/32430299/96074656-cc1cd380-0edb-11eb-980d-01ca02ad5940.jpg)<br>
+[![schema_tn](https://user-images.githubusercontent.com/32430299/96834664-f4c14200-1474-11eb-878f-0b3348f8105e.jpg)](https://user-images.githubusercontent.com/32430299/96834667-f68b0580-1474-11eb-91c4-45b5f9cfe670.jpg)<br>
 |Table name|description|
 |---|---|
 |devices|Stores data for GPS that are enrolled in the system|
 |gear|Stores code and names of fishing gears|
 |trips|Stores data for a fishing trip|
 |trip_waypoints|Stores waypoint data for each trip|
+|device_waypoint_gpx|Stores the text of a GPX file|
 
 ## Getting a copy of the installer
 Get a copy of the installer for GPX Manager which is available as a [downloaded from Google Drive](https://drive.google.com/file/d/1mKgoA5AoaNy1lNUPRwzIMmYQQ1nglXgJ/view?usp=sharing).
