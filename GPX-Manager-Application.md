@@ -73,9 +73,9 @@ Enrolling a GPS unit saves the friendly name and device ID of a GPS to the datab
 **Device name** - This is the friendly name that is assigned to the GPS<br>
 **Device code** - A three-letter code derived from the device name<br>
 **Brand** - Brand name of the GPS. If the brand dropdown is empty, double click on the dropdown to add an item to the list.<br> As our example shows, after double clicking on the dropdown, a new window shows up where we can enter a GPS brand **(1)**. Click on the OK button to save. The dropdown will now show the GPS brand **(2)**.<br><br>
-[![adding gps brand_tn](https://user-images.githubusercontent.com/32430299/96947908-f7747380-1516-11eb-869c-30c39fc6e46b.jpg)](https://user-images.githubusercontent.com/32430299/96947911-f93e3700-1516-11eb-930d-103e637fb8ed.jpg)<br><br>
+[![adding gps brand_tn](https://user-images.githubusercontent.com/32430299/96947908-f7747380-1516-11eb-869c-30c39fc6e46b.jpg)](https://user-images.githubusercontent.com/32430299/96947911-f93e3700-1516-11eb-930d-103e637fb8ed.jpg)<br>
 
-**Model** - Model name of the GPX. If the model dropdown is empty, double click on it to add a GPS model<br>
+**Model** - Model name of the GPX. If the model dropdown is empty, double click on it to add a GPS model<br>Follow the same procedure when adding a GPS Brand<br>
 **Folder** - Folder in the GPS where GPX files are saved. Double-click to navigate to the folder<br>
 **Device ID** - This is detected by the software and is not editable by the user<br>
 
