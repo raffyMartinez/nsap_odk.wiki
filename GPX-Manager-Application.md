@@ -2,13 +2,18 @@ The USAID-FishRight Program's vessel tracking project for blue swimming crab (BS
 * Track of fishing operations consisting of points sampled while the fishing vessel is conducting fishing operations. The sampled points represent location of the vessel at a given time. The track of a fishing operation will consist of many location (i.e. xy coordinates) and time values.
 * Waypoints representing when and where notable events happened. Waypoints are represented by a point location and the time when the location was acquired. Example of events whose waypoints are determined include setting of gear and hauling of gear.
 
-The purpose of the GPX Manager Application is to make it easy for the site coordinator to collect waypoint and track data from 20 GPS units. GPX Manager will eliminate manual downloading of data thus minimize errors. The site coordinator's tasks when it comes to managing GPS data are:
+The purpose of the GPX Manager Application is to make it easy for the site coordinator to collect waypoint and track data from 20 GPS units. GPX Manager will eliminate manual downloading of data thus minimize errors. The site coordinator's tasks when it comes to managing GPS data are discussed below.
+
+### Task list
 |Task|Description|
 |---|---|
 |1.|[Setting up the application](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#setting-up-the-application).The application has to be setup before it can be used. This task will be done once.|
 |2.|[Enrolling many GPS units](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#enrolling-a-gps-unit) into GPX Manager so that the device ID and friendly names of the units are saved into the database. This will be done once for each GPS.|
 |3.|[Encoding what has been written in the logbooks](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#encoding-logbook-data-into-the-database) into the GPX Manager. <br><br>This will consist of two repetitive sub-tasks<br>1. [Encoding trips](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#adding-a-trip)<br>2. [Encoding waypoints for each trip](https://github.com/raffyMartinez/nsap_odk/wiki/GPX-Manager-Application#adding-waypoints-to-a-trip)<br><br>|
 |4.|Reviewing what has been encoded into the database|
+
+### Tasks that the software does for you
+1. Backup files - GPX data that are found in the GPS will be saved to the database every time a GPS is ejected (via Eject USB Drive) or when the applicatrion closes.
 
 ### Logbook
 The logbook will contain a record of the details of a fishing operation. It will contain the name of the fisher/boat operator, name of fishing vessel, fishing gear used, name of GPS used for tracking, and a table of waypoints representing location and time of gear setting and hauling.<br><br>
@@ -31,7 +36,8 @@ GPX Manager Application contains a database with the following tables<br>
 |gear|Stores code and names of fishing gears|
 |trips|Stores data for a fishing trip|
 |trip_waypoints|Stores waypoint data for each trip|
-|device_waypoint_gpx|Stores the text of a GPX file|
+|device_gpx|Stores the text of a GPX file<br><br>This table holds backup copies of GPX files that are found in GPS devices|
+
 
 ## Getting a copy of the installer
 Get a copy of the installer for GPX Manager which is available as a [downloaded from Google Drive](https://drive.google.com/file/d/1qp9oHpRjc_vKPiG0DsTrZsNQjauUlir-/view?usp=sharing). The file that you will download is a zip file so before you can install the software, you have to unzip the contents of the file.
