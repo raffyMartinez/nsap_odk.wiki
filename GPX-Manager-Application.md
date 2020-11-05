@@ -29,7 +29,7 @@ All GPS units that will used for vessel tracking should be clearly labelled with
 
 ### Database
 GPX Manager Application contains a database with the following tables<br>
-[![schema_tn](https://user-images.githubusercontent.com/32430299/96834664-f4c14200-1474-11eb-878f-0b3348f8105e.jpg)](https://user-images.githubusercontent.com/32430299/96834667-f68b0580-1474-11eb-91c4-45b5f9cfe670.jpg)<br>
+[![schema_tn](https://user-images.githubusercontent.com/32430299/96834664-f4c14200-1474-11eb-878f-0b3348f8105e.jpg)](https://user-images.githubusercontent.com/32430299/98306506-f48d7e80-1ffe-11eb-9684-70cd04f053b6.jpg)<br>
 |Table name|description|
 |---|---|
 |devices|Stores data for GPS that are enrolled in the system|
